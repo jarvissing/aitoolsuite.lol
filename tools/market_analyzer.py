@@ -25,23 +25,27 @@ ALLOWED_CATEGORIES = {
         "yaml", "html", "css", "api", "curl", "diff", "cidr", "subnet", "ip",
         "url", "binary", "ascii", "jsx", "react", "verifier", "git", "status",
         "rust", "go", "flexbox", "http", "rot13", "cipher", "sorter", "sort",
-        "flattener", "repeater", "octal", "base", "xml", "csv", "data", "encoder"
+        "flattener", "repeater", "octal", "base", "xml", "csv", "data", "encoder",
+        "javascript", "js", "query", "toml", "ini", "hmac", "docker", "nginx",
+        "webhook", "graphql", "oauth", "cookie", "header", "nanoid", "cron", "chmod"
     ],
     "AI Utilities": [
         "token", "prompt", "llm", "embedding", "cost", "model", "context", "ai",
-        "schema", "openai", "claude", "gemini", "chunk", "tokenizer"
+        "schema", "openai", "claude", "gemini", "chunk", "tokenizer", "rag", "vector"
     ],
     "Text Tools": [
         "word", "case", "lorem", "text", "character", "markdown", "string", "slug",
-        "counter", "table", "sorter", "repeat", "dedup", "lines", "cleaner", "strip"
+        "counter", "table", "sorter", "repeat", "dedup", "line", "lines", "cleaner", "strip",
+        "reading", "whitespace"
     ],
     "Design Tools": [
         "color", "gradient", "svg", "favicon", "palette", "contrast", "image", "px",
         "rem", "hex", "rgb", "hsl", "hsv", "shadow", "grid", "glassmorphism", "blur",
-        "border", "radius", "blob", "shades", "tints"
+        "border", "radius", "blob", "shades", "tints", "clamp", "flexbox"
     ],
     "SEO Tools": [
-        "meta", "sitemap", "robots", "schema", "ogimage", "canonical", "redirect", "slug", "header"
+        "meta", "sitemap", "robots", "schema", "ogimage", "canonical", "redirect",
+        "slug", "header", "seo", "opengraph", "twitter"
     ]
 }
 
@@ -196,6 +200,257 @@ HIGH_DEMAND_EXPANSIONS = [
         "search_demand": 90,
         "faq_items": "Can I add multiple shadow layers?:::Yes, stack multiple blur and color layers for glow and 3D effects.|||Does it generate standard CSS?:::Outputs cross-browser text-shadow rules ready for production CSS.|||Can I preview dark and light backgrounds?:::Toggle preview background to test contrast on various surface colors.",
         "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Contrast Checker"
+    },
+    # --- Curated High-Demand Reservoir (Phase 2 Expansion) ---
+    {
+        "keyword": "robots txt generator",
+        "tool_name": "Robots.txt Generator & AI Crawler Blocker",
+        "description": "Build valid robots.txt rules for Googlebot, Next.js, WordPress, or AI scraper blocking with instant download.",
+        "category": "SEO Tools",
+        "tool_type": "robots-txt-generator",
+        "search_demand": 97,
+        "faq_items": "How do I block AI scrapers in robots.txt?:::Use the 'Block AI Scrapers' preset to disallow GPTBot, CCBot, and Google-Extended user-agents.|||Where should I upload robots.txt?:::Place the downloaded file in the root directory of your domain so it loads at /robots.txt.|||Can I include a Sitemap directive?:::Yes, enter your full sitemap.xml URL and it is appended cleanly at the bottom.",
+        "related_tools": "OG Meta Tag Generator,URL Slug Generator,HTML Minifier"
+    },
+    {
+        "keyword": "css gradient generator",
+        "tool_name": "CSS Linear & Radial Gradient Generator",
+        "description": "Create custom CSS linear and radial gradients with interactive color stops, angle slider, and instant CSS copy.",
+        "category": "Design Tools",
+        "tool_type": "css-gradient",
+        "search_demand": 96,
+        "faq_items": "Does it support both linear and radial gradients?:::Yes, switch between linear-gradient and radial-gradient with live angle and color updates.|||Are vendor prefixes needed?:::Modern browsers natively support standard CSS linear-gradient and radial-gradient syntax.|||Can I copy the CSS rule directly?:::Yes, click 'Copy CSS' to copy the complete background property.",
+        "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Picker"
+    },
+    {
+        "keyword": "query string to json converter",
+        "tool_name": "URL Query String to JSON Converter",
+        "description": "Convert URL query parameters into structured JSON objects and serialize JSON back into encoded query strings.",
+        "category": "Developer Tools",
+        "tool_type": "query-string-json",
+        "search_demand": 95,
+        "faq_items": "How are repeated query parameters handled?:::Duplicate keys like tag=dev&tag=ai are automatically grouped into JSON arrays.|||Can I paste a full URL with protocol and path?:::Yes, the parser extracts only the query string portion and ignores fragments.|||Can I convert JSON back to a query string?:::Yes, click JSON to Query String to serialize key-value pairs cleanly.",
+        "related_tools": "URL Parser and Query Params,URL Encoder,JSON Formatter"
+    },
+    {
+        "keyword": "javascript minifier online",
+        "tool_name": "JavaScript Minifier & Compressor",
+        "description": "Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.",
+        "category": "Developer Tools",
+        "tool_type": "js-minifier",
+        "search_demand": 96,
+        "faq_items": "Does it preserve string literals and template strings?:::Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.|||Are my scripts uploaded anywhere?:::No, minification executes 100% client-side in browser memory.|||How much size can I save?:::The savings badge displays exact percentage and byte reductions immediately.",
+        "related_tools": "CSS Minifier,HTML Minifier,JSON Minifier"
+    },
+    {
+        "keyword": "yaml syntax validator",
+        "tool_name": "YAML Validator & JSON Converter",
+        "description": "Validate YAML indentation, check syntax errors, and convert YAML configs cleanly to JSON in your browser.",
+        "category": "Developer Tools",
+        "tool_type": "yaml-to-json",
+        "search_demand": 94,
+        "faq_items": "Why does YAML fail on indentation?:::YAML requires consistent spaces rather than tab characters for nested mappings and lists.|||Is Kubernetes and Docker Compose YAML supported?:::Yes, standard multi-level YAML configuration files parse directly.|||Is my config kept private?:::Yes, validation runs locally with zero server requests.",
+        "related_tools": "YAML to JSON Converter,JSON to YAML Converter,JSON Formatter"
+    },
+    {
+        "keyword": "claude prompt token counter",
+        "tool_name": "Claude & LLM Prompt Token Counter",
+        "description": "Count prompt tokens, character length, and context window utilization for Claude, GPT, and Gemini models.",
+        "category": "AI Utilities",
+        "tool_type": "token-counter",
+        "search_demand": 95,
+        "faq_items": "How accurate is browser token estimation?:::It estimates byte-pair token counts reliably for budgeting prompts and avoiding context truncation.|||Does it count system and user prompts together?:::Paste your full combined prompt text to view total estimated tokens immediately.|||Are prompts logged or saved?:::Never. Everything stays inside your browser session.",
+        "related_tools": "AI Prompt Token Estimator,LLM Context Window Calculator,AI Prompt Cost Calculator"
+    },
+    {
+        "keyword": "openai cost calculator",
+        "tool_name": "LLM & OpenAI API Cost Calculator",
+        "description": "Estimate monthly and per-request API expenses across frontier LLM input and output token pricing tiers.",
+        "category": "AI Utilities",
+        "tool_type": "embedding-cost",
+        "search_demand": 94,
+        "faq_items": "How is API token cost calculated?:::Costs are derived from input token volume plus output token volume multiplied by model rates.|||Can I compare different batch sizes?:::Yes, adjust request counts and token estimates to model scale costs.|||Is this free to use?:::Yes, completely free with instant calculation.",
+        "related_tools": "AI Prompt Cost Calculator,Embedding Cost Calculator,AI Prompt Token Estimator"
+    },
+    {
+        "keyword": "rag embedding cost estimator",
+        "tool_name": "RAG Document Embedding Cost Estimator",
+        "description": "Calculate vector embedding costs and chunk volume for RAG pipelines across millions of tokens.",
+        "category": "AI Utilities",
+        "tool_type": "embedding-cost",
+        "search_demand": 93,
+        "faq_items": "What is a RAG embedding cost?:::It is the one-time indexing fee for converting document chunks into vector embeddings.|||Does chunk overlap affect cost?:::Yes, higher chunk overlap increases total indexed tokens proportionally.|||Does it work offline?:::Yes, calculations run locally in JavaScript.",
+        "related_tools": "Embedding Cost Calculator,LLM Context Window Calculator,AI Prompt Token Estimator"
+    },
+    {
+        "keyword": "llm context budget calculator",
+        "tool_name": "LLM Context Window Budget Calculator",
+        "description": "Plan system prompt, retrieved RAG context, conversation history, and completion output token budgets.",
+        "category": "AI Utilities",
+        "tool_type": "llm-context",
+        "search_demand": 92,
+        "faq_items": "Why budget context windows?:::Leaving room for model output prevents truncated JSON or cut-off answers.|||Which window sizes are supported?:::Supports 8k, 32k, 128k, 200k, and 1M+ token context windows.|||Is any prompt text transmitted?:::No, everything computes locally.",
+        "related_tools": "LLM Context Window Calculator,AI Prompt Token Estimator,AI Prompt Cost Calculator"
+    },
+    {
+        "keyword": "sha256 hmac hash generator",
+        "tool_name": "SHA-256 & Cryptographic Hash Generator",
+        "description": "Generate SHA-256, SHA-1, SHA-512, and MD5 digests locally using WebCrypto for webhook and checksum verification.",
+        "category": "Developer Tools",
+        "tool_type": "hash-generator",
+        "search_demand": 95,
+        "faq_items": "Does hashing run in my browser?:::Yes, hashes use the browser's built-in WebCrypto API with zero network traffic.|||Which algorithms are supported?:::Generates SHA-256, SHA-512, SHA-1, and MD5 checksums.|||Can I use this for secrets or API keys?:::Yes, since no inputs leave your machine, it is safe for internal verification.",
+        "related_tools": "Hash Generator,JWT Secret Verifier,Base64 Encoder"
+    },
+    {
+        "keyword": "jwt hs256 signature verifier",
+        "tool_name": "JWT HS256 Signature & Claims Verifier",
+        "description": "Verify HMAC-SHA256 JSON Web Token signatures and inspect decoded header/payload claims privately.",
+        "category": "Developer Tools",
+        "tool_type": "jwt-verifier",
+        "search_demand": 94,
+        "faq_items": "Is it safe to paste production JWT secrets here?:::Verification executes strictly in your local browser via WebCrypto without sending tokens to any server.|||Does it validate expiration claims?:::Yes, decoded timestamps and standard JWT claims are displayed clearly.|||Which JWT signing algorithm is verified?:::Supports HS256 (HMAC with SHA-256) signature verification.",
+        "related_tools": "JWT Secret Verifier,JWT Decoder and Debugger,Base64 URL Safe Encoder"
+    },
+    {
+        "keyword": "sql beautifier and formatter",
+        "tool_name": "SQL Query Beautifier & Indentation Formatter",
+        "description": "Format messy SELECT, JOIN, CTE, and CREATE TABLE queries into clean, readable SQL with uppercased keywords.",
+        "category": "Developer Tools",
+        "tool_type": "sql-formatter",
+        "search_demand": 94,
+        "faq_items": "Which SQL dialects work?:::Works cleanly across PostgreSQL, MySQL, SQLite, SQL Server, and BigQuery queries.|||Does it alter query logic?:::No, formatting only adjusts whitespace, line breaks, and keyword casing.|||Is my database schema sent anywhere?:::No, formatting happens entirely inside your browser.",
+        "related_tools": "SQL Formatter and Beautifier,SQL to JSON Converter,JSON Formatter"
+    },
+    {
+        "keyword": "regex cheat sheet tester",
+        "tool_name": "Interactive Regex Tester & Pattern Debugger",
+        "description": "Test JavaScript regular expressions against sample text with live match highlighting, capture groups, and flags.",
+        "category": "Developer Tools",
+        "tool_type": "regex-tester",
+        "search_demand": 94,
+        "faq_items": "Which regex flags are supported?:::Supports global (g), case-insensitive (i), multiline (m), and dotAll (s) flags.|||Does it show capture groups?:::Yes, matched groups and indices are extracted live.|||Does it work offline?:::Yes, uses your browser's native RegExp engine.",
+        "related_tools": "Regex Tester and Cheat Sheet,Regex Pattern Library,Diff Checker"
+    },
+    {
+        "keyword": "cron schedule expression builder",
+        "tool_name": "Cron Schedule Expression Builder & Presets",
+        "description": "Generate 5-field Linux and GitHub Actions cron expressions with human-readable descriptions and quick presets.",
+        "category": "Developer Tools",
+        "tool_type": "cron-generator",
+        "search_demand": 95,
+        "faq_items": "Does this work for GitHub Actions and Kubernetes CronJobs?:::Yes, both use standard 5-field UTC cron syntax (minute hour day month weekday).|||What does */15 * * * * mean?:::It triggers every 15 minutes continuously.|||Can I test common intervals quickly?:::Click any preset button to populate and preview standard schedules.",
+        "related_tools": "Cron Expression Generator,Unix Timestamp Converter,Chmod Calculator"
+    },
+    {
+        "keyword": "ipv4 cidr range calculator",
+        "tool_name": "IPv4 CIDR Subnet Range & Netmask Calculator",
+        "description": "Compute network address, broadcast IP, usable host count, and wildcard mask from any IPv4 CIDR block.",
+        "category": "Developer Tools",
+        "tool_type": "cidr-calculator",
+        "search_demand": 94,
+        "faq_items": "What is a /24 CIDR block?:::A /24 subnet mask (255.255.255.0) provides 256 total addresses and 254 usable host IPs.|||Does it show the subnet mask and wildcard mask?:::Yes, both dotted-decimal masks and binary boundaries are shown.|||Are /31 and /32 point-to-point prefixes supported?:::Yes, edge prefixes calculate cleanly.",
+        "related_tools": "CIDR Subnet Calculator,Subdomain Finder and DNS Lookup,HTTP Status Code Lookup"
+    },
+    {
+        "keyword": "linux chmod permission calculator",
+        "tool_name": "Linux Chmod Octal & Symbolic Calculator",
+        "description": "Convert read, write, and execute permissions between octal codes (755, 644) and symbolic rwxr-xr-x flags.",
+        "category": "Developer Tools",
+        "tool_type": "chmod-calculator",
+        "search_demand": 93,
+        "faq_items": "What does chmod 755 mean?:::Owner has read/write/execute (7), while Group and Others have read/execute (5).|||When should I use chmod 600?:::Use 600 for private SSH keys and .env files so only the owner can read or write them.|||Does it update both checkboxes and octal numbers?:::Yes, toggling any checkbox updates the octal and command preview live.",
+        "related_tools": "Chmod Calculator,Cron Expression Generator,Git Command Helper"
+    },
+    {
+        "keyword": "json to typescript interface",
+        "tool_name": "JSON to TypeScript Interface Generator",
+        "description": "Infer strict TypeScript interfaces and nested type definitions directly from any sample JSON payload.",
+        "category": "Developer Tools",
+        "tool_type": "json-to-ts",
+        "search_demand": 95,
+        "faq_items": "Does it generate nested interfaces?:::Yes, nested objects and typed arrays are extracted cleanly into TypeScript definitions.|||Can it handle arrays of objects?:::Yes, array element structures are inspected automatically.|||Does any API payload leave my browser?:::No, conversion runs locally in JavaScript.",
+        "related_tools": "JSON to TypeScript Generator,JSON to Go Struct,JSON to Rust Struct"
+    },
+    {
+        "keyword": "tailwind color shade explorer",
+        "tool_name": "Tailwind CSS Color Palette & Shade Explorer",
+        "description": "Browse and copy Tailwind CSS color palettes and generate custom 50-950 shade tokens from hex inputs.",
+        "category": "Design Tools",
+        "tool_type": "tailwind-palette",
+        "search_demand": 93,
+        "faq_items": "Can I generate custom Tailwind scales from brand colors?:::Yes, enter any brand hex color to generate matching tint and shade steps.|||Are hex and CSS variable formats available?:::Yes, copy individual hex codes with one click.|||Does it work offline?:::Yes, runs 100% locally.",
+        "related_tools": "Tailwind Color Palette Generator,Color Shades Generator,Color Contrast Checker"
+    },
+    {
+        "keyword": "wcag color contrast validator",
+        "tool_name": "WCAG AA & AAA Color Contrast Checker",
+        "description": "Check foreground and background hex color pairs against WCAG 2.1 AA and AAA accessibility contrast ratios.",
+        "category": "Design Tools",
+        "tool_type": "color-contrast-checker",
+        "search_demand": 94,
+        "faq_items": "What contrast ratio is required for WCAG AA?:::Normal text requires at least 4.5:1 contrast, and large text (18pt+) requires at least 3:1.|||What is WCAG AAA?:::AAA is the stricter accessibility standard requiring 7:1 contrast for normal body text.|||Can I swap foreground and background colors?:::Yes, adjust either color picker or hex input to test both directions instantly.",
+        "related_tools": "Color Contrast Checker,Hex to RGB Converter,RGB to HSL Converter"
+    },
+    {
+        "keyword": "css px to rem unit calculator",
+        "tool_name": "CSS PX to REM & EM Unit Converter",
+        "description": "Convert pixel dimensions to responsive REM units using customizable root font sizes (default 16px).",
+        "category": "Design Tools",
+        "tool_type": "px-to-rem",
+        "search_demand": 92,
+        "faq_items": "Why use REM instead of PX in CSS?:::REM units scale proportionally when users adjust browser font-size preferences for accessibility.|||Can I change the base font size?:::Yes, set any root font-size (such as 16px or 10px) and convert instantaneously.|||Does it convert REM back to PX?:::Yes, bidirectional input updates both values live.",
+        "related_tools": "PX to REM Converter,Aspect Ratio Calculator,CSS Grid Generator"
+    },
+    {
+        "keyword": "seo meta tag analyzer generator",
+        "tool_name": "SEO Meta & Open Graph Tag Generator",
+        "description": "Generate clean HTML title, meta description, canonical, Open Graph, and Twitter Card tags with zero bloat.",
+        "category": "SEO Tools",
+        "tool_type": "meta-tag-generator",
+        "search_demand": 95,
+        "faq_items": "How long should a meta description be?:::Keep meta descriptions between 120 and 155 characters so search engines avoid truncating key details.|||Why include Open Graph tags?:::Open Graph tags control the title, description, and preview image when links are shared on LinkedIn, X, and Slack.|||Can I copy all tags at once?:::Yes, click 'Copy All Meta Tags' to copy the complete head snippet.",
+        "related_tools": "OG Meta Tag Generator,Robots.txt Generator,URL Slug Generator"
+    },
+    {
+        "keyword": "seo url slug optimizer",
+        "tool_name": "SEO-Friendly URL Slug Generator",
+        "description": "Convert article titles and product names into clean, lowercase, hyphenated URL slugs stripped of stop noise.",
+        "category": "SEO Tools",
+        "tool_type": "slug-generator",
+        "search_demand": 93,
+        "faq_items": "Why do lowercase hyphenated slugs rank better?:::Clean hyphens act as word separators for search engines and improve URL readability for users.|||Are special characters and punctuation stripped?:::Yes, symbols and accents are normalized into clean ASCII URL paths.|||Does it support bulk lines?:::Enter titles to generate ready-to-paste URL slugs immediately.",
+        "related_tools": "URL Slug Generator,OG Meta Tag Generator,Robots.txt Generator"
+    },
+    {
+        "keyword": "duplicate line remover tool",
+        "tool_name": "Duplicate Line Remover & Text Cleaner",
+        "description": "Remove duplicate lines, sort entries alphabetically or numerically, and strip blank lines cleanly in-browser.",
+        "category": "Text Tools",
+        "tool_type": "text-sorter",
+        "search_demand": 94,
+        "faq_items": "Does deduplication preserve original order?:::Yes, you can remove duplicates while keeping the first occurrence in its original position.|||Can it handle large lists?:::Handles tens of thousands of lines instantaneously in browser memory.|||Is any text uploaded?:::No, processing stays local inside your browser.",
+        "related_tools": "Text Line Sorter,Word Counter,CSV Deduplicator and Cleaner"
+    },
+    {
+        "keyword": "text case format converter",
+        "tool_name": "Developer Text Case Converter (camelCase, snake_case)",
+        "description": "Transform variable names and headings between camelCase, snake_case, kebab-case, PascalCase, and Title Case.",
+        "category": "Text Tools",
+        "tool_type": "case-converter",
+        "search_demand": 94,
+        "faq_items": "Which naming conventions are supported?:::Supports camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, and Sentence case.|||Can I paste multi-line identifiers?:::Yes, transform identifiers or prose in one click.|||Does it work offline?:::Yes, runs purely in client-side JavaScript.",
+        "related_tools": "Case Converter,URL Slug Generator,Word Counter"
+    },
+    {
+        "keyword": "word and character counter",
+        "tool_name": "Word, Character & Reading Time Counter",
+        "description": "Count words, characters with and without spaces, sentences, paragraphs, and estimated reading time in real time.",
+        "category": "Text Tools",
+        "tool_type": "word-counter",
+        "search_demand": 95,
+        "faq_items": "Does it show characters without spaces?:::Yes, displays both total characters and characters excluding whitespace.|||How is reading time estimated?:::Uses average adult reading speed (~200-238 words per minute).|||Is my draft saved or sent online?:::Never. Everything remains strictly inside your browser.",
+        "related_tools": "Word Counter,Case Converter,Lorem Ipsum Generator"
     }
 ]
 
@@ -205,6 +460,9 @@ def validate_guardrails(tool_candidate: dict, existing_slugs: set) -> tuple[bool
     keyword = tool_candidate.get("keyword", "").lower().strip()
     category = tool_candidate.get("category", "")
     slug = keyword.replace(" ", "-")
+
+    if not keyword or not slug:
+        return False, "Empty keyword or slug."
 
     # Guardrail 1: Check category whitelist
     if category not in ALLOWED_CATEGORIES:
@@ -224,8 +482,10 @@ def validate_guardrails(tool_candidate: dict, existing_slugs: set) -> tuple[bool
 
 def generate_algorithmic_fallback(existing_slugs: set, needed: int = 5) -> list[dict]:
     """Algorithmic procedural generator to ensure the pipeline NEVER runs dry.
-    
-    Synthesizes valid, high-utility developer & design tools when all static catalogs are consumed.
+
+    Synthesizes valid, guardrail-verified developer, AI, text, design, and SEO tools
+    when static catalogs are consumed, with multi-stage expansion so needed > 0
+    always yields valid candidates.
     """
     templates = [
         ("Base64 Safe {} Encoder", "base64-url-safe", "Developer Tools", ["base64", "encoder"]),
@@ -236,40 +496,76 @@ def generate_algorithmic_fallback(existing_slugs: set, needed: int = 5) -> list[
         ("Strict {} Schema Validator", "json-formatter", "Developer Tools", ["json", "schema"]),
         ("Raw {} Plain Text Stripper", "html-to-text", "Text Tools", ["text", "strip"]),
         ("Multi Base {} Radix Calculator", "binary-to-hex", "Developer Tools", ["binary", "base"]),
+        ("{} Query String Parser", "query-string-json", "Developer Tools", ["query", "json"]),
+        ("{} JSON to YAML Converter", "json-to-yaml", "Developer Tools", ["yaml", "json"]),
+        ("{} SQL Query Beautifier", "sql-formatter", "Developer Tools", ["sql", "formatter"]),
+        ("{} Regex Pattern Validator", "regex-tester", "Developer Tools", ["regex", "validator"]),
+        ("{} Prompt Token Estimator", "token-counter", "AI Utilities", ["prompt", "token"]),
+        ("{} LLM Context Calculator", "llm-context", "AI Utilities", ["llm", "context"]),
+        ("{} CSS Gradient Studio", "css-gradient", "Design Tools", ["css", "gradient"]),
+        ("{} SEO Meta Tag Builder", "meta-tag-generator", "SEO Tools", ["seo", "meta"]),
     ]
-    
+
     qualifiers = [
         "Payload", "String", "Manifest", "Config", "Object", "Dataset",
-        "Variable", "Markup", "Query", "Matrix", "Collection", "Buffer"
+        "Variable", "Markup", "Query", "Matrix", "Collection", "Buffer",
+        "Webhook", "GraphQL", "Session", "Header", "Endpoint", "Cookie",
+        "Docker", "Nginx", "OAuth", "Schema", "Server", "Client",
+        "Worker", "Socket", "Cache", "Stream", "Token", "Vector",
+        "Batch", "Trace", "Proxy", "Static", "Cloud", "Edge"
+    ]
+
+    secondary_modifiers = [
+        "", "Strict", "Fast", "Compact", "Nested", "Browser",
+        "Instant", "Local", "Secure", "Live", "Clean", "Smart"
     ]
 
     generated = []
-    for qual in qualifiers:
-        for title_pat, wtype, cat, match_keys in templates:
-            if len(generated) >= needed:
-                break
-            kw = f"{qual.lower()} {match_keys[0]} {match_keys[1]}"
-            slug = kw.replace(" ", "-")
-            if slug in existing_slugs or (PAGES_DIR / f"{slug}.html").exists():
-                continue
-            
-            tool_name = title_pat.format(qual)
-            candidate = {
-                "keyword": kw,
-                "tool_name": tool_name,
-                "description": f"Fast browser-based {tool_name.lower()} with 100% client-side privacy, instant execution, and zero ads.",
-                "category": cat,
-                "tool_type": wtype,
-                "search_demand": 85,
-                "faq_items": f"Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-                "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-                "status": "pending",
-                "priority_score": 85,
-                "discovered_at": datetime.now().isoformat()
-            }
-            generated.append(candidate)
-            existing_slugs.add(slug)
-            
+
+    def try_add(kw: str, tool_name: str, wtype: str, cat: str) -> bool:
+        candidate = {
+            "keyword": kw,
+            "tool_name": tool_name,
+            "description": f"Fast browser-based {tool_name.lower()} with 100% client-side privacy, instant execution, and zero ads.",
+            "category": cat,
+            "tool_type": wtype,
+            "search_demand": 85,
+            "faq_items": f"Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+            "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+            "status": "pending",
+            "priority_score": 85,
+            "discovered_at": datetime.now().isoformat()
+        }
+        is_valid, _ = validate_guardrails(candidate, existing_slugs)
+        if not is_valid:
+            return False
+        generated.append(candidate)
+        existing_slugs.add(kw.replace(" ", "-"))
+        return True
+
+    # Stage 1 & 2: Primary and modified technical combinations
+    for mod in secondary_modifiers:
+        for qual in qualifiers:
+            for title_pat, wtype, cat, match_keys in templates:
+                if len(generated) >= needed:
+                    return generated
+                display_qual = f"{mod} {qual}".strip() if mod else qual
+                kw = f"{display_qual.lower()} {match_keys[0]} {match_keys[1]}"
+                tool_name = title_pat.format(display_qual)
+                try_add(kw, tool_name, wtype, cat)
+
+    # Stage 3: Unbounded indexed fallback safeguard (guarantees replenishment can never return 0)
+    idx = 1
+    while len(generated) < needed:
+        for qual in qualifiers:
+            for title_pat, wtype, cat, match_keys in templates:
+                if len(generated) >= needed:
+                    return generated
+                kw = f"{qual.lower()} {match_keys[0]} {match_keys[1]} v{idx}"
+                tool_name = f"{title_pat.format(qual)} v{idx}"
+                try_add(kw, tool_name, wtype, cat)
+        idx += 1
+
     return generated
 
 
@@ -284,19 +580,19 @@ def optimize_tool_queue() -> dict:
     except Exception:
         current_queue = []
 
-    # Get all existing published slugs
+    # Get all existing published & queued slugs
     existing_slugs = {f.stem for f in PAGES_DIR.glob("*.html")}
     for item in current_queue:
-        if item.get("status") == "published":
-            existing_slugs.add(item.get("keyword", "").lower().replace(" ", "-"))
+        slug = item.get("keyword", "").lower().strip().replace(" ", "-")
+        if slug:
+            existing_slugs.add(slug)
 
-    # Track pending queue keywords
-    queued_keywords = {item.get("keyword", "").lower() for item in current_queue}
+    queued_keywords = {item.get("keyword", "").lower().strip() for item in current_queue}
 
     added_count = 0
-    # Evaluate candidates against market signals
-    for candidate in HIGH_DEMAND_EXPANSIONS:
-        kw = candidate["keyword"].lower()
+    for raw_candidate in HIGH_DEMAND_EXPANSIONS:
+        candidate = dict(raw_candidate)
+        kw = candidate["keyword"].lower().strip()
         if kw in queued_keywords:
             continue
 
@@ -314,7 +610,7 @@ def optimize_tool_queue() -> dict:
 
     # Re-rank pending queue by priority score
     pending_items = [i for i in current_queue if i.get("status") == "pending"]
-    published_items = [i for i in current_queue if i.get("status") == "published"]
+    published_items = [i for i in current_queue if i.get("status") != "pending"]
 
     pending_items.sort(key=lambda x: x.get("priority_score", x.get("search_demand", 0)), reverse=True)
     reordered_queue = pending_items + published_items
@@ -331,7 +627,7 @@ def optimize_tool_queue() -> dict:
 
 def auto_replenish_queue(min_tools: int = 5) -> dict:
     """Guarantees the queue NEVER runs dry.
-    
+
     If pending tools drop below min_tools, replenishes from HIGH_DEMAND_EXPANSIONS
     or algorithmically synthesizes new valid tools.
     """
@@ -351,19 +647,24 @@ def auto_replenish_queue(min_tools: int = 5) -> dict:
 
     existing_slugs = {f.stem for f in PAGES_DIR.glob("*.html")}
     for item in current_queue:
-        existing_slugs.add(item.get("keyword", "").lower().replace(" ", "-"))
+        slug = item.get("keyword", "").lower().strip().replace(" ", "-")
+        if slug:
+            existing_slugs.add(slug)
 
-    # Generate algorithmic tools as fallback
     new_tools = generate_algorithmic_fallback(existing_slugs, needed=needed)
-    current_queue = new_tools + current_queue
 
-    QUEUE_PATH.write_text(json.dumps(current_queue, indent=2), encoding="utf-8")
-    
-    pending_count = sum(1 for x in current_queue if x.get("status") == "pending")
+    # Keep pending items at the front sorted by priority, then published items
+    published_items = [i for i in current_queue if i.get("status") != "pending"]
+    all_pending = pending_items + new_tools
+    all_pending.sort(key=lambda x: x.get("priority_score", x.get("search_demand", 0)), reverse=True)
+    updated_queue = all_pending + published_items
+
+    QUEUE_PATH.write_text(json.dumps(updated_queue, indent=2), encoding="utf-8")
+
     return {
         "status": "replenished",
         "added": len(new_tools),
-        "total_pending": pending_count
+        "total_pending": len(all_pending)
     }
 
 

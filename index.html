@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 180+ free tools.">
+    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 181+ free tools.">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench">
     <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
@@ -186,50 +186,6 @@
             padding: 24px 16px 80px;
         }
 
-        /* 3D Hero Canvas Background */
-        #heroCanvas {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 0;
-            pointer-events: none;
-            opacity: 0.45;
-        }
-        header {
-            position: relative;
-            overflow: hidden;
-            border-radius: 16px;
-            background: radial-gradient(circle at center, #12121c 0%, #09090b 75%);
-            border: 1px solid var(--rule);
-            margin-bottom: 24px;
-            text-align: center;
-            padding: clamp(40px, 8vw, 70px) 16px clamp(32px, 6vw, 48px);
-        }
-        header > * { position: relative; z-index: 2; }
-
-        /* Privacy Trust Badge */
-        .trust-badge-bar {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: rgba(16, 185, 129, 0.1);
-            border: 1px solid rgba(16, 185, 129, 0.3);
-            color: #34d399;
-            padding: 8px 18px;
-            border-radius: 100px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            margin-top: 18px;
-            margin-bottom: 12px;
-            box-shadow: 0 0 25px rgba(16, 185, 129, 0.15);
-        }
-        .trust-badge-bar span {
-            color: #a7f3d0;
-            font-weight: 500;
-        }
-
         /* Hero Section */
         header {
             text-align: center;
@@ -277,41 +233,6 @@
             max-width: 620px;
             margin: 0 auto 32px;
             line-height: 1.55;
-        }
-
-        /* Starred / Favorites Section */
-        .tool-card { position: relative; }
-        .tool-star {
-            position: absolute;
-            top: 14px;
-            right: 14px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--rule);
-            color: #64748b;
-            width: 32px;
-            height: 32px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            z-index: 10;
-            font-size: 0.9rem;
-        }
-        .tool-star:hover {
-            background: rgba(226, 165, 58, 0.15);
-            color: var(--signal);
-            border-color: var(--signal-border);
-        }
-        .tool-star.starred {
-            background: rgba(226, 165, 58, 0.2);
-            color: var(--signal);
-            border-color: var(--signal);
-        }
-        #starredSection {
-            display: none;
-            margin-bottom: 40px;
         }
 
         /* LIVE QUICKLAB SANDBOX */
@@ -973,21 +894,13 @@
 
     <div class="container">
         <header>
-            <canvas id="heroCanvas"></canvas>
             <div class="lab-status-badge">
                 <span class="pulse-dot"></span>
-                <span>180+ In-Browser Utilities Active &bull; Zero Server Latency</span>
+                <span>181 In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
             <h1>The In-Browser Developer Workbench</h1>
             <p class="hero-subhead">High-speed developer, AI, and design utilities running 100% locally in your browser. Zero telemetry, zero logins, instant results.</p>
             
-            <!-- Privacy Trust Guarantee -->
-            <div>
-                <div class="trust-badge-bar">
-                    <span>🛡️ 100% Client-Side Privacy:</span> Zero data leaves your browser. Check your F12 Network tab to verify!
-                </div>
-            </div>
-
             <!-- LIVE QUICKLAB SANDBOX -->
             <section id="quicklab" class="quicklab-container">
                 <div class="quicklab-header">
@@ -1043,7 +956,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search 180+ developer and AI tools... (Press '/' to focus)" autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search 181+ developer and AI tools... (Press '/' to focus)" autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
@@ -1054,7 +967,7 @@
 
             <!-- Category Filter Pills -->
             <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">180</span></button>
+                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">181</span></button>
                 
                 <button class="cat-pill" id="pill-ai-utilities" onclick="filterByCategory('ai-utilities')">AI Utilities <span class="pill-cnt">5</span></button>
                 
@@ -1064,7 +977,7 @@
                 
                 <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">38</span></button>
                 
-                <button class="cat-pill" id="pill-seo-tools" onclick="filterByCategory('seo-tools')">SEO Tools <span class="pill-cnt">13</span></button>
+                <button class="cat-pill" id="pill-seo-tools" onclick="filterByCategory('seo-tools')">SEO Tools <span class="pill-cnt">14</span></button>
                 
             </div>
         </header>
@@ -1126,15 +1039,6 @@
         </div>
 
         
-        <!-- Starred & Pinned Tools Section -->
-        <section id="starredSection" class="category-section">
-            <div class="category-header">
-                <h2 class="category-title">⭐ Pinned &amp; Starred Tools</h2>
-                <span class="category-count" id="starredCount">0 tools</span>
-            </div>
-            <div class="tools-grid" id="starredGrid"></div>
-        </section>
-
         <section id="ai-utilities" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">AI Utilities</h2>
@@ -3182,7 +3086,7 @@
         <section id="seo-tools" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">SEO Tools</h2>
-                <span class="category-count">13 tools</span>
+                <span class="category-count">14 tools</span>
             </div>
             <div class="tools-grid">
                 
@@ -3318,6 +3222,18 @@
                     </div>
                 </a>
                 
+                <a href="/robots-txt-generator.html" class="tool-card" data-category="seo tools" data-slug="seo-tools">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">SEO TOOLS</span>
+                    </div>
+                    <h3>Robots.txt Generator & AI Crawler Blocker</h3>
+                    <p>Build valid robots.txt rules for Googlebot, Next.js, WordPress, or AI scraper blocking with instant download.</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
                 <a href="/string-json-schema.html" class="tool-card" data-category="seo tools" data-slug="seo-tools">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">SEO TOOLS</span>
@@ -3398,7 +3314,7 @@
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 180,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 181,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -3661,7 +3577,7 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search 180+ tools (e.g. 'jwt', 'cron', 'json')...",
+            "Search 181+ tools (e.g. 'jwt', 'cron', 'json')...",
             "Try 'base64', 'uuid', 'regex', 'curl'...",
             "Try 'color picker', 'markdown', 'token estimator'...",
             "Try 'diff checker', 'subnet', 'sql formatter'..."
@@ -3708,160 +3624,5 @@
         }
     </script>
     <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-
-    <!-- Interactive 3D Particle Network Hero Animation -->
-    <script>
-        const canvas = document.getElementById('heroCanvas');
-        if (canvas) {
-            const ctx = canvas.getContext('2d');
-            let width = canvas.width = canvas.offsetWidth;
-            let height = canvas.height = canvas.offsetHeight;
-            
-            window.addEventListener('resize', () => {
-                width = canvas.width = canvas.offsetWidth;
-                height = canvas.height = canvas.offsetHeight;
-            });
-
-            const particles = Array.from({ length: 45 }, () => ({
-                x: Math.random() * width,
-                y: Math.random() * height,
-                vx: (Math.random() - 0.5) * 0.7,
-                vy: (Math.random() - 0.5) * 0.7,
-                radius: Math.random() * 2 + 1.2
-            }));
-
-            function animate() {
-                ctx.clearRect(0, 0, width, height);
-                ctx.fillStyle = 'rgba(226, 165, 58, 0.4)';
-                ctx.strokeStyle = 'rgba(226, 165, 58, 0.15)';
-                ctx.lineWidth = 1;
-
-                particles.forEach((p, index) => {
-                    p.x += p.vx;
-                    p.y += p.vy;
-
-                    if (p.x < 0 || p.x > width) p.vx *= -1;
-                    if (p.y < 0 || p.y > height) p.vy *= -1;
-
-                    ctx.beginPath();
-                    ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-                    ctx.fill();
-
-                    for (let j = index + 1; j < particles.length; j++) {
-                        const p2 = particles[j];
-                        const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
-                        if (dist < 130) {
-                            ctx.beginPath();
-                            ctx.moveTo(p.x, p.y);
-                            ctx.lineTo(p2.x, p2.y);
-                            ctx.stroke();
-                        }
-                    }
-                });
-                requestAnimationFrame(animate);
-            }
-            animate();
-        }
-    </script>
-
-    <!-- Client-Side Starred / Pinned Tools Manager (LocalStorage) -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const STORAGE_KEY = 'ai_tool_suite_favorites';
-            
-            function getFavorites() {
-                try {
-                    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-                } catch(e) { return []; }
-            }
-
-            function saveFavorites(favs) {
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(favs));
-            }
-
-            const cards = document.querySelectorAll('.tool-card');
-            const favorites = getFavorites();
-
-            cards.forEach(card => {
-                const href = card.getAttribute('href');
-                const isStarred = favorites.includes(href);
-
-                // Create star button
-                const starBtn = document.createElement('button');
-                starBtn.className = `tool-star ${isStarred ? 'starred' : ''}`;
-                starBtn.innerHTML = isStarred ? '★' : '☆';
-                starBtn.title = isStarred ? 'Unpin tool' : 'Pin to favorites';
-                
-                starBtn.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    const currentFavs = getFavorites();
-                    if (currentFavs.includes(href)) {
-                        const updated = currentFavs.filter(h => h !== href);
-                        saveFavorites(updated);
-                        starBtn.classList.remove('starred');
-                        starBtn.innerHTML = '☆';
-                        starBtn.title = 'Pin to favorites';
-                    } else {
-                        currentFavs.push(href);
-                        saveFavorites(currentFavs);
-                        starBtn.classList.add('starred');
-                        starBtn.innerHTML = '★';
-                        starBtn.title = 'Unpin tool';
-                    }
-                    renderStarredSection();
-                });
-
-                card.appendChild(starBtn);
-            });
-
-            function renderStarredSection() {
-                const starredSection = document.getElementById('starredSection');
-                const starredGrid = document.getElementById('starredGrid');
-                const starredCount = document.getElementById('starredCount');
-                const favorites = getFavorites();
-
-                if (!starredSection || !starredGrid) return;
-
-                if (favorites.length === 0) {
-                    starredSection.style.display = 'none';
-                    return;
-                }
-
-                starredSection.style.display = 'block';
-                starredCount.textContent = `${favorites.length} tool${favorites.length > 1 ? 's' : ''}`;
-                starredGrid.innerHTML = '';
-
-                favorites.forEach(href => {
-                    const originalCard = document.querySelector(`.tool-card[href="${href}"]`);
-                    if (originalCard) {
-                        const clone = originalCard.cloneNode(true);
-                        // Update star in clone
-                        const cloneStar = clone.querySelector('.tool-star');
-                        if (cloneStar) {
-                            cloneStar.classList.add('starred');
-                            cloneStar.innerHTML = '★';
-                            cloneStar.addEventListener('click', (e) => {
-                                e.preventDefault();
-                                e.stopPropagation();
-                                const currentFavs = getFavorites().filter(h => h !== href);
-                                saveFavorites(currentFavs);
-                                // update original card star
-                                const origCard = document.querySelector(`.tool-card[href="${href}"] .tool-star`);
-                                if (origCard) {
-                                    origCard.classList.remove('starred');
-                                    origCard.innerHTML = '☆';
-                                }
-                                renderStarredSection();
-                            });
-                        }
-                        starredGrid.appendChild(clone);
-                    }
-                });
-            }
-
-            renderStarredSection();
-        });
-    </script>
 </body>
 </html>

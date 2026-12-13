@@ -1,0 +1,74 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 860px; margin: 0 auto; color: #f0f0f4; }
+.grad-preview { width: 100%; height: 180px; border-radius: 8px; border: 1px solid #22222a; margin-bottom: 18px; transition: background 0.15s ease; }
+.grad-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.grad-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 6px; }
+.grad-field input[type="color"] { width: 100%; height: 40px; background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 2px; cursor: pointer; }
+.grad-field select, .grad-field input[type="range"] { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; }
+.grad-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.grad-preset { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 5px 12px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+.grad-preset:hover { border-color: #e2a53a; color: #e2a53a; }
+.grad-code { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 14px; color: #38bdf8; font-family: 'IBM Plex Mono', monospace; font-size: 13px; margin-bottom: 12px; word-break: break-all; }
+.grad-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 18px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; margin-right: 8px; }
+.grad-btn:hover { background: #f0be63; }
+</style>
+<div class="tool-container">
+    <div id="gradPreview" class="grad-preview"></div>
+    <div class="grad-presets">
+        <button class="grad-preset" onclick="setGrad('#e2a53a','#ef4444',135,'linear')">Amber Sunset</button>
+        <button class="grad-preset" onclick="setGrad('#38bdf8','#6366f1',135,'linear')">Cyber Blue</button>
+        <button class="grad-preset" onclick="setGrad('#10b981','#06b6d4',90,'linear')">Emerald Wave</button>
+        <button class="grad-preset" onclick="setGrad('#a855f7','#ec4899',45,'radial')">Neon Radial</button>
+    </div>
+    <div class="grad-controls">
+        <div class="grad-field">
+            <label>Gradient Type</label>
+            <select id="gradType" onchange="updateGradient()">
+                <option value="linear">Linear Gradient</option>
+                <option value="radial">Radial Gradient</option>
+            </select>
+        </div>
+        <div class="grad-field">
+            <label>Angle: <span id="angleVal">135</span>deg</label>
+            <input type="range" id="gradAngle" min="0" max="360" value="135" oninput="updateGradient()">
+        </div>
+        <div class="grad-field">
+            <label>Start Color</label>
+            <input type="color" id="gradC1" value="#e2a53a" oninput="updateGradient()">
+        </div>
+        <div class="grad-field">
+            <label>End Color</label>
+            <input type="color" id="gradC2" value="#38bdf8" oninput="updateGradient()">
+        </div>
+    </div>
+    <div id="gradCode" class="grad-code"></div>
+    <button class="grad-btn" onclick="copyGradient(this)">Copy CSS</button>
+</div>
+<script>
+function setGrad(c1, c2, angle, type) {
+    document.getElementById('gradC1').value = c1;
+    document.getElementById('gradC2').value = c2;
+    document.getElementById('gradAngle').value = angle;
+    document.getElementById('gradType').value = type;
+    updateGradient();
+}
+function updateGradient() {
+    const type = document.getElementById('gradType').value;
+    const angle = document.getElementById('gradAngle').value;
+    const c1 = document.getElementById('gradC1').value;
+    const c2 = document.getElementById('gradC2').value;
+    document.getElementById('angleVal').textContent = angle;
+    const bg = type === 'linear' ? `linear-gradient(${angle}deg, ${c1}, ${c2})` : `radial-gradient(circle, ${c1}, ${c2})`;
+    document.getElementById('gradPreview').style.background = bg;
+    document.getElementById('gradCode').textContent = `background: ${bg};`;
+}
+function copyGradient(btn) {
+    const txt = document.getElementById('gradCode').textContent;
+    navigator.clipboard.writeText(txt).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied CSS!';
+        setTimeout(() => btn.textContent = orig, 1800);
+    });
+}
+updateGradient();
+</script>

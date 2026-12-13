@@ -119,6 +119,14 @@
   "compare-json": "json-diff.html",
   "json-flattener": "json-flattener.html",
   "flatten-json": "json-flattener.html",
+  "robots-txt-generator": "robots-txt-generator.html",
+  "robots-txt": "robots-txt-generator.html",
+  "css-gradient": "css-gradient-generator.html",
+  "css-gradient-generator": "css-gradient-generator.html",
+  "query-string-json": "query-string-json.html",
+  "query-string-to-json": "query-string-json.html",
+  "js-minifier": "js-minifier.html",
+  "javascript-minifier": "js-minifier.html",
   "universal": "universal-converter.html",
   "universal-converter": "universal-converter.html"
 }
