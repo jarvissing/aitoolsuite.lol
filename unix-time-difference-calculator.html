@@ -724,15 +724,15 @@
         <!-- Tool Widget Surface -->
         <div class="tool-surface">
             <style>
-.tool-container { font-family: system-ui, -apple-system, sans-serif; background: #f8f9fa; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 800px; margin: 0 auto; color: #333; }
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 800px; margin: 0 auto; color: #f0f0f4; }
 .tool-container .row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; align-items: center; }
-.tool-container input[type="text"] { flex-grow: 1; background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px; box-sizing: border-box; font-family: monospace; }
-.tool-container button { background: #4361ee; color: white; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; font-size: 14px; transition: background 0.2s; white-space: nowrap; }
-.tool-container button:hover { background: #324ccc; }
-.tool-container .outputs { display: grid; grid-template-columns: 1fr; gap: 10px; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #ddd; }
-.tool-container .output-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+.tool-container input[type="text"] { flex-grow: 1; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 8px; padding: 10px; box-sizing: border-box; font-family: monospace; }
+.tool-container button { background: #e2a53a; color: #08080a; font-weight: 600; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; font-size: 14px; transition: background 0.2s; white-space: nowrap; }
+.tool-container button:hover { background: #f0be63; }
+.tool-container .outputs { display: grid; grid-template-columns: 1fr; gap: 10px; background: #08080a; color: #f0f0f4; padding: 15px; border-radius: 8px; border: 1px solid #22222a; }
+.tool-container .output-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #22222a; padding-bottom: 10px; }
 .tool-container .output-row:last-child { border-bottom: none; padding-bottom: 0; }
-.tool-container .label { font-weight: bold; color: #555; }
+.tool-container .label { font-weight: bold; color: #8c8c9a; }
 .tool-container .val { font-family: monospace; }
 </style>
 <div class="tool-container">
@@ -901,7 +901,7 @@ setNow();
             <h2 class="section-title">Explore Related Tools</h2>
             <div class="related-grid">
                 
-                <a href="/unix-timestamp-converter.html" class="related-card">
+                <a href="/timestamp-converter.html" class="related-card">
                     <span>Unix Timestamp Converter</span>
                 </a>
                 

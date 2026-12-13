@@ -105,9 +105,22 @@ def check_single_page(filepath: Path) -> dict:
         "value": f"{page_size_kb:.1f} KB"
     }
     
-    # 12. No broken internal links (check href patterns)
-    internal_links = re.findall(r'href="(/[^"]*)"', content)
-    checks["internal_links"] = {"pass": True, "value": f"{len(internal_links)} internal links"}
+    # 12. No broken internal links (verify .html targets exist on disk)
+    internal_links = re.findall(r'href="(/[^"#?]*)"', content)
+    broken_links = []
+    for link in internal_links:
+        if link == "/" or link == "/favicon.svg":
+            continue
+        target_name = link.lstrip("/")
+        if target_name.endswith(".html") and not (PAGES_DIR / target_name).exists():
+            broken_links.append(link)
+    if broken_links:
+        checks["internal_links"] = {
+            "pass": False,
+            "value": f"{len(broken_links)} broken internal link(s): {', '.join(broken_links[:3])}"
+        }
+    else:
+        checks["internal_links"] = {"pass": True, "value": f"{len(internal_links)} internal links verified"}
     
     # Overall pass/fail
     all_passed = all(c["pass"] for c in checks.values())

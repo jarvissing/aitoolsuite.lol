@@ -1,9 +1,77 @@
 """Tool page generation and publishing module."""
 
 import json
+import re
 from pathlib import Path
 from jinja2 import Environment, FileSystemLoader
 from config.settings import PAGES_DIR, SITE_NAME, TEMPLATES_DIR, QUEUE_PATH, SITE_URL
+
+
+RELATED_SLUG_ALIASES = {
+    "diff-checker": "diff-checker-and-text-compare",
+    "unix-timestamp-converter": "timestamp-converter",
+    "tailwind-css-color-palette-generator": "tailwind-color-palette-generator",
+    "tailwind-css-palette-generator": "tailwind-color-palette-generator",
+    "tailwind-color-palette": "tailwind-color-palette-generator",
+    "sql-formatter": "sql-formatter-and-beautifier",
+    "sql-formatter-beautifier": "sql-formatter-and-beautifier",
+    "json-to-typescript-interface-generator": "json-to-typescript-generator",
+    "json-to-typescript-interface": "json-to-typescript-generator",
+    "json-to-typescript-interfaces": "json-to-typescript-generator",
+    "svg-optimizer": "svg-optimizer-and-viewer",
+    "env-to-json-environment-converter": "env-to-json-converter",
+    "ai-prompt-token-counter": "ai-prompt-token-estimator",
+    "ascii-to-binary-converter": "ascii-binary-converter",
+    "base64-string-encoder": "base64-encoder",
+    "css-grid-layout-generator": "css-grid-generator",
+    "csv-to-markdown-table": "csv-to-markdown-table-converter",
+    "curl-to-javascript-fetch-converter": "curl-to-fetch-converter",
+    "dns-lookup-tool": "subdomain-finder-and-dns-lookup",
+    "dns-record-lookup": "subdomain-finder-and-dns-lookup",
+    "favicon-generator": "svg-to-png-converter",
+    "hex-to-rgb-and-hsl-color-converter": "hex-to-rgb-converter",
+    "html-entity-encoder-decoder": "html-entity-encoder",
+    "image-to-base64-data-uri-converter": "base64-image-encoder",
+    "json-formatter-validator": "json-formatter",
+    "json-to-go-struct-converter": "json-to-go-struct",
+    "json-to-rust-struct-converter": "json-to-rust-struct",
+    "json-to-yaml-data-converter": "json-to-yaml-converter",
+    "jwt-decoder": "jwt-decoder-and-debugger",
+    "llm-context-calculator": "llm-context-window-calculator",
+    "markdown-live-previewer": "markdown-previewer",
+    "markdown-table-to-json-array-converter": "markdown-table-to-json",
+    "openai-structured-outputs-json-schema-generator": "openai-json-schema-generator",
+    "regex-cheat-sheet-and-tester": "regex-tester-and-cheat-sheet",
+    "regex-tester": "regex-tester-and-cheat-sheet",
+    "url-encoder-decoder": "url-encoder",
+    "url-encoder-and-decoder": "url-encoder",
+    "url-parser-query-extractor": "url-parser-and-query-params",
+    "url-parser-query-parameter-extractor": "url-parser-and-query-params",
+    "url-parser-query-string-extractor": "url-parser-and-query-params",
+    "uuid-v4-generator": "uuid-generator",
+}
+
+
+def resolve_related_slug(rt_name: str, existing_slugs: set[str]) -> str | None:
+    """Resolve a human-readable related tool name to an existing HTML slug."""
+    normalized = re.sub(r"[^a-z0-9]+", "-", rt_name.lower()).strip("-")
+    if normalized in existing_slugs:
+        return normalized
+    aliased = RELATED_SLUG_ALIASES.get(normalized)
+    if aliased and aliased in existing_slugs:
+        return aliased
+    tokens = [t for t in normalized.split("-") if len(t) > 1]
+    if not tokens:
+        return None
+    best_slug = None
+    best_score = 0
+    for candidate in existing_slugs:
+        cand_tokens = set(candidate.split("-"))
+        overlap = sum(1 for t in tokens if t in cand_tokens)
+        if overlap == len(tokens) and overlap > best_score:
+            best_score = overlap
+            best_slug = candidate
+    return best_slug
 
 def build_tool_page(keyword: str, tool_name: str, description: str, category: str, faq_items: str, related_tools: str = "", tool_type: str = "") -> str:
     """
@@ -41,10 +109,17 @@ def build_tool_page(keyword: str, tool_name: str, description: str, category: st
     page_url = f"{SITE_URL}/{slug}.html"
     category_slug = category.lower().replace(" ", "-").replace("&", "and")
 
+    existing_slugs = {
+        f.stem for f in PAGES_DIR.glob("*.html")
+        if f.stem not in ("index", "404", "privacy", "terms", "about", "contact", "admin-ignore")
+    }
     related_tool_list = []
+    seen_related = set()
     for rt in related_list:
-        rt_slug = rt.lower().replace(" ", "-")
-        related_tool_list.append({"name": rt, "slug": rt_slug})
+        rt_slug = resolve_related_slug(rt, existing_slugs)
+        if rt_slug and rt_slug != slug and rt_slug not in seen_related:
+            seen_related.add(rt_slug)
+            related_tool_list.append({"name": rt, "slug": rt_slug})
 
     # Load the correct widget HTML based on tool_type
     widget_html = ""

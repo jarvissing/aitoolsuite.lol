@@ -744,7 +744,7 @@
     height: 250px;
     background: #09090b;
     border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 12px;
+    border-radius: 8px;
     padding: 14px;
     color: #f8fafc;
     font-family: 'JetBrains Mono', monospace;
@@ -753,15 +753,14 @@
     box-sizing: border-box;
     line-height: 1.5;
 }
-.jsx-textarea:focus { outline: none; border-color: #3b82f6; }
+.jsx-textarea:focus { outline: none; border-color: #e2a53a; }
 .jsx-toolbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 .jsx-btn {
-    background: #3b82f6;
-    color: #fff;
+    background: #e2a53a; color: #08080a; font-weight: 600;
     border: none;
     border-radius: 8px;
     padding: 8px 16px;
@@ -780,7 +779,7 @@
     font-weight: 600;
     cursor: pointer;
 }
-.jsx-copy-btn:hover { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+.jsx-copy-btn:hover { background: rgba(226, 165, 58, 0.2); color: #93c5fd; }
 </style>
 
 <div class="jsx-container">
@@ -934,7 +933,7 @@ document.addEventListener('DOMContentLoaded', convertToJSX);
                     <span>HTML Entity Encoder</span>
                 </a>
                 
-                <a href="/json-to-typescript-interface-generator.html" class="related-card">
+                <a href="/json-to-typescript-generator.html" class="related-card">
                     <span>JSON to TypeScript Interface Generator</span>
                 </a>
                 

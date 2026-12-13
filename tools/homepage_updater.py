@@ -30,14 +30,14 @@ def extract_tool_info(filepath: Path) -> dict:
         description += "..."
     
     category = "Developer Tools"
-    if any(word in slug for word in ["word", "case", "lorem", "text", "counter", "markdown"]):
-        category = "Text Tools"
-    elif any(word in slug for word in ["color", "gradient", "favicon", "image", "svg", "css", "px", "rem"]):
-        category = "Design Tools"
-    elif any(word in slug for word in ["token", "prompt", "llm", "ai", "cost"]):
-        category = "AI Utilities"
-    elif any(word in slug for word in ["meta", "robots", "sitemap", "seo", "schema"]):
+    if any(word in slug for word in ["meta", "robots", "sitemap", "seo", "schema", "slug"]) and "json-schema" not in slug:
         category = "SEO Tools"
+    elif any(word in slug for word in ["token", "prompt", "llm", "ai", "cost", "embedding"]):
+        category = "AI Utilities"
+    elif any(word in slug for word in ["color", "gradient", "favicon", "image", "svg", "css", "px", "rem", "rgb", "hsl", "hex"]):
+        category = "Design Tools"
+    elif any(word in slug for word in ["word", "case", "lorem", "text", "counter", "markdown", "repeater", "line"]):
+        category = "Text Tools"
     
     return {
         "slug": slug,

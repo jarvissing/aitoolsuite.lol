@@ -737,7 +737,7 @@
     background: #121216;
     border: 1px solid rgba(255, 255, 255, 0.08);
     padding: 16px;
-    border-radius: 12px;
+    border-radius: 8px;
     margin-bottom: 16px;
 }
 .fb-group {
@@ -762,11 +762,11 @@
     outline: none;
     cursor: pointer;
 }
-.fb-select:focus { border-color: #3b82f6; }
+.fb-select:focus { border-color: #e2a53a; }
 .fb-preview-box {
     background: #09090b;
     border: 2px dashed rgba(255, 255, 255, 0.15);
-    border-radius: 12px;
+    border-radius: 8px;
     padding: 16px;
     min-height: 220px;
     margin-bottom: 16px;
@@ -775,7 +775,7 @@
     overflow: auto;
 }
 .fb-item {
-    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    background: linear-gradient(135deg, #e2a53a, #1d4ed8);
     color: #fff;
     font-weight: 800;
     font-size: 1.1rem;
@@ -785,7 +785,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    box-shadow: 0 4px 12px rgba(226, 165, 58, 0.3);
     user-select: none;
 }
 .fb-item:nth-child(2) { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
@@ -797,7 +797,7 @@
     position: relative;
     background: #121216;
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 12px;
+    border-radius: 8px;
     padding: 16px;
 }
 .fb-code {
@@ -811,8 +811,7 @@
     position: absolute;
     top: 12px;
     right: 12px;
-    background: #3b82f6;
-    color: #fff;
+    background: #e2a53a; color: #08080a; font-weight: 600;
     border: none;
     border-radius: 6px;
     padding: 6px 14px;
@@ -1009,7 +1008,7 @@ document.addEventListener('DOMContentLoaded', updateFlexbox);
                     <span>JSON Formatter</span>
                 </a>
                 
-                <a href="/diff-checker.html" class="related-card">
+                <a href="/diff-checker-and-text-compare.html" class="related-card">
                     <span>Diff Checker</span>
                 </a>
                 

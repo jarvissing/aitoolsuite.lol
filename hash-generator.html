@@ -724,13 +724,13 @@
         <!-- Tool Widget Surface -->
         <div class="tool-surface">
             <style>
-.tool-container { font-family: system-ui, -apple-system, sans-serif; background: #f8f9fa; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 800px; margin: 0 auto; color: #333; }
-.tool-container textarea { width: 100%; background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px; box-sizing: border-box; font-family: inherit; margin-bottom: 20px; min-height: 100px; resize: vertical; }
-.tool-container .hash-row { display: flex; align-items: stretch; margin-bottom: 10px; background: #fff; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; }
-.tool-container .hash-label { background: #eee; padding: 10px 15px; font-weight: bold; display: flex; align-items: center; min-width: 80px; justify-content: center; }
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 800px; margin: 0 auto; color: #f0f0f4; }
+.tool-container textarea { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 8px; padding: 10px; box-sizing: border-box; font-family: inherit; margin-bottom: 20px; min-height: 100px; resize: vertical; }
+.tool-container .hash-row { display: flex; align-items: stretch; margin-bottom: 10px; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 8px; overflow: hidden; }
+.tool-container .hash-label { background: #1e1e28; padding: 10px 15px; font-weight: bold; display: flex; align-items: center; min-width: 80px; justify-content: center; }
 .tool-container .hash-val { flex-grow: 1; padding: 10px 15px; font-family: monospace; overflow-x: auto; white-space: nowrap; display: flex; align-items: center; }
-.tool-container button { background: #4361ee; color: white; border: none; padding: 10px 15px; border-radius: 0; cursor: pointer; font-size: 12px; transition: background 0.2s; margin: 0; }
-.tool-container button:hover { background: #324ccc; }
+.tool-container button { background: #e2a53a; color: #08080a; font-weight: 600; border: none; padding: 10px 15px; border-radius: 0; cursor: pointer; font-size: 12px; transition: background 0.2s; margin: 0; }
+.tool-container button:hover { background: #f0be63; }
 </style>
 <div class="tool-container">
     <textarea id="hash-input" placeholder="Enter text to hash..." oninput="updateHashes()"></textarea>
