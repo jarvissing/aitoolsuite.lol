@@ -8,9 +8,10 @@
     "search_demand": 96,
     "faq_items": "Does it support both linear and radial gradients?:::Yes, switch between linear-gradient and radial-gradient with live angle and color updates.|||Are vendor prefixes needed?:::Modern browsers natively support standard CSS linear-gradient and radial-gradient syntax.|||Can I copy the CSS rule directly?:::Yes, click 'Copy CSS' to copy the complete background property.",
     "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Picker",
-    "status": "pending",
+    "status": "published",
     "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.205738"
+    "discovered_at": "2026-12-13T11:16:33.205738",
+    "published_at": "2026-12-14T00:20:02.226908"
   },
   {
     "keyword": "javascript minifier online",
