@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "css gradient generator",
-    "tool_name": "CSS Linear & Radial Gradient Generator",
-    "description": "Create custom CSS linear and radial gradients with interactive color stops, angle slider, and instant CSS copy.",
-    "category": "Design Tools",
-    "tool_type": "css-gradient",
-    "search_demand": 96,
-    "faq_items": "Does it support both linear and radial gradients?:::Yes, switch between linear-gradient and radial-gradient with live angle and color updates.|||Are vendor prefixes needed?:::Modern browsers natively support standard CSS linear-gradient and radial-gradient syntax.|||Can I copy the CSS rule directly?:::Yes, click 'Copy CSS' to copy the complete background property.",
-    "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Picker",
-    "status": "published",
-    "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.205738",
-    "published_at": "2026-12-14T00:20:02.226908"
-  },
-  {
     "keyword": "javascript minifier online",
     "tool_name": "JavaScript Minifier & Compressor",
     "description": "Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.",
@@ -22,9 +8,10 @@
     "search_demand": 96,
     "faq_items": "Does it preserve string literals and template strings?:::Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.|||Are my scripts uploaded anywhere?:::No, minification executes 100% client-side in browser memory.|||How much size can I save?:::The savings badge displays exact percentage and byte reductions immediately.",
     "related_tools": "CSS Minifier,HTML Minifier,JSON Minifier",
-    "status": "pending",
+    "status": "published",
     "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.206731"
+    "discovered_at": "2026-12-13T11:16:33.206731",
+    "published_at": "2026-12-15T05:55:11.596379"
   },
   {
     "keyword": "query string to json converter",
@@ -311,6 +298,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "css gradient generator",
+    "tool_name": "CSS Linear & Radial Gradient Generator",
+    "description": "Create custom CSS linear and radial gradients with interactive color stops, angle slider, and instant CSS copy.",
+    "category": "Design Tools",
+    "tool_type": "css-gradient",
+    "search_demand": 96,
+    "faq_items": "Does it support both linear and radial gradients?:::Yes, switch between linear-gradient and radial-gradient with live angle and color updates.|||Are vendor prefixes needed?:::Modern browsers natively support standard CSS linear-gradient and radial-gradient syntax.|||Can I copy the CSS rule directly?:::Yes, click 'Copy CSS' to copy the complete background property.",
+    "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Picker",
+    "status": "published",
+    "priority_score": 96,
+    "discovered_at": "2026-12-13T11:16:33.205738",
+    "published_at": "2026-12-14T00:20:02.226908"
   },
   {
     "keyword": "robots txt generator",
