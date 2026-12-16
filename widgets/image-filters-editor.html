@@ -1,0 +1,86 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ief-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 20px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.ief-drop:hover { border-color: #e2a53a; }
+.ief-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.ief-controls label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.ief-controls input[type="range"] { width: 100%; }
+.ief-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.ief-btn-sec { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 7px 12px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+.ief-btn-sec:hover { border-color: #e2a53a; color: #e2a53a; }
+.ief-prev { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px; text-align: center; margin-bottom: 14px; display: none; }
+.ief-prev canvas { max-width: 100%; max-height: 300px; border-radius: 4px; }
+.ief-dl { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; display: none; }
+</style>
+<div class="tool-container">
+    <div class="ief-drop" onclick="document.getElementById('iefFile').click()">
+        <input type="file" id="iefFile" accept="image/*" style="display:none;" onchange="loadIefImage(this.files[0])">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop or select an image to blur, filter, rotate, or flip</div>
+        <div style="font-size:12px; color:#8c8c9a;">Live HTML5 Canvas editing &bull; Instant PNG export</div>
+    </div>
+    <div class="ief-controls">
+        <div><label>Blur: <span id="vBlur">0</span>px</label><input type="range" id="fBlur" min="0" max="20" value="0" oninput="renderIef()"></div>
+        <div><label>Grayscale: <span id="vGray">0</span>%</label><input type="range" id="fGray" min="0" max="100" value="0" oninput="renderIef()"></div>
+        <div><label>Brightness: <span id="vBright">100</span>%</label><input type="range" id="fBright" min="30" max="200" value="100" oninput="renderIef()"></div>
+        <div><label>Contrast: <span id="vCont">100</span>%</label><input type="range" id="fCont" min="30" max="200" value="100" oninput="renderIef()"></div>
+    </div>
+    <div class="ief-btns">
+        <button class="ief-btn-sec" onclick="iefRot=(iefRot+90)%360; renderIef();">Rotate +90deg</button>
+        <button class="ief-btn-sec" onclick="iefFlipH=!iefFlipH; renderIef();">Flip Horizontal</button>
+        <button class="ief-btn-sec" onclick="iefFlipV=!iefFlipV; renderIef();">Flip Vertical</button>
+        <button class="ief-btn-sec" onclick="resetIef()">Reset All</button>
+    </div>
+    <div id="iefPrev" class="ief-prev"><canvas id="iefCanvas"></canvas></div>
+    <button id="iefDl" class="ief-dl" onclick="dlIef()">Download Edited Image</button>
+</div>
+<script>
+let iefImg = null, iefName = 'edited', iefRot = 0, iefFlipH = false, iefFlipV = false;
+function loadIefImage(file) {
+    if (!file) return;
+    iefName = file.name.replace(/\.[^.]+$/, '');
+    const r = new FileReader();
+    r.onload = ev => { const i = new Image(); i.onload = () => { iefImg = i; renderIef(); }; i.src = ev.target.result; };
+    r.readAsDataURL(file);
+}
+function resetIef() {
+    document.getElementById('fBlur').value = 0;
+    document.getElementById('fGray').value = 0;
+    document.getElementById('fBright').value = 100;
+    document.getElementById('fCont').value = 100;
+    iefRot = 0; iefFlipH = false; iefFlipV = false;
+    renderIef();
+}
+function renderIef() {
+    const b = document.getElementById('fBlur').value;
+    const g = document.getElementById('fGray').value;
+    const br = document.getElementById('fBright').value;
+    const ct = document.getElementById('fCont').value;
+    document.getElementById('vBlur').textContent = b;
+    document.getElementById('vGray').textContent = g;
+    document.getElementById('vBright').textContent = br;
+    document.getElementById('vCont').textContent = ct;
+    if (!iefImg) return;
+    const c = document.getElementById('iefCanvas');
+    const swap = iefRot === 90 || iefRot === 270;
+    c.width = swap ? iefImg.height : iefImg.width;
+    c.height = swap ? iefImg.width : iefImg.height;
+    const ctx = c.getContext('2d');
+    ctx.save();
+    ctx.filter = `blur(${b}px) grayscale(${g}%) brightness(${br}%) contrast(${ct}%)`;
+    ctx.translate(c.width / 2, c.height / 2);
+    ctx.rotate(iefRot * Math.PI / 180);
+    ctx.scale(iefFlipH ? -1 : 1, iefFlipV ? -1 : 1);
+    ctx.drawImage(iefImg, -iefImg.width / 2, -iefImg.height / 2);
+    ctx.restore();
+    document.getElementById('iefPrev').style.display = 'block';
+    document.getElementById('iefDl').style.display = 'inline-block';
+}
+function dlIef() {
+    document.getElementById('iefCanvas').toBlob(blob => {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${iefName}-edited.png`;
+        a.click();
+    }, 'image/png');
+}
+</script>

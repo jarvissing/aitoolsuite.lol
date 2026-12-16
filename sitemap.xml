@@ -211,6 +211,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/exif-privacy-stripper.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/favicon-generator.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
@@ -277,7 +283,19 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/image-filter-and-blur-editor.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/image-format-converter.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/image-palette-extractor.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -427,13 +445,37 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/pdf-metadata-editor.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/pdf-page-organizer.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/pdf-signer-online.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/pdf-splitter-online.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/pdf-to-image-converter.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/pdf-watermark-and-page-numbers.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -488,6 +530,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/rot13-cipher-encoder.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/screen-recorder-online.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -590,6 +638,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/uuid-generator.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/voice-recorder-online.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>

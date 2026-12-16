@@ -1,0 +1,73 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ex-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 24px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.ex-drop:hover { border-color: #e2a53a; }
+.ex-report { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #f0f0f4; margin-bottom: 14px; display: none; white-space: pre-wrap; }
+.ex-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; display: none; }
+</style>
+<div class="tool-container">
+    <div class="ex-drop" onclick="document.getElementById('exFile').click()">
+        <input type="file" id="exFile" accept="image/jpeg,image/png,image/webp" style="display:none;" onchange="inspectAndStripExif(this.files[0])">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop a photo (JPG/PNG/WebP) to inspect &amp; strip EXIF / GPS data</div>
+        <div style="font-size:12px; color:#8c8c9a;">Removes camera model, GPS coordinates, software tags &amp; timestamps locally</div>
+    </div>
+    <pre id="exReport" class="ex-report"></pre>
+    <button id="exDlBtn" class="ex-btn" onclick="downloadCleanPhoto()">Download Clean Photo (Zero Metadata)</button>
+</div>
+<script>
+let exCleanBlob = null, exFileName = 'photo', exExt = 'jpg';
+function inspectJpegSegments(buf) {
+    const view = new DataView(buf);
+    if (view.byteLength < 4 || view.getUint16(0) !== 0xFFD8) return { isJpeg: false, segments: [] };
+    let off = 2, found = [];
+    while (off + 4 < view.byteLength) {
+        const marker = view.getUint16(off);
+        if (marker === 0xFFDA || marker === 0xFFD9) break;
+        const len = view.getUint16(off + 2);
+        if (marker >= 0xFFE1 && marker <= 0xFFEF) {
+            const label = new TextDecoder().decode(new Uint8Array(buf, off + 4, Math.min(12, Math.max(0, len - 2)))).replace(/[^\x20-\x7E]/g, '');
+            found.push(`0x${marker.toString(16).toUpperCase()} (${len} bytes)${label ? ': ' + label : ''}`);
+        }
+        off += 2 + len;
+    }
+    return { isJpeg: true, segments: found };
+}
+async function inspectAndStripExif(file) {
+    if (!file) return;
+    exFileName = file.name.replace(/\.[^.]+$/, '');
+    exExt = file.type === 'image/png' ? 'png' : file.type === 'image/webp' ? 'webp' : 'jpg';
+    const buf = await file.arrayBuffer();
+    const scan = inspectJpegSegments(buf);
+    const rpt = document.getElementById('exReport');
+    let lines = [
+        `File: ${file.name} (${(file.size/1024).toFixed(1)} KB)`,
+        `Detected Metadata Segments: ${scan.isJpeg ? (scan.segments.length ? scan.segments.join(', ') : 'None') : 'Container stripped via Canvas re-encode'}`
+    ];
+    const r = new FileReader();
+    r.onload = ev => {
+        const img = new Image();
+        img.onload = () => {
+            const c = document.createElement('canvas');
+            c.width = img.width; c.height = img.height;
+            c.getContext('2d').drawImage(img, 0, 0);
+            const mime = exExt === 'png' ? 'image/png' : exExt === 'webp' ? 'image/webp' : 'image/jpeg';
+            c.toBlob(blob => {
+                exCleanBlob = blob;
+                lines.push(`Clean Output: ${img.width}x${img.height} (${(blob.size/1024).toFixed(1)} KB) • 0 EXIF/GPS tags remaining`);
+                rpt.textContent = lines.join('\n');
+                rpt.style.display = 'block';
+                document.getElementById('exDlBtn').style.display = 'inline-block';
+            }, mime, 0.94);
+        };
+        img.src = ev.target.result;
+    };
+    r.readAsDataURL(file);
+}
+function downloadCleanPhoto() {
+    if (!exCleanBlob) return;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(exCleanBlob);
+    a.download = `${exFileName}-no-exif.${exExt}`;
+    a.click();
+}
+</script>

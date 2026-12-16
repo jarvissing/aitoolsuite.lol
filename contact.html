@@ -226,6 +226,11 @@
             <a href="/terms.html">Terms of Service</a>
         </div>
     </footer>
+    <script>
+        if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
 </body>
 
 </html>

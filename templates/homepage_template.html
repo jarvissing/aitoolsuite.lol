@@ -13,6 +13,8 @@
     <link rel="canonical" href="{{ site_url }}/">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23141418'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23e2a53a' stroke='%23e2a53a' stroke-width='2'/%3E%3C/svg%3E">
     <link rel="alternate icon" href="/favicon.svg">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#e2a53a">
     
     <!-- JSON-LD: WebSite & Sitelinks Searchbox Schema -->
     <script type="application/ld+json">
@@ -1580,14 +1582,19 @@
                 suggestions = [
                     { name: 'Merge PDFs', url: '/pdf-merger-online.html' },
                     { name: 'Split / Extract PDF', url: '/pdf-splitter-online.html' },
+                    { name: 'PDF to PNG/JPG', url: '/pdf-to-image-converter.html' },
+                    { name: 'Sign PDF', url: '/pdf-signer-online.html' },
+                    { name: 'Watermark / Numbers', url: '/pdf-watermark-and-page-numbers.html' },
                     { name: 'Rotate / Delete Pages', url: '/pdf-page-organizer.html' }
                 ];
             } else if (['png', 'jpg', 'jpeg', 'webp', 'bmp'].includes(ext)) {
                 suggestions = [
                     { name: 'Compress Image', url: '/image-compressor-online.html' },
+                    { name: 'Strip EXIF / GPS', url: '/exif-privacy-stripper.html' },
+                    { name: 'Blur / Rotate / Filters', url: '/image-filter-and-blur-editor.html' },
                     { name: 'Convert PNG/JPG/WebP', url: '/image-format-converter.html' },
-                    { name: 'Resize Image', url: '/image-resizer-online.html' },
-                    { name: 'Convert Image to PDF', url: '/image-to-pdf-converter.html' }
+                    { name: 'Extract Color Palette', url: '/image-palette-extractor.html' },
+                    { name: 'Convert to PDF', url: '/image-to-pdf-converter.html' }
                 ];
             } else if (ext === 'svg') {
                 suggestions = [
@@ -1743,5 +1750,10 @@
         }
     </script>
     <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>
+        if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
 </body>
 </html>

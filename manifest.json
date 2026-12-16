@@ -1,0 +1,17 @@
+{
+  "name": "aitoolsuite — In-Browser Utility Workbench",
+  "short_name": "aitoolsuite",
+  "description": "Free offline-ready PDF, image, developer, and AI utilities running 100% locally inside your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#e2a53a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -141,6 +141,15 @@
   "image-to-pdf": "image-to-pdf.html",
   "pdf-page-organizer": "pdf-page-organizer.html",
   "rotate-pdf": "pdf-page-organizer.html",
+  "pdf-to-image": "pdf-to-image.html",
+  "pdf-watermark": "pdf-watermark.html",
+  "pdf-signer": "pdf-signer.html",
+  "pdf-metadata-editor": "pdf-metadata-editor.html",
+  "exif-stripper": "exif-stripper.html",
+  "image-filters-editor": "image-filters-editor.html",
+  "image-palette-extractor": "image-palette-extractor.html",
+  "screen-recorder": "screen-recorder.html",
+  "voice-recorder": "voice-recorder.html",
   "universal": "universal-converter.html",
   "universal-converter": "universal-converter.html"
 }

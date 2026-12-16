@@ -1,0 +1,67 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 900px; margin: 0 auto; color: #f0f0f4; }
+.p2i-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 26px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.p2i-drop:hover { border-color: #e2a53a; }
+.p2i-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+@media (max-width: 640px) { .p2i-opts { grid-template-columns: 1fr; } }
+.p2i-opts label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.p2i-opts select { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; }
+.p2i-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin-top: 14px; }
+.p2i-card { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 10px; text-align: center; }
+.p2i-card img { width: 100%; height: auto; border-radius: 4px; margin-bottom: 8px; border: 1px solid #22222a; }
+.p2i-dl { display: inline-block; background: #e2a53a; color: #08080a; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 4px; text-decoration: none; }
+.p2i-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #38bdf8; margin-bottom: 10px; }
+</style>
+<div class="tool-container">
+    <div class="p2i-drop" onclick="document.getElementById('p2iFile').click()">
+        <input type="file" id="p2iFile" accept="application/pdf" style="display:none;" onchange="renderPdfToImages(this.files[0])">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop a PDF file or click to render pages as PNG / JPG</div>
+        <div style="font-size:12px; color:#8c8c9a;">Converts every page locally in browser memory &bull; Zero server uploads</div>
+    </div>
+    <div class="p2i-opts">
+        <div>
+            <label>Output Image Format</label>
+            <select id="p2iFmt"><option value="image/png">PNG (Crisp Text)</option><option value="image/jpeg">JPG (Smaller Size)</option></select>
+        </div>
+        <div>
+            <label>Render Resolution</label>
+            <select id="p2iScale"><option value="1.5">Standard (1.5x)</option><option value="2" selected>High Res (2x)</option><option value="3">Ultra Sharp (3x)</option></select>
+        </div>
+    </div>
+    <div id="p2iStatus" class="p2i-status"></div>
+    <div id="p2iGrid" class="p2i-grid"></div>
+</div>
+<script>
+if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+}
+async function renderPdfToImages(file) {
+    if (!file) return;
+    const st = document.getElementById('p2iStatus');
+    const grid = document.getElementById('p2iGrid');
+    grid.innerHTML = '';
+    if (!window.pdfjsLib) { st.textContent = 'PDF renderer still loading, try again.'; return; }
+    st.textContent = 'Rendering PDF pages locally...';
+    const base = file.name.replace(/\.pdf$/i, '');
+    const buf = await file.arrayBuffer();
+    const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+    const fmt = document.getElementById('p2iFmt').value;
+    const ext = fmt === 'image/png' ? 'png' : 'jpg';
+    const scale = Number(document.getElementById('p2iScale').value) || 2;
+    const maxPages = Math.min(pdf.numPages, 30);
+    st.textContent = `Rendered ${maxPages} of ${pdf.numPages} page(s) in browser.`;
+    for (let i = 1; i <= maxPages; i++) {
+        const page = await pdf.getPage(i);
+        const vp = page.getViewport({ scale });
+        const canvas = document.createElement('canvas');
+        canvas.width = vp.width; canvas.height = vp.height;
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+        const dataUrl = canvas.toDataURL(fmt, 0.92);
+        const card = document.createElement('div');
+        card.className = 'p2i-card';
+        card.innerHTML = `<img src="${dataUrl}" alt="Page ${i}"><div style="font-size:12px;color:#8c8c9a;margin-bottom:6px;">Page ${i} (${vp.width.toFixed(0)}x${vp.height.toFixed(0)})</div><a class="p2i-dl" href="${dataUrl}" download="${base}-page-${i}.${ext}">Download ${ext.toUpperCase()}</a>`;
+        grid.appendChild(card);
+    }
+}
+</script>

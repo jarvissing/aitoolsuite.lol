@@ -27,7 +27,8 @@ ALLOWED_CATEGORIES = {
         "rust", "go", "flexbox", "http", "rot13", "cipher", "sorter", "sort",
         "flattener", "repeater", "octal", "base", "xml", "csv", "data", "encoder",
         "javascript", "js", "query", "toml", "ini", "hmac", "docker", "nginx",
-        "webhook", "graphql", "oauth", "cookie", "header", "nanoid", "cron", "chmod"
+        "webhook", "graphql", "oauth", "cookie", "header", "nanoid", "cron", "chmod",
+        "screen", "voice", "recorder", "audio", "video"
     ],
     "AI Utilities": [
         "token", "prompt", "llm", "embedding", "cost", "model", "context", "ai",
@@ -41,10 +42,11 @@ ALLOWED_CATEGORIES = {
     "Design Tools": [
         "color", "gradient", "svg", "favicon", "palette", "contrast", "image", "px",
         "rem", "hex", "rgb", "hsl", "hsv", "shadow", "grid", "glassmorphism", "blur",
-        "border", "radius", "blob", "shades", "tints", "clamp", "flexbox"
+        "border", "radius", "blob", "shades", "tints", "clamp", "flexbox", "exif", "filter",
+        "screen", "voice", "recorder"
     ],
     "PDF Tools": [
-        "pdf", "document", "page", "merge", "split", "compress"
+        "pdf", "document", "page", "merge", "split", "compress", "watermark", "sign", "metadata"
     ],
     "SEO Tools": [
         "meta", "sitemap", "robots", "schema", "ogimage", "canonical", "redirect",
@@ -535,6 +537,98 @@ HIGH_DEMAND_EXPANSIONS = [
         "search_demand": 97,
         "faq_items": "Which favicon sizes are generated?:::Generates 16x16, 32x32, 180x180 (Apple Touch Icon), and 512x512 PNG icons.|||Can I upload my own logo image?:::Yes, upload any image or design one live using text/emoji and custom hex colors.|||Does it provide HTML head tags?:::Yes, copy the ready-to-paste link tags directly into your site head.",
         "related_tools": "SVG Optimizer and Viewer,Image Resizer Online,OG Meta Tag Generator"
+    },
+    # --- Wave A/B/C: Deep PDF, Privacy EXIF, Image Studio & Offline Recorders ---
+    {
+        "keyword": "pdf to image converter",
+        "tool_name": "PDF to PNG & JPG Image Converter",
+        "description": "Render every page of a PDF into high-resolution PNG or JPG images 100% locally in your browser with zero uploads.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-to-image",
+        "search_demand": 99,
+        "faq_items": "Can I control output image resolution?:::Yes, choose Standard (1.5x), High Res (2x), or Ultra Sharp (3x) rendering scale.|||Are PDF pages uploaded to a server?:::No. Rendering runs locally inside your browser using client-side PDF rendering.|||Can I export both PNG and JPG?:::Yes, select PNG for crisp text or JPG for smaller file sizes.",
+        "related_tools": "Merge PDF Files Online,Split PDF and Extract Pages,Images to PDF Converter"
+    },
+    {
+        "keyword": "pdf watermark and page numbers",
+        "tool_name": "Add Watermark & Page Numbers to PDF",
+        "description": "Stamp diagonal confidential text watermarks and clean Page X of N footers onto PDFs locally with zero uploads.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-watermark",
+        "search_demand": 98,
+        "faq_items": "Can I add both watermarks and page numbers together?:::Yes, configure custom watermark text/opacity and page number alignment in one pass.|||Does it leave a third-party brand mark?:::Never. Only the watermark text you type is added.|||Is my PDF transmitted anywhere?:::No, processing stays in local browser memory.",
+        "related_tools": "Merge PDF Files Online,PDF Page Organizer,Sign PDF Online"
+    },
+    {
+        "keyword": "pdf signer online",
+        "tool_name": "Sign PDF Online (Draw Signature Privately)",
+        "description": "Draw your signature with mouse or touch and stamp it directly onto any PDF page locally with zero server uploads.",
+        "category": "PDF Tools",
+        "tool_name_short": "Sign PDF",
+        "tool_type": "pdf-signer",
+        "search_demand": 99,
+        "faq_items": "Is my signature or document uploaded?:::No. Drawing and embedding your signature into the PDF executes 100% locally inside your browser.|||Can I choose which page and corner to sign?:::Yes, select any target page, corner placement, width, and ink color.|||Does it work on mobile touchscreens?:::Yes, supports pointer and touch drawing.",
+        "related_tools": "Merge PDF Files Online,PDF Watermark Tool,PDF Page Organizer"
+    },
+    {
+        "keyword": "pdf metadata editor",
+        "tool_name": "PDF Metadata Viewer & Privacy Stripper",
+        "description": "Inspect, edit, or completely strip hidden Title, Author, Subject, and Creator metadata from PDF files in-browser.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-metadata-editor",
+        "search_demand": 97,
+        "faq_items": "Why strip PDF metadata before sharing?:::PDFs often store your name, computer username, and authoring software tags inside hidden document properties.|||Can I strip all metadata in one click?:::Yes, click Strip All Metadata & Download to wipe Title, Author, Subject, and Creator fields cleanly.|||Are files uploaded?:::Zero uploads — runs purely in browser memory.",
+        "related_tools": "Merge PDF Files Online,EXIF Privacy Stripper,Split PDF and Extract Pages"
+    },
+    {
+        "keyword": "exif privacy stripper",
+        "tool_name": "Photo EXIF Viewer & GPS Privacy Stripper",
+        "description": "Scan photos for hidden EXIF/APP1 metadata segments and strip GPS coordinates, camera model, and timestamps offline.",
+        "category": "Design Tools",
+        "tool_type": "exif-stripper",
+        "search_demand": 99,
+        "faq_items": "What personal data is hidden in photos?:::Smartphone photos often contain exact GPS latitude/longitude coordinates, device model, and capture timestamps in EXIF headers.|||How does this remove EXIF safely?:::It scans JPEG metadata segments and re-encodes a clean pixel canvas without any EXIF/GPS tags.|||Does my photo ever leave my device?:::Never. Everything executes locally in browser memory.",
+        "related_tools": "Image Compressor Online,Image Format Converter,PDF Metadata Editor"
+    },
+    {
+        "keyword": "image filter and blur editor",
+        "tool_name": "Image Blur, Grayscale, Rotate & Flip Editor",
+        "description": "Apply blur, grayscale, brightness/contrast adjustments, 90-degree rotations, and horizontal/vertical flips privately in-browser.",
+        "category": "Design Tools",
+        "tool_type": "image-filters-editor",
+        "search_demand": 98,
+        "faq_items": "Does editing work without uploading photos?:::Yes, all filters and transforms use local HTML5 Canvas rendering.|||Can I rotate and flip images cleanly?:::Includes 1-click Rotate +90deg, Flip Horizontal, and Flip Vertical controls.|||Which format does it export?:::Downloads crisp lossless PNG output immediately.",
+        "related_tools": "Image Compressor Online,Image Resizer Online,EXIF Privacy Stripper"
+    },
+    {
+        "keyword": "image palette extractor",
+        "tool_name": "Image Color Palette & Hex Extractor",
+        "description": "Extract dominant colors from any photo, logo, or UI screenshot with 1-click HEX copying and CSS custom properties.",
+        "category": "Design Tools",
+        "tool_type": "image-palette-extractor",
+        "search_demand": 98,
+        "faq_items": "How are dominant colors extracted?:::Downsamples the uploaded image onto an HTML5 Canvas locally and groups frequent pixel buckets into clean hex swatches.|||Can I export CSS variables?:::Yes, ready-to-paste :root CSS custom properties are generated automatically.|||Are screenshots sent to a server?:::No, extraction stays inside your browser.",
+        "related_tools": "Color Shades Generator,Tailwind Color Palette Generator,Color Contrast Checker"
+    },
+    {
+        "keyword": "screen recorder online",
+        "tool_name": "100% Offline Screen & Tab Recorder",
+        "description": "Record your screen, application window, or browser tab with optional audio locally in browser RAM. Zero uploads, zero time caps.",
+        "category": "Design Tools",
+        "tool_type": "screen-recorder",
+        "search_demand": 99,
+        "faq_items": "Is any video uploaded to the cloud?:::No. Recording uses your browser's native getDisplayMedia and MediaRecorder APIs entirely in local RAM.|||Are there time limits or watermarks?:::Zero time caps and zero watermarks.|||What video format is downloaded?:::Exports standard .webm video directly from your browser.",
+        "related_tools": "Voice Recorder Online,Image Compressor Online,Image Blur and Filters"
+    },
+    {
+        "keyword": "voice recorder online",
+        "tool_name": "100% Offline Voice & Audio Recorder",
+        "description": "Record microphone voice memos locally with a live Web Audio waveform visualizer and instant .webm download.",
+        "category": "Design Tools",
+        "tool_type": "voice-recorder",
+        "search_demand": 98,
+        "faq_items": "Does audio stay on my device?:::Yes, microphone capture uses Web Audio API and MediaRecorder locally with zero server transmission.|||Does it show a live audio waveform?:::Yes, renders real-time waveform bars while recording.|||Do I need to install software or extensions?:::No, runs directly in modern desktop and mobile browsers.",
+        "related_tools": "Screen Recorder Online,Image Compressor Online,Word Counter"
     }
 ]
 

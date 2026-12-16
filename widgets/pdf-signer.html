@@ -1,0 +1,82 @@
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.psig-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 20px 16px; text-align: center; cursor: pointer; margin-bottom: 14px; }
+.psig-drop:hover { border-color: #e2a53a; }
+.psig-pad-wrap { background: #ffffff; border: 2px solid #22222a; border-radius: 6px; padding: 6px; margin-bottom: 12px; }
+#psigCanvas { width: 100%; height: 150px; display: block; cursor: crosshair; touch-action: none; }
+.psig-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.psig-opts label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.psig-opts input, .psig-opts select { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+.psig-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 18px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; margin-right: 8px; }
+.psig-btn-sec { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 10px 16px; border-radius: 4px; font-size: 13px; cursor: pointer; }
+.psig-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; margin-left: 8px; }
+</style>
+<div class="tool-container">
+    <div class="psig-drop" onclick="document.getElementById('psigFile').click()">
+        <input type="file" id="psigFile" accept="application/pdf" style="display:none;" onchange="loadSignPdf(this.files[0])">
+        <div id="psigLabel" style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop a PDF to sign or click to select</div>
+        <div style="font-size:12px; color:#8c8c9a;">Draw your signature below and stamp it locally &bull; Zero uploads</div>
+    </div>
+    <label style="display:block; font-size:12px; font-weight:600; color:#8c8c9a; margin-bottom:6px;">Draw Your Signature (Black / Blue Ink)</label>
+    <div class="psig-pad-wrap">
+        <canvas id="psigCanvas" width="760" height="150"></canvas>
+    </div>
+    <div class="psig-opts">
+        <div><label>Target Page</label><input type="number" id="psigPage" value="1" min="1"></div>
+        <div><label>Placement Corner</label><select id="psigPos"><option value="br">Bottom Right</option><option value="bl">Bottom Left</option><option value="bc">Bottom Center</option></select></div>
+        <div><label>Signature Width (pt)</label><input type="number" id="psigWidth" value="160" min="60" max="400"></div>
+        <div><label>Ink Color</label><select id="psigInk" onchange="inkColor=this.value"><option value="#0f172a">Black Ink</option><option value="#1d4ed8">Blue Ink</option></select></div>
+    </div>
+    <div>
+        <button class="psig-btn" onclick="signAndSavePdf()">Sign &amp; Download PDF</button>
+        <button class="psig-btn-sec" onclick="clearSigPad()">Clear Pad</button>
+        <span id="psigStatus" class="psig-status"></span>
+    </div>
+</div>
+<script>
+let psigBytes = null, psigName = 'signed', inkColor = '#0f172a', drawing = false;
+const pad = document.getElementById('psigCanvas');
+const pctx = pad.getContext('2d');
+pctx.lineWidth = 3; pctx.lineCap = 'round'; pctx.lineJoin = 'round';
+function getPos(e) {
+    const r = pad.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    return { x: (clientX - r.left) * (pad.width / r.width), y: (clientY - r.top) * (pad.height / r.height) };
+}
+pad.addEventListener('pointerdown', e => { drawing = true; const p = getPos(e); pctx.strokeStyle = inkColor; pctx.beginPath(); pctx.moveTo(p.x, p.y); });
+pad.addEventListener('pointermove', e => { if (!drawing) return; const p = getPos(e); pctx.lineTo(p.x, p.y); pctx.stroke(); });
+window.addEventListener('pointerup', () => drawing = false);
+function clearSigPad() { pctx.clearRect(0, 0, pad.width, pad.height); }
+async function loadSignPdf(f) {
+    if (!f) return;
+    psigName = f.name.replace(/\.pdf$/i, '');
+    psigBytes = await f.arrayBuffer();
+    const doc = await PDFLib.PDFDocument.load(psigBytes, { ignoreEncryption: true });
+    document.getElementById('psigLabel').textContent = `Loaded: ${f.name} (${doc.getPageCount()} pages)`;
+    document.getElementById('psigPage').max = doc.getPageCount();
+}
+async function signAndSavePdf() {
+    const st = document.getElementById('psigStatus');
+    if (!psigBytes) { st.style.color = '#f87171'; st.textContent = 'Upload a PDF first.'; return; }
+    const pngBytes = await new Promise(res => pad.toBlob(b => b.arrayBuffer().then(res), 'image/png'));
+    const doc = await PDFLib.PDFDocument.load(psigBytes, { ignoreEncryption: true });
+    const sigImg = await doc.embedPng(pngBytes);
+    const pages = doc.getPages();
+    const idx = Math.min(pages.length - 1, Math.max(0, (parseInt(document.getElementById('psigPage').value, 10) || 1) - 1));
+    const page = pages[idx];
+    const { width } = page.getSize();
+    const sigW = Number(document.getElementById('psigWidth').value) || 160;
+    const sigH = sigW * (pad.height / pad.width);
+    const pos = document.getElementById('psigPos').value;
+    const x = pos === 'bl' ? 40 : pos === 'bc' ? (width - sigW) / 2 : width - sigW - 40;
+    page.drawImage(sigImg, { x, y: 42, width: sigW, height: sigH });
+    const out = await doc.save();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([out], { type: 'application/pdf' }));
+    a.download = `${psigName}-signed.pdf`;
+    a.click();
+    st.style.color = '#34d399'; st.textContent = `Signed page ${idx + 1}!`;
+}
+</script>

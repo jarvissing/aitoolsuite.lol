@@ -1,0 +1,75 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.vr-wave { width: 100%; height: 90px; background: #08080a; border: 1px solid #22222a; border-radius: 6px; margin-bottom: 14px; display: block; }
+.vr-controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+.vr-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.vr-stop { background: #ef4444; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; display: none; }
+.vr-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #38bdf8; }
+.vr-audio { width: 100%; margin-bottom: 12px; display: none; }
+.vr-dl { display: none; background: #1e1e28; border: 1px solid #e2a53a; color: #e2a53a; padding: 9px 18px; border-radius: 4px; font-size: 13px; font-weight: 600; text-decoration: none; }
+</style>
+<div class="tool-container">
+    <canvas id="vrWave" class="vr-wave" width="760" height="90"></canvas>
+    <div class="vr-controls">
+        <button id="vrStart" class="vr-btn" onclick="startVoiceRec()">Start Microphone Recording</button>
+        <button id="vrStop" class="vr-stop" onclick="stopVoiceRec()">Stop Recording</button>
+        <span id="vrStatus" class="vr-status">Ready &bull; 100% offline Web Audio recording</span>
+    </div>
+    <audio id="vrAudio" class="vr-audio" controls></audio>
+    <a id="vrDl" class="vr-dl">Download Voice Recording (.webm)</a>
+</div>
+<script>
+let vrRec = null, vrChunks = [], vrStream = null, vrAnim = null;
+async function startVoiceRec() {
+    const st = document.getElementById('vrStatus');
+    try {
+        vrStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        vrChunks = [];
+        vrRec = new MediaRecorder(vrStream);
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const src = ctx.createMediaStreamSource(vrStream);
+        const analyser = ctx.createAnalyser();
+        analyser.fftSize = 256;
+        src.connect(analyser);
+        const data = new Uint8Array(analyser.frequencyBinCount);
+        const c = document.getElementById('vrWave');
+        const g = c.getContext('2d');
+        function draw() {
+            vrAnim = requestAnimationFrame(draw);
+            analyser.getByteTimeDomainData(data);
+            g.fillStyle = '#08080a'; g.fillRect(0, 0, c.width, c.height);
+            g.lineWidth = 2; g.strokeStyle = '#e2a53a'; g.beginPath();
+            const slice = c.width / data.length;
+            for (let i = 0; i < data.length; i++) {
+                const y = (data[i] / 128.0) * (c.height / 2);
+                if (i === 0) g.moveTo(0, y); else g.lineTo(i * slice, y);
+            }
+            g.stroke();
+        }
+        draw();
+        vrRec.ondataavailable = e => { if (e.data.size > 0) vrChunks.push(e.data); };
+        vrRec.onstop = () => {
+            cancelAnimationFrame(vrAnim);
+            const blob = new Blob(vrChunks, { type: 'audio/webm' });
+            const url = URL.createObjectURL(blob);
+            const aud = document.getElementById('vrAudio');
+            aud.src = url; aud.style.display = 'block';
+            const dl = document.getElementById('vrDl');
+            dl.href = url; dl.download = `voice-memo-${Date.now()}.webm`; dl.style.display = 'inline-block';
+            st.textContent = `Recorded ${(blob.size/1024).toFixed(1)} KB locally`;
+            document.getElementById('vrStart').style.display = 'inline-block';
+            document.getElementById('vrStop').style.display = 'none';
+            if (vrStream) vrStream.getTracks().forEach(t => t.stop());
+        };
+        vrRec.start();
+        st.textContent = 'Recording microphone locally...';
+        document.getElementById('vrStart').style.display = 'none';
+        document.getElementById('vrStop').style.display = 'inline-block';
+    } catch (e) {
+        st.textContent = 'Microphone error: ' + e.message;
+    }
+}
+function stopVoiceRec() {
+    if (vrRec && vrRec.state !== 'inactive') vrRec.stop();
+}
+</script>

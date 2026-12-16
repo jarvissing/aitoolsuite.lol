@@ -1,0 +1,56 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.sr-controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.sr-btn-rec { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.sr-btn-stop { background: #ef4444; color: #ffffff; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; display: none; }
+.sr-opt { font-size: 13px; color: #8c8c9a; display: inline-flex; align-items: center; gap: 6px; }
+.sr-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; margin-bottom: 12px; }
+.sr-video { width: 100%; max-height: 360px; background: #08080a; border: 1px solid #22222a; border-radius: 6px; display: none; margin-bottom: 12px; }
+.sr-dl { display: none; background: #1e1e28; border: 1px solid #e2a53a; color: #e2a53a; padding: 9px 18px; border-radius: 4px; font-size: 13px; font-weight: 600; text-decoration: none; }
+</style>
+<div class="tool-container">
+    <div class="sr-controls">
+        <button id="srStart" class="sr-btn-rec" onclick="startScreenRec()">Start Screen Recording</button>
+        <button id="srStop" class="sr-btn-stop" onclick="stopScreenRec()">Stop Recording</button>
+        <label class="sr-opt"><input type="checkbox" id="srAudio" checked> Include System / Tab Audio</label>
+    </div>
+    <div id="srStatus" class="sr-status">Ready &bull; Recorded locally in browser RAM (zero server uploads)</div>
+    <video id="srPreview" class="sr-video" controls></video>
+    <a id="srDl" class="sr-dl">Download Recording (.webm)</a>
+</div>
+<script>
+let srRecorder = null, srChunks = [], srStream = null;
+async function startScreenRec() {
+    const st = document.getElementById('srStatus');
+    try {
+        const wantAudio = document.getElementById('srAudio').checked;
+        srStream = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: wantAudio });
+        srChunks = [];
+        srRecorder = new MediaRecorder(srStream);
+        srRecorder.ondataavailable = e => { if (e.data.size > 0) srChunks.push(e.data); };
+        srRecorder.onstop = () => {
+            const blob = new Blob(srChunks, { type: 'video/webm' });
+            const url = URL.createObjectURL(blob);
+            const vid = document.getElementById('srPreview');
+            vid.src = url; vid.style.display = 'block';
+            const dl = document.getElementById('srDl');
+            dl.href = url; dl.download = `screen-recording-${Date.now()}.webm`; dl.style.display = 'inline-block';
+            st.textContent = `Saved locally (${(blob.size/1048576).toFixed(2)} MB WebM)`;
+            document.getElementById('srStart').style.display = 'inline-block';
+            document.getElementById('srStop').style.display = 'none';
+            if (srStream) srStream.getTracks().forEach(t => t.stop());
+        };
+        srStream.getVideoTracks()[0].onended = stopScreenRec;
+        srRecorder.start();
+        st.textContent = 'Recording in progress...';
+        document.getElementById('srStart').style.display = 'none';
+        document.getElementById('srStop').style.display = 'inline-block';
+    } catch (e) {
+        st.style.color = '#f87171';
+        st.textContent = 'Permission cancelled or unsupported: ' + e.message;
+    }
+}
+function stopScreenRec() {
+    if (srRecorder && srRecorder.state !== 'inactive') srRecorder.stop();
+}
+</script>

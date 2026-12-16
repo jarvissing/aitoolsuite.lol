@@ -36,7 +36,7 @@ def extract_tool_info(filepath: Path) -> dict:
         category = "SEO Tools"
     elif any(word in slug for word in ["token", "prompt", "llm", "ai", "cost", "embedding"]):
         category = "AI Utilities"
-    elif any(word in slug for word in ["color", "gradient", "favicon", "image", "svg", "css", "px", "rem", "rgb", "hsl", "hex"]):
+    elif any(word in slug for word in ["color", "gradient", "favicon", "image", "svg", "css", "px", "rem", "rgb", "hsl", "hex", "exif", "palette", "filter", "blur", "recorder", "screen", "voice"]):
         category = "Design Tools"
     elif any(word in slug for word in ["word", "case", "lorem", "text", "counter", "markdown", "repeater", "line"]):
         category = "Text Tools"
@@ -45,8 +45,10 @@ def extract_tool_info(filepath: Path) -> dict:
     intent_aliases = []
     if "pdf" in slug:
         intent_aliases.extend(["pdf", "document", "shrink", "combine", "extract", "rotate", "delete page"])
-    if "image" in slug or "favicon" in slug or "svg" in slug:
-        intent_aliases.extend(["photo", "picture", "png", "jpg", "webp", "compress", "shrink", "resize", "icon"])
+    if "image" in slug or "favicon" in slug or "svg" in slug or "exif" in slug or "palette" in slug:
+        intent_aliases.extend(["photo", "picture", "png", "jpg", "webp", "compress", "shrink", "resize", "icon", "privacy", "gps", "metadata"])
+    if "recorder" in slug or "screen" in slug or "voice" in slug:
+        intent_aliases.extend(["record", "video", "audio", "mic", "microphone", "capture", "webm", "offline", "no upload"])
     if "json" in slug:
         intent_aliases.extend(["pretty", "beautify", "validate", "lint", "parse", "api", "object"])
     if "jwt" in slug:

@@ -54,6 +54,14 @@ RELATED_SLUG_ALIASES = {
     "images-to-pdf-converter": "image-to-pdf-converter",
     "png-jpg-webp-converter": "image-format-converter",
     "image-resizer-and-cropper": "image-resizer-online",
+    "pdf-to-png-jpg": "pdf-to-image-converter",
+    "pdf-watermark-tool": "pdf-watermark-and-page-numbers",
+    "sign-pdf-online": "pdf-signer-online",
+    "exif-metadata-stripper": "exif-privacy-stripper",
+    "image-blur-and-filters": "image-filter-and-blur-editor",
+    "image-color-palette-extractor": "image-palette-extractor",
+    "offline-screen-recorder": "screen-recorder-online",
+    "offline-voice-recorder": "voice-recorder-online",
 }
 
 

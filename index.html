@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 96+ free tools.">
+    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 105+ free tools.">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench">
     <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
@@ -13,6 +13,8 @@
     <link rel="canonical" href="https://aitoolsuite.lol/">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23141418'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23e2a53a' stroke='%23e2a53a' stroke-width='2'/%3E%3C/svg%3E">
     <link rel="alternate icon" href="/favicon.svg">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#e2a53a">
     
     <!-- JSON-LD: WebSite & Sitelinks Searchbox Schema -->
     <script type="application/ld+json">
@@ -1059,7 +1061,7 @@
         <header>
             <div class="lab-status-badge">
                 <span class="pulse-dot"></span>
-                <span>96 In-Browser Utilities Active &bull; Zero Server Latency</span>
+                <span>105 In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
             <h1>Everything You Need. Right in Your Browser.</h1>
             <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
@@ -1127,7 +1129,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search 96 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search 105 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
@@ -1150,15 +1152,15 @@
 
             <!-- Category Filter Pills -->
             <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">96</span></button>
+                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">105</span></button>
                 
-                <button class="cat-pill" id="pill-pdf-tools" onclick="filterByCategory('pdf-tools')">PDF Tools <span class="pill-cnt">4</span></button>
+                <button class="cat-pill" id="pill-pdf-tools" onclick="filterByCategory('pdf-tools')">PDF Tools <span class="pill-cnt">8</span></button>
                 
                 <button class="cat-pill" id="pill-ai-utilities" onclick="filterByCategory('ai-utilities')">AI Utilities <span class="pill-cnt">8</span></button>
                 
                 <button class="cat-pill" id="pill-developer-tools" onclick="filterByCategory('developer-tools')">Developer Tools <span class="pill-cnt">46</span></button>
                 
-                <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">24</span></button>
+                <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">29</span></button>
                 
                 <button class="cat-pill" id="pill-text-tools" onclick="filterByCategory('text-tools')">Text Tools <span class="pill-cnt">11</span></button>
                 
@@ -1236,11 +1238,11 @@
         <section id="pdf-tools" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">PDF Tools</h2>
-                <span class="category-count">4 tools</span>
+                <span class="category-count">8 tools</span>
             </div>
             <div class="tools-grid">
                 
-                <a href="/image-to-pdf-converter.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="image-to-pdf-converter" data-tags="combine compress delete page document extract icon jpg pdf photo picture png resize rotate shrink webp" onclick="recordToolVisit('image-to-pdf-converter', 'Images to PDF Converter (JPG/PNG to PDF)', 'PDF Tools')">
+                <a href="/image-to-pdf-converter.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="image-to-pdf-converter" data-tags="combine compress delete page document extract gps icon jpg metadata pdf photo picture png privacy resize rotate shrink webp" onclick="recordToolVisit('image-to-pdf-converter', 'Images to PDF Converter (JPG/PNG to PDF)', 'PDF Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">PDF TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-to-pdf-converter', 'Images to PDF Converter (JPG/PNG to PDF)', 'PDF Tools')">&#9734;</button>
@@ -1266,6 +1268,19 @@
                     </div>
                 </a>
                 
+                <a href="/pdf-metadata-editor.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-metadata-editor" data-tags="block ai combine crawler delete page document extract google pdf rotate seo shrink social preview" onclick="recordToolVisit('pdf-metadata-editor', 'PDF Metadata Viewer &amp; Privacy Stripper', 'PDF Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">PDF TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'pdf-metadata-editor', 'PDF Metadata Viewer &amp; Privacy Stripper', 'PDF Tools')">&#9734;</button>
+                    </div>
+                    <h3>PDF Metadata Viewer & Privacy Stripper</h3>
+                    <p>Inspect, edit, or completely strip hidden Title, Author, Subject, and Creator metadata from PDF files in-brows...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
                 <a href="/pdf-page-organizer.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-page-organizer" data-tags="combine delete page document extract pdf rotate shrink" onclick="recordToolVisit('pdf-page-organizer', 'PDF Page Rotator &amp; Delete Pages Tool', 'PDF Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">PDF TOOLS</span>
@@ -1279,6 +1294,19 @@
                     </div>
                 </a>
                 
+                <a href="/pdf-signer-online.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-signer-online" data-tags="combine delete page document extract pdf rotate shrink" onclick="recordToolVisit('pdf-signer-online', 'Sign PDF Online (Draw Signature Privately)', 'PDF Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">PDF TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'pdf-signer-online', 'Sign PDF Online (Draw Signature Privately)', 'PDF Tools')">&#9734;</button>
+                    </div>
+                    <h3>Sign PDF Online (Draw Signature Privately)</h3>
+                    <p>Draw your signature with mouse or touch and stamp it directly onto any PDF page locally with zero server uploa...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
                 <a href="/pdf-splitter-online.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-splitter-online" data-tags="combine delete page document extract pdf rotate shrink" onclick="recordToolVisit('pdf-splitter-online', 'Split PDF &amp; Extract Pages Online', 'PDF Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">PDF TOOLS</span>
@@ -1286,6 +1314,32 @@
                     </div>
                     <h3>Split PDF & Extract Pages Online</h3>
                     <p>Extract specific page ranges or split every PDF page into separate files locally in your browser without uploa...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/pdf-to-image-converter.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-to-image-converter" data-tags="combine compress delete page document extract gps icon jpg metadata pdf photo picture png privacy resize rotate shrink webp" onclick="recordToolVisit('pdf-to-image-converter', 'PDF to PNG &amp; JPG Image Converter', 'PDF Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">PDF TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'pdf-to-image-converter', 'PDF to PNG &amp; JPG Image Converter', 'PDF Tools')">&#9734;</button>
+                    </div>
+                    <h3>PDF to PNG & JPG Image Converter</h3>
+                    <p>Render every page of a PDF into high-resolution PNG or JPG images 100% locally in your browser with zero uploa...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/pdf-watermark-and-page-numbers.html" class="tool-card" data-category="pdf tools" data-slug="pdf-tools" data-tool-slug="pdf-watermark-and-page-numbers" data-tags="combine delete page document extract pdf rotate shrink" onclick="recordToolVisit('pdf-watermark-and-page-numbers', 'Add Watermark &amp; Page Numbers to PDF', 'PDF Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">PDF TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'pdf-watermark-and-page-numbers', 'Add Watermark &amp; Page Numbers to PDF', 'PDF Tools')">&#9734;</button>
+                    </div>
+                    <h3>Add Watermark & Page Numbers to PDF</h3>
+                    <p>Stamp diagonal confidential text watermarks and clean Page X of N footers onto PDFs locally with zero uploads....</p>
                     <div class="tool-card-bottom">
                         <span>Client-side</span>
                         <span>Use Tool &rarr;</span>
@@ -1393,7 +1447,7 @@
                     </div>
                 </a>
                 
-                <a href="/tailwind-color-palette-generator.html" class="tool-card" data-category="ai utilities" data-slug="ai-utilities" data-tool-slug="tailwind-color-palette-generator" data-tags="" onclick="recordToolVisit('tailwind-color-palette-generator', 'Tailwind CSS Palette Generator', 'AI Utilities')">
+                <a href="/tailwind-color-palette-generator.html" class="tool-card" data-category="ai utilities" data-slug="ai-utilities" data-tool-slug="tailwind-color-palette-generator" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('tailwind-color-palette-generator', 'Tailwind CSS Palette Generator', 'AI Utilities')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">AI UTILITIES</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'tailwind-color-palette-generator', 'Tailwind CSS Palette Generator', 'AI Utilities')">&#9734;</button>
@@ -2020,11 +2074,11 @@
         <section id="design-tools" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">Design Tools</h2>
-                <span class="category-count">24 tools</span>
+                <span class="category-count">29 tools</span>
             </div>
             <div class="tools-grid">
                 
-                <a href="/base64-image-encoder.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="base64-image-encoder" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('base64-image-encoder', 'Image to Base64 Data URI Converter', 'Design Tools')">
+                <a href="/base64-image-encoder.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="base64-image-encoder" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('base64-image-encoder', 'Image to Base64 Data URI Converter', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'base64-image-encoder', 'Image to Base64 Data URI Converter', 'Design Tools')">&#9734;</button>
@@ -2193,7 +2247,20 @@
                     </div>
                 </a>
                 
-                <a href="/favicon-generator.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="favicon-generator" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('favicon-generator', 'Favicon &amp; App Icon Generator', 'Design Tools')">
+                <a href="/exif-privacy-stripper.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="exif-privacy-stripper" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('exif-privacy-stripper', 'Photo EXIF Viewer &amp; GPS Privacy Stripper', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'exif-privacy-stripper', 'Photo EXIF Viewer &amp; GPS Privacy Stripper', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>Photo EXIF Viewer & GPS Privacy Stripper</h3>
+                    <p>Scan photos for hidden EXIF/APP1 metadata segments and strip GPS coordinates, camera model, and timestamps off...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/favicon-generator.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="favicon-generator" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('favicon-generator', 'Favicon &amp; App Icon Generator', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'favicon-generator', 'Favicon &amp; App Icon Generator', 'Design Tools')">&#9734;</button>
@@ -2219,7 +2286,7 @@
                     </div>
                 </a>
                 
-                <a href="/image-compressor-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-compressor-online" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('image-compressor-online', 'Image Compressor &amp; Size Reducer', 'Design Tools')">
+                <a href="/image-compressor-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-compressor-online" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('image-compressor-online', 'Image Compressor &amp; Size Reducer', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-compressor-online', 'Image Compressor &amp; Size Reducer', 'Design Tools')">&#9734;</button>
@@ -2232,7 +2299,20 @@
                     </div>
                 </a>
                 
-                <a href="/image-format-converter.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-format-converter" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('image-format-converter', 'PNG, JPG &amp; WebP Image Format Converter', 'Design Tools')">
+                <a href="/image-filter-and-blur-editor.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-filter-and-blur-editor" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('image-filter-and-blur-editor', 'Image Blur, Grayscale, Rotate &amp; Flip Editor', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-filter-and-blur-editor', 'Image Blur, Grayscale, Rotate &amp; Flip Editor', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>Image Blur, Grayscale, Rotate & Flip Editor</h3>
+                    <p>Apply blur, grayscale, brightness/contrast adjustments, 90-degree rotations, and horizontal/vertical flips pri...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/image-format-converter.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-format-converter" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('image-format-converter', 'PNG, JPG &amp; WebP Image Format Converter', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-format-converter', 'PNG, JPG &amp; WebP Image Format Converter', 'Design Tools')">&#9734;</button>
@@ -2245,7 +2325,20 @@
                     </div>
                 </a>
                 
-                <a href="/image-resizer-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-resizer-online" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('image-resizer-online', 'Image Resizer &amp; Social Presets Tool', 'Design Tools')">
+                <a href="/image-palette-extractor.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-palette-extractor" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('image-palette-extractor', 'Image Color Palette &amp; Hex Extractor', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-palette-extractor', 'Image Color Palette &amp; Hex Extractor', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>Image Color Palette & Hex Extractor</h3>
+                    <p>Extract dominant colors from any photo, logo, or UI screenshot with 1-click HEX copying and CSS custom propert...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/image-resizer-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="image-resizer-online" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('image-resizer-online', 'Image Resizer &amp; Social Presets Tool', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'image-resizer-online', 'Image Resizer &amp; Social Presets Tool', 'Design Tools')">&#9734;</button>
@@ -2258,7 +2351,7 @@
                     </div>
                 </a>
                 
-                <a href="/lorem-image-placeholder-generator.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="lorem-image-placeholder-generator" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('lorem-image-placeholder-generator', 'Dummy Image &amp; SVG Placeholder Generator', 'Design Tools')">
+                <a href="/lorem-image-placeholder-generator.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="lorem-image-placeholder-generator" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('lorem-image-placeholder-generator', 'Dummy Image &amp; SVG Placeholder Generator', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'lorem-image-placeholder-generator', 'Dummy Image &amp; SVG Placeholder Generator', 'Design Tools')">&#9734;</button>
@@ -2310,7 +2403,20 @@
                     </div>
                 </a>
                 
-                <a href="/svg-optimizer-and-viewer.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="svg-optimizer-and-viewer" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('svg-optimizer-and-viewer', 'SVG Optimizer &amp; Viewer', 'Design Tools')">
+                <a href="/screen-recorder-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="screen-recorder-online" data-tags="audio capture mic microphone no upload offline record video webm" onclick="recordToolVisit('screen-recorder-online', '100% Offline Screen &amp; Tab Recorder', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'screen-recorder-online', '100% Offline Screen &amp; Tab Recorder', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>100% Offline Screen & Tab Recorder</h3>
+                    <p>Record your screen, application window, or browser tab with optional audio locally in browser RAM. Zero upload...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/svg-optimizer-and-viewer.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="svg-optimizer-and-viewer" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('svg-optimizer-and-viewer', 'SVG Optimizer &amp; Viewer', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'svg-optimizer-and-viewer', 'SVG Optimizer &amp; Viewer', 'Design Tools')">&#9734;</button>
@@ -2323,13 +2429,26 @@
                     </div>
                 </a>
                 
-                <a href="/svg-to-png-converter.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="svg-to-png-converter" data-tags="compress icon jpg photo picture png resize shrink webp" onclick="recordToolVisit('svg-to-png-converter', 'SVG to PNG High-Resolution Converter', 'Design Tools')">
+                <a href="/svg-to-png-converter.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="svg-to-png-converter" data-tags="compress gps icon jpg metadata photo picture png privacy resize shrink webp" onclick="recordToolVisit('svg-to-png-converter', 'SVG to PNG High-Resolution Converter', 'Design Tools')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">DESIGN TOOLS</span>
                         <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'svg-to-png-converter', 'SVG to PNG High-Resolution Converter', 'Design Tools')">&#9734;</button>
                     </div>
                     <h3>SVG to PNG High-Resolution Converter</h3>
                     <p>Convert vector SVG graphics into high-resolution PNG images (1x, 2x Retina, 4x Ultra-HD) entirely in your brow...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/voice-recorder-online.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="voice-recorder-online" data-tags="audio capture mic microphone no upload offline record video webm" onclick="recordToolVisit('voice-recorder-online', '100% Offline Voice &amp; Audio Recorder', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'voice-recorder-online', '100% Offline Voice &amp; Audio Recorder', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>100% Offline Voice & Audio Recorder</h3>
+                    <p>Record microphone voice memos locally with a live Web Audio waveform visualizer and instant .webm download.</p>
                     <div class="tool-card-bottom">
                         <span>Client-side</span>
                         <span>Use Tool &rarr;</span>
@@ -2594,7 +2713,7 @@
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 96,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 105,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -2875,14 +2994,19 @@
                 suggestions = [
                     { name: 'Merge PDFs', url: '/pdf-merger-online.html' },
                     { name: 'Split / Extract PDF', url: '/pdf-splitter-online.html' },
+                    { name: 'PDF to PNG/JPG', url: '/pdf-to-image-converter.html' },
+                    { name: 'Sign PDF', url: '/pdf-signer-online.html' },
+                    { name: 'Watermark / Numbers', url: '/pdf-watermark-and-page-numbers.html' },
                     { name: 'Rotate / Delete Pages', url: '/pdf-page-organizer.html' }
                 ];
             } else if (['png', 'jpg', 'jpeg', 'webp', 'bmp'].includes(ext)) {
                 suggestions = [
                     { name: 'Compress Image', url: '/image-compressor-online.html' },
+                    { name: 'Strip EXIF / GPS', url: '/exif-privacy-stripper.html' },
+                    { name: 'Blur / Rotate / Filters', url: '/image-filter-and-blur-editor.html' },
                     { name: 'Convert PNG/JPG/WebP', url: '/image-format-converter.html' },
-                    { name: 'Resize Image', url: '/image-resizer-online.html' },
-                    { name: 'Convert Image to PDF', url: '/image-to-pdf-converter.html' }
+                    { name: 'Extract Color Palette', url: '/image-palette-extractor.html' },
+                    { name: 'Convert to PDF', url: '/image-to-pdf-converter.html' }
                 ];
             } else if (ext === 'svg') {
                 suggestions = [
@@ -2991,7 +3115,7 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search 96 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
+            "Search 105 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
             "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
             "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
             "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."
@@ -3038,5 +3162,10 @@
         }
     </script>
     <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>
+        if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
 </body>
 </html>

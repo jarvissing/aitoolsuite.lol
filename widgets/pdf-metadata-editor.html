@@ -1,0 +1,65 @@
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.pm-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 22px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.pm-drop:hover { border-color: #e2a53a; }
+.pm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+@media (max-width: 640px) { .pm-grid { grid-template-columns: 1fr; } }
+.pm-grid label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.pm-grid input { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 9px; box-sizing: border-box; }
+.pm-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 18px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; margin-right: 8px; }
+.pm-btn-sec { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 10px 16px; border-radius: 4px; font-size: 13px; cursor: pointer; }
+.pm-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; margin-left: 8px; }
+</style>
+<div class="tool-container">
+    <div class="pm-drop" onclick="document.getElementById('pmetaFile').click()">
+        <input type="file" id="pmetaFile" accept="application/pdf" style="display:none;" onchange="loadPdfMeta(this.files[0])">
+        <div id="pmetaLabel" style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop a PDF to inspect, edit, or strip hidden metadata</div>
+        <div style="font-size:12px; color:#8c8c9a;">Remove author name, software tags, and creation trace locally</div>
+    </div>
+    <div class="pm-grid">
+        <div><label>Title</label><input type="text" id="pmTitle"></div>
+        <div><label>Author</label><input type="text" id="pmAuthor"></div>
+        <div><label>Subject</label><input type="text" id="pmSubject"></div>
+        <div><label>Creator / Producer App</label><input type="text" id="pmCreator"></div>
+    </div>
+    <div>
+        <button class="pm-btn" onclick="savePdfMeta(false)">Save Updated Metadata</button>
+        <button class="pm-btn-sec" onclick="savePdfMeta(true)">Strip All Metadata &amp; Download</button>
+        <span id="pmMetaStatus" class="pm-status"></span>
+    </div>
+</div>
+<script>
+let pmMetaBytes = null, pmMetaName = 'document';
+async function loadPdfMeta(f) {
+    if (!f) return;
+    pmMetaName = f.name.replace(/\.pdf$/i, '');
+    pmMetaBytes = await f.arrayBuffer();
+    const doc = await PDFLib.PDFDocument.load(pmMetaBytes, { ignoreEncryption: true });
+    document.getElementById('pmTitle').value = doc.getTitle() || '';
+    document.getElementById('pmAuthor').value = doc.getAuthor() || '';
+    document.getElementById('pmSubject').value = doc.getSubject() || '';
+    document.getElementById('pmCreator').value = doc.getCreator() || '';
+    document.getElementById('pmetaLabel').textContent = `Loaded: ${f.name} (${doc.getPageCount()} pages)`;
+}
+async function savePdfMeta(stripAll) {
+    const st = document.getElementById('pmMetaStatus');
+    if (!pmMetaBytes) { st.style.color = '#f87171'; st.textContent = 'Upload a PDF first.'; return; }
+    const doc = await PDFLib.PDFDocument.load(pmMetaBytes, { ignoreEncryption: true });
+    if (stripAll) {
+        doc.setTitle(''); doc.setAuthor(''); doc.setSubject(''); doc.setKeywords([]); doc.setProducer(''); doc.setCreator('');
+    } else {
+        doc.setTitle(document.getElementById('pmTitle').value);
+        doc.setAuthor(document.getElementById('pmAuthor').value);
+        doc.setSubject(document.getElementById('pmSubject').value);
+        doc.setCreator(document.getElementById('pmCreator').value);
+        doc.setProducer('aitoolsuite');
+    }
+    const out = await doc.save();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([out], { type: 'application/pdf' }));
+    a.download = `${pmMetaName}-${stripAll ? 'clean' : 'meta'}.pdf`;
+    a.click();
+    st.style.color = '#34d399'; st.textContent = stripAll ? 'All metadata stripped!' : 'Metadata updated!';
+}
+</script>
