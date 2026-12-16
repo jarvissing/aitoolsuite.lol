@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 92+ free tools.">
+    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 93+ free tools.">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench">
     <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
@@ -1059,7 +1059,7 @@
         <header>
             <div class="lab-status-badge">
                 <span class="pulse-dot"></span>
-                <span>92 In-Browser Utilities Active &bull; Zero Server Latency</span>
+                <span>93 In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
             <h1>Everything You Need. Right in Your Browser.</h1>
             <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
@@ -1127,7 +1127,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search 92 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search 93 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
@@ -1150,7 +1150,7 @@
 
             <!-- Category Filter Pills -->
             <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">92</span></button>
+                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">93</span></button>
                 
                 <button class="cat-pill" id="pill-pdf-tools" onclick="filterByCategory('pdf-tools')">PDF Tools <span class="pill-cnt">4</span></button>
                 
@@ -1160,7 +1160,7 @@
                 
                 <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">23</span></button>
                 
-                <button class="cat-pill" id="pill-text-tools" onclick="filterByCategory('text-tools')">Text Tools <span class="pill-cnt">9</span></button>
+                <button class="cat-pill" id="pill-text-tools" onclick="filterByCategory('text-tools')">Text Tools <span class="pill-cnt">10</span></button>
                 
                 <button class="cat-pill" id="pill-seo-tools" onclick="filterByCategory('seo-tools')">SEO Tools <span class="pill-cnt">3</span></button>
                 
@@ -2316,7 +2316,7 @@
         <section id="text-tools" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">Text Tools</h2>
-                <span class="category-count">9 tools</span>
+                <span class="category-count">10 tools</span>
             </div>
             <div class="tools-grid">
                 
@@ -2392,6 +2392,19 @@
                     </div>
                     <h3>Markdown to HTML Converter & Live Preview</h3>
                     <p>Fast client-side Markdown to HTML converter supporting headings, lists, tables, code blocks, blockquotes, and ...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/string-repeater-tool.html" class="tool-card" data-category="text tools" data-slug="text-tools" data-tool-slug="string-repeater-tool" data-tags="" onclick="recordToolVisit('string-repeater-tool', 'Text &amp; String Multiplier Generator', 'Text Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">TEXT TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'string-repeater-tool', 'Text &amp; String Multiplier Generator', 'Text Tools')">&#9734;</button>
+                    </div>
+                    <h3>Text & String Multiplier Generator</h3>
+                    <p>Repeat any text, word, or character sequence N times with customizable delimiters (newlines, commas, pipes). 1...</p>
                     <div class="tool-card-bottom">
                         <span>Client-side</span>
                         <span>Use Tool &rarr;</span>
@@ -2542,7 +2555,7 @@
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 92,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 93,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -2939,7 +2952,7 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search 92 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
+            "Search 93 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
             "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
             "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
             "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."
