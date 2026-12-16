@@ -8,9 +8,10 @@
     "search_demand": 96,
     "faq_items": "Does it support both linear and radial gradients?:::Yes, switch between linear-gradient and radial-gradient with live angle and color updates.|||Are vendor prefixes needed?:::Modern browsers natively support standard CSS linear-gradient and radial-gradient syntax.|||Can I copy the CSS rule directly?:::Yes, click 'Copy CSS' to copy the complete background property.",
     "related_tools": "CSS Box Shadow Generator,CSS Glassmorphism Generator,Color Picker",
-    "status": "pending",
+    "status": "published",
     "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.205738"
+    "discovered_at": "2026-12-13T11:16:33.205738",
+    "published_at": "2026-12-16T22:24:27.507345"
   },
   {
     "keyword": "javascript minifier online",
@@ -21,9 +22,10 @@
     "search_demand": 96,
     "faq_items": "Does it preserve string literals and template strings?:::Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.|||Are my scripts uploaded anywhere?:::No, minification executes 100% client-side in browser memory.|||How much size can I save?:::The savings badge displays exact percentage and byte reductions immediately.",
     "related_tools": "CSS Minifier,HTML Minifier,JSON Minifier",
-    "status": "pending",
+    "status": "published",
     "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.206731"
+    "discovered_at": "2026-12-13T11:16:33.206731",
+    "published_at": "2026-12-16T22:24:27.507398"
   },
   {
     "keyword": "claude prompt token counter",
@@ -112,9 +114,10 @@
     "search_demand": 95,
     "faq_items": "How are repeated query parameters handled?:::Duplicate keys like tag=dev&tag=ai are automatically grouped into JSON arrays.|||Can I paste a full URL with protocol and path?:::Yes, the parser extracts only the query string portion and ignores fragments.|||Can I convert JSON back to a query string?:::Yes, click JSON to Query String to serialize key-value pairs cleanly.",
     "related_tools": "URL Parser and Query Params,URL Encoder,JSON Formatter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-16T22:22:30.917919"
+    "discovered_at": "2026-12-16T22:22:30.917919",
+    "published_at": "2026-12-16T22:24:27.507406"
   },
   {
     "keyword": "yaml syntax validator",

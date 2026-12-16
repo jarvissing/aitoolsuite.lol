@@ -139,6 +139,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/css-gradient-generator.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/css-grid-generator.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
@@ -284,6 +290,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/image-to-pdf-converter.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/javascript-minifier-online.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -440,6 +452,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/qr-code-generator.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/query-string-to-json-converter.html</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>

@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-16 22:23:16
+  QA REPORT — 2026-12-16 22:24:41
 ============================================================
 
-Found 93 tool pages to check.
+Found 96 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -24,6 +24,7 @@ Found 93 tool pages to check.
 ✅ css-box-shadow-generator — 12/12 checks passed
 ✅ css-flexbox-playground — 12/12 checks passed
 ✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
 ✅ css-grid-generator — 12/12 checks passed
 ✅ css-minifier — 12/12 checks passed
 ✅ css-text-shadow-generator — 12/12 checks passed
@@ -49,6 +50,7 @@ Found 93 tool pages to check.
 ✅ image-format-converter — 12/12 checks passed
 ✅ image-resizer-online — 12/12 checks passed
 ✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
 ✅ json-diff-comparator — 12/12 checks passed
 ✅ json-flattener-tool — 12/12 checks passed
 ✅ json-formatter — 12/12 checks passed
@@ -74,6 +76,7 @@ Found 93 tool pages to check.
 ✅ pdf-splitter-online — 12/12 checks passed
 ✅ px-to-rem-converter — 12/12 checks passed
 ✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
 ✅ regex-pattern-library — 12/12 checks passed
 ✅ regex-tester-and-cheat-sheet — 12/12 checks passed
 ✅ rgb-to-hsl-converter — 12/12 checks passed
@@ -100,9 +103,9 @@ Found 93 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 93/93 tools listed on homepage
+✅ 96/96 tools listed on homepage
 
 ============================================================
-SUMMARY: 93 passed, 0 failed out of 93 pages
+SUMMARY: 96 passed, 0 failed out of 96 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
