@@ -1,0 +1,94 @@
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ps-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 24px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.ps-drop:hover { border-color: #e2a53a; }
+.ps-meta { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #38bdf8; margin-bottom: 14px; display: none; }
+.ps-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 6px; }
+.ps-field input { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 10px; box-sizing: border-box; font-family: 'IBM Plex Mono', monospace; margin-bottom: 14px; }
+.ps-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.ps-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 18px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.ps-btn-sec { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 10px 16px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.ps-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; }
+</style>
+<div class="tool-container">
+    <div class="ps-drop" onclick="document.getElementById('psFile').click()">
+        <input type="file" id="psFile" accept="application/pdf" style="display:none;" onchange="loadSplitPdf(this.files[0])">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop a PDF file or click to select</div>
+        <div style="font-size:12px; color:#8c8c9a;">Extract custom page ranges locally in browser memory</div>
+    </div>
+    <div id="psMeta" class="ps-meta"></div>
+    <div class="ps-field">
+        <label>Page Ranges to Extract (e.g. 1-3, 5, 7-8)</label>
+        <input type="text" id="psRanges" value="1" placeholder="1-3, 5">
+    </div>
+    <div class="ps-actions">
+        <button class="ps-btn" onclick="extractPdfRange()">Extract Selected Pages</button>
+        <button class="ps-btn-sec" onclick="splitAllIndividual()">Download Each Page Separately</button>
+        <span id="psStatus" class="ps-status"></span>
+    </div>
+</div>
+<script>
+let psBytes = null, psPages = 0, psName = 'document';
+async function loadSplitPdf(file) {
+    if (!file) return;
+    psName = file.name.replace(/\.pdf$/i, '');
+    psBytes = await file.arrayBuffer();
+    const doc = await PDFLib.PDFDocument.load(psBytes, { ignoreEncryption: true });
+    psPages = doc.getPageCount();
+    const m = document.getElementById('psMeta');
+    m.textContent = `Loaded "${file.name}" • ${psPages} total pages • ${(file.size/1024).toFixed(1)} KB`;
+    m.style.display = 'block';
+    document.getElementById('psRanges').value = psPages > 1 ? `1-${Math.min(2, psPages)}` : '1';
+}
+function parseRanges(str, max) {
+    const indices = new Set();
+    str.split(',').map(s => s.trim()).filter(Boolean).forEach(part => {
+        if (part.includes('-')) {
+            const [a, b] = part.split('-').map(n => parseInt(n, 10));
+            if (!isNaN(a) && !isNaN(b)) {
+                for (let i = Math.max(1, a); i <= Math.min(max, b); i++) indices.add(i - 1);
+            }
+        } else {
+            const n = parseInt(part, 10);
+            if (!isNaN(n) && n >= 1 && n <= max) indices.add(n - 1);
+        }
+    });
+    return Array.from(indices).sort((a, b) => a - b);
+}
+async function extractPdfRange() {
+    const st = document.getElementById('psStatus');
+    if (!psBytes) { st.style.color = '#f87171'; st.textContent = 'Select a PDF first.'; return; }
+    const idxs = parseRanges(document.getElementById('psRanges').value, psPages);
+    if (!idxs.length) { st.style.color = '#f87171'; st.textContent = 'No valid pages in range.'; return; }
+    const src = await PDFLib.PDFDocument.load(psBytes, { ignoreEncryption: true });
+    const outDoc = await PDFLib.PDFDocument.create();
+    const copied = await outDoc.copyPages(src, idxs);
+    copied.forEach(p => outDoc.addPage(p));
+    const bytes = await outDoc.save();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+    a.download = `${psName}-extracted.pdf`;
+    a.click();
+    st.style.color = '#34d399';
+    st.textContent = `Extracted ${idxs.length} page(s)!`;
+}
+async function splitAllIndividual() {
+    const st = document.getElementById('psStatus');
+    if (!psBytes) { st.style.color = '#f87171'; st.textContent = 'Select a PDF first.'; return; }
+    const src = await PDFLib.PDFDocument.load(psBytes, { ignoreEncryption: true });
+    const count = Math.min(src.getPageCount(), 25);
+    for (let i = 0; i < count; i++) {
+        const outDoc = await PDFLib.PDFDocument.create();
+        const [p] = await outDoc.copyPages(src, [i]);
+        outDoc.addPage(p);
+        const bytes = await outDoc.save();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+        a.download = `${psName}-page-${i + 1}.pdf`;
+        a.click();
+    }
+    st.style.color = '#34d399';
+    st.textContent = `Exported ${count} individual page PDF(s)!`;
+}
+</script>

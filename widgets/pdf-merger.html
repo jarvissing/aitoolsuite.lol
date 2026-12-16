@@ -1,0 +1,88 @@
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.pdf-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 26px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; transition: border-color 0.2s; }
+.pdf-drop:hover, .pdf-drop.dragover { border-color: #e2a53a; background: rgba(226,165,58,0.06); }
+.pdf-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.pdf-row { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.pdf-info { font-size: 13px; color: #f0f0f4; }
+.pdf-info span { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #8c8c9a; margin-left: 8px; }
+.pdf-row-btns button { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 11px; margin-left: 4px; }
+.pdf-row-btns button:hover { border-color: #e2a53a; color: #e2a53a; }
+.pdf-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.pdf-btn-primary { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.pdf-btn-primary:hover { background: #f0be63; }
+.pdf-btn-sec { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 10px 16px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.pdf-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; }
+</style>
+<div class="tool-container">
+    <div id="pmDrop" class="pdf-drop" onclick="document.getElementById('pmFiles').click()">
+        <input type="file" id="pmFiles" accept="application/pdf" multiple style="display:none;" onchange="addPdfFiles(this.files)">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop PDF files here or click to add</div>
+        <div style="font-size:12px; color:#8c8c9a;">Select 2 or more PDFs &bull; Reorder anytime &bull; 100% client-side, zero uploads</div>
+    </div>
+    <div id="pmList" class="pdf-list"></div>
+    <div class="pdf-actions">
+        <button class="pdf-btn-primary" onclick="mergePdfs()">Merge &amp; Download PDF</button>
+        <button class="pdf-btn-sec" onclick="clearPmFiles()">Clear All</button>
+        <span id="pmStatus" class="pdf-status"></span>
+    </div>
+</div>
+<script>
+let pmQueue = [];
+const pmDrop = document.getElementById('pmDrop');
+pmDrop.addEventListener('dragover', e => { e.preventDefault(); pmDrop.classList.add('dragover'); });
+pmDrop.addEventListener('dragleave', () => pmDrop.classList.remove('dragover'));
+pmDrop.addEventListener('drop', e => { e.preventDefault(); pmDrop.classList.remove('dragover'); addPdfFiles(e.dataTransfer.files); });
+async function addPdfFiles(files) {
+    if (!window.PDFLib) { document.getElementById('pmStatus').textContent = 'Loading PDF engine...'; return; }
+    for (const file of Array.from(files)) {
+        if (!file.name.toLowerCase().endsWith('.pdf') && file.type !== 'application/pdf') continue;
+        const buf = await file.arrayBuffer();
+        const doc = await PDFLib.PDFDocument.load(buf, { ignoreEncryption: true });
+        pmQueue.push({ name: file.name, bytes: buf, pages: doc.getPageCount(), size: file.size });
+    }
+    renderPmList();
+}
+function renderPmList() {
+    const list = document.getElementById('pmList');
+    list.innerHTML = '';
+    pmQueue.forEach((item, idx) => {
+        const row = document.createElement('div');
+        row.className = 'pdf-row';
+        row.innerHTML = `<div class="pdf-info">${idx + 1}. ${item.name} <span>${item.pages} pages &bull; ${(item.size/1024).toFixed(1)} KB</span></div>`;
+        const btns = document.createElement('div');
+        btns.className = 'pdf-row-btns';
+        btns.innerHTML = `<button onclick="movePm(${idx},-1)">Up</button><button onclick="movePm(${idx},1)">Down</button><button onclick="removePm(${idx})">Remove</button>`;
+        row.appendChild(btns);
+        list.appendChild(row);
+    });
+}
+function movePm(idx, dir) {
+    const target = idx + dir;
+    if (target < 0 || target >= pmQueue.length) return;
+    [pmQueue[idx], pmQueue[target]] = [pmQueue[target], pmQueue[idx]];
+    renderPmList();
+}
+function removePm(idx) { pmQueue.splice(idx, 1); renderPmList(); }
+function clearPmFiles() { pmQueue = []; renderPmList(); document.getElementById('pmStatus').textContent = ''; }
+async function mergePdfs() {
+    const st = document.getElementById('pmStatus');
+    if (pmQueue.length < 2) { st.style.color = '#f87171'; st.textContent = 'Add at least 2 PDF files first.'; return; }
+    st.style.color = '#e2a53a'; st.textContent = 'Merging locally...';
+    const merged = await PDFLib.PDFDocument.create();
+    for (const item of pmQueue) {
+        const src = await PDFLib.PDFDocument.load(item.bytes, { ignoreEncryption: true });
+        const copied = await merged.copyPages(src, src.getPageIndices());
+        copied.forEach(p => merged.addPage(p));
+    }
+    const out = await merged.save();
+    const blob = new Blob([out], { type: 'application/pdf' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'merged-aitoolsuite.pdf';
+    a.click();
+    st.style.color = '#34d399';
+    st.textContent = `Merged ${merged.getPageCount()} total pages (${(blob.size/1024).toFixed(1)} KB)!`;
+}
+</script>

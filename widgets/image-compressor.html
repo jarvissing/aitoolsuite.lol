@@ -1,0 +1,112 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.img-dropzone { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 28px 16px; text-align: center; cursor: pointer; transition: border-color 0.2s, background 0.2s; margin-bottom: 16px; }
+.img-dropzone:hover, .img-dropzone.dragover { border-color: #e2a53a; background: rgba(226, 165, 58, 0.06); }
+.img-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+@media (max-width: 640px) { .img-controls { grid-template-columns: 1fr; } }
+.img-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 6px; }
+.img-field input[type="range"], .img-field input[type="number"], .img-field select { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+.img-stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.img-stat { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 10px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8c8c9a; }
+.img-stat strong { color: #e2a53a; font-size: 14px; display: block; margin-top: 2px; }
+.img-stat.saved strong { color: #34d399; }
+.img-preview-wrap { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px; text-align: center; margin-bottom: 14px; display: none; }
+.img-preview-wrap img { max-width: 100%; max-height: 280px; border-radius: 4px; }
+.img-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; display: none; }
+.img-btn:hover { background: #f0be63; }
+</style>
+<div class="tool-container">
+    <div id="icDrop" class="img-dropzone" onclick="document.getElementById('icFile').click()">
+        <input type="file" id="icFile" accept="image/png,image/jpeg,image/webp" style="display:none;" onchange="handleIcFile(this.files[0])">
+        <div style="font-size:15px; font-weight:600; color:#f0f0f4; margin-bottom:4px;">Drop an image here or click to select</div>
+        <div style="font-size:12px; color:#8c8c9a;">Supports PNG, JPG, and WebP &bull; Processed 100% locally in browser memory</div>
+    </div>
+    <div class="img-controls">
+        <div class="img-field">
+            <label>Compression Quality: <span id="icQualLbl">75</span>%</label>
+            <input type="range" id="icQual" min="10" max="100" value="75" oninput="document.getElementById('icQualLbl').textContent=this.value; compressLoadedImage();">
+        </div>
+        <div class="img-field">
+            <label>Output Format &amp; Max Width (px, optional)</label>
+            <div style="display:flex; gap:8px;">
+                <select id="icFmt" onchange="compressLoadedImage()">
+                    <option value="image/webp">WebP (Smallest)</option>
+                    <option value="image/jpeg">JPEG</option>
+                    <option value="image/png">PNG</option>
+                </select>
+                <input type="number" id="icMaxW" placeholder="Original" min="64" max="8000" oninput="compressLoadedImage()">
+            </div>
+        </div>
+    </div>
+    <div id="icStats" class="img-stats" style="display:none;">
+        <div class="img-stat">Original Size<strong id="icOrigSize">—</strong></div>
+        <div class="img-stat">Compressed Size<strong id="icNewSize">—</strong></div>
+        <div class="img-stat saved">Reduction<strong id="icSaved">—</strong></div>
+        <div class="img-stat">Dimensions<strong id="icDims">—</strong></div>
+    </div>
+    <div id="icPrevWrap" class="img-preview-wrap">
+        <img id="icPreview" alt="Compressed preview">
+    </div>
+    <button id="icDlBtn" class="img-btn" onclick="downloadCompressed()">Download Compressed Image</button>
+</div>
+<script>
+let icImage = null, icFileName = 'compressed', icOriginalBytes = 0, icOutBlob = null;
+const icDrop = document.getElementById('icDrop');
+icDrop.addEventListener('dragover', e => { e.preventDefault(); icDrop.classList.add('dragover'); });
+icDrop.addEventListener('dragleave', () => icDrop.classList.remove('dragover'));
+icDrop.addEventListener('drop', e => {
+    e.preventDefault(); icDrop.classList.remove('dragover');
+    if (e.dataTransfer.files[0]) handleIcFile(e.dataTransfer.files[0]);
+});
+function fmtBytes(b) {
+    if (b < 1024) return b + ' B';
+    if (b < 1048576) return (b / 1024).toFixed(1) + ' KB';
+    return (b / 1048576).toFixed(2) + ' MB';
+}
+function handleIcFile(file) {
+    if (!file) return;
+    icFileName = file.name.replace(/\.[^.]+$/, '');
+    icOriginalBytes = file.size;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => { icImage = img; compressLoadedImage(); };
+        img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+}
+function compressLoadedImage() {
+    if (!icImage) return;
+    const qual = Number(document.getElementById('icQual').value) / 100;
+    const fmt = document.getElementById('icFmt').value;
+    const maxW = Number(document.getElementById('icMaxW').value) || icImage.width;
+    let w = icImage.width, h = icImage.height;
+    if (w > maxW) { h = Math.round(h * (maxW / w)); w = maxW; }
+    const canvas = document.createElement('canvas');
+    canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    if (fmt === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+    ctx.drawImage(icImage, 0, 0, w, h);
+    canvas.toBlob(blob => {
+        if (!blob) return;
+        icOutBlob = blob;
+        const pct = Math.round(((icOriginalBytes - blob.size) / icOriginalBytes) * 100);
+        document.getElementById('icOrigSize').textContent = fmtBytes(icOriginalBytes);
+        document.getElementById('icNewSize').textContent = fmtBytes(blob.size);
+        document.getElementById('icSaved').textContent = (pct >= 0 ? '-' + pct : '+' + Math.abs(pct)) + '%';
+        document.getElementById('icDims').textContent = w + ' x ' + h;
+        document.getElementById('icStats').style.display = 'flex';
+        document.getElementById('icPreview').src = URL.createObjectURL(blob);
+        document.getElementById('icPrevWrap').style.display = 'block';
+        document.getElementById('icDlBtn').style.display = 'inline-block';
+    }, fmt, qual);
+}
+function downloadCompressed() {
+    if (!icOutBlob) return;
+    const ext = document.getElementById('icFmt').value.split('/')[1].replace('jpeg', 'jpg');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(icOutBlob);
+    a.download = icFileName + '-compressed.' + ext;
+    a.click();
+}
+</script>

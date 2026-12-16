@@ -30,7 +30,9 @@ def extract_tool_info(filepath: Path) -> dict:
         description += "..."
     
     category = "Developer Tools"
-    if any(word in slug for word in ["meta", "robots", "sitemap", "seo", "schema", "slug"]) and "json-schema" not in slug:
+    if "pdf" in slug:
+        category = "PDF Tools"
+    elif any(word in slug for word in ["meta", "robots", "sitemap", "seo", "schema", "slug"]) and "json-schema" not in slug:
         category = "SEO Tools"
     elif any(word in slug for word in ["token", "prompt", "llm", "ai", "cost", "embedding"]):
         category = "AI Utilities"
@@ -38,16 +40,41 @@ def extract_tool_info(filepath: Path) -> dict:
         category = "Design Tools"
     elif any(word in slug for word in ["word", "case", "lorem", "text", "counter", "markdown", "repeater", "line"]):
         category = "Text Tools"
-    
+
+    # Build plain-English / intent search aliases
+    intent_aliases = []
+    if "pdf" in slug:
+        intent_aliases.extend(["pdf", "document", "shrink", "combine", "extract", "rotate", "delete page"])
+    if "image" in slug or "favicon" in slug or "svg" in slug:
+        intent_aliases.extend(["photo", "picture", "png", "jpg", "webp", "compress", "shrink", "resize", "icon"])
+    if "json" in slug:
+        intent_aliases.extend(["pretty", "beautify", "validate", "lint", "parse", "api", "object"])
+    if "jwt" in slug:
+        intent_aliases.extend(["token", "auth", "bearer", "decode", "verify", "claims"])
+    if "cron" in slug:
+        intent_aliases.extend(["schedule", "timer", "job", "interval", "linux", "github actions"])
+    if "diff" in slug:
+        intent_aliases.extend(["compare", "difference", "merge", "changes"])
+    if "password" in slug:
+        intent_aliases.extend(["secret", "random", "passphrase", "security"])
+    if "hash" in slug:
+        intent_aliases.extend(["sha256", "md5", "checksum", "digest", "encrypt"])
+    if "robots" in slug or "meta" in slug:
+        intent_aliases.extend(["seo", "crawler", "google", "social preview", "block ai"])
+    if "token" in slug or "llm" in slug or "embedding" in slug or "prompt" in slug:
+        intent_aliases.extend(["openai", "gpt", "claude", "gemini", "chatgpt", "ai pricing", "context"])
+
     return {
         "slug": slug,
         "name": tool_name,
         "description": description,
         "category": category,
+        "tags": " ".join(sorted(set(intent_aliases))),
     }
 
 
 CATEGORY_ICONS = {
+    "PDF Tools": "📄",
     "AI Utilities": "⚡",
     "Developer Tools": "🛠️",
     "Text Tools": "📝",
@@ -77,7 +104,7 @@ def update_homepage() -> str:
             tools_by_category[cat] = []
         tools_by_category[cat].append(info)
     
-    category_order = ["AI Utilities", "Developer Tools", "Text Tools", "Design Tools", "SEO Tools"]
+    category_order = ["PDF Tools", "AI Utilities", "Developer Tools", "Design Tools", "Text Tools", "SEO Tools"]
     categories = []
     for cat in category_order:
         if cat not in tools_by_category:

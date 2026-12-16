@@ -1,0 +1,90 @@
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ipdf-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 24px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.ipdf-drop:hover { border-color: #e2a53a; }
+.ipdf-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+@media (max-width: 640px) { .ipdf-opts { grid-template-columns: 1fr; } }
+.ipdf-opts label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.ipdf-opts select { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; }
+.ipdf-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.ipdf-row { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 8px 12px; display: flex; justify-content: space-between; font-size: 13px; }
+.ipdf-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.ipdf-status { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #34d399; margin-left: 10px; }
+</style>
+<div class="tool-container">
+    <div class="ipdf-drop" onclick="document.getElementById('ipdfFiles').click()">
+        <input type="file" id="ipdfFiles" accept="image/png,image/jpeg,image/webp" multiple style="display:none;" onchange="loadImgPdfFiles(this.files)">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Select or drop JPG / PNG / WebP images</div>
+        <div style="font-size:12px; color:#8c8c9a;">Combine images into a crisp multi-page PDF offline</div>
+    </div>
+    <div class="ipdf-opts">
+        <div>
+            <label>Page Size</label>
+            <select id="ipdfSize"><option value="fit">Fit Each Image Exactly</option><option value="a4">A4 Portrait</option><option value="letter">US Letter</option></select>
+        </div>
+        <div>
+            <label>Margin</label>
+            <select id="ipdfMargin"><option value="0">None (Edge to Edge)</option><option value="24">Small (24pt)</option><option value="48">Standard (48pt)</option></select>
+        </div>
+    </div>
+    <div id="ipdfList" class="ipdf-list"></div>
+    <div>
+        <button class="ipdf-btn" onclick="buildImgPdf()">Convert Images to PDF</button>
+        <span id="ipdfStatus" class="ipdf-status"></span>
+    </div>
+</div>
+<script>
+let ipdfQueue = [];
+function loadImgPdfFiles(files) {
+    Array.from(files).forEach(f => ipdfQueue.push(f));
+    const list = document.getElementById('ipdfList');
+    list.innerHTML = ipdfQueue.map((f, i) => `<div class="ipdf-row"><span>${i+1}. ${f.name}</span><span style="color:#8c8c9a;">${(f.size/1024).toFixed(1)} KB</span></div>`).join('');
+}
+function fileToPngBytes(file) {
+    return new Promise(resolve => {
+        const r = new FileReader();
+        r.onload = ev => {
+            const img = new Image();
+            img.onload = () => {
+                const c = document.createElement('canvas');
+                c.width = img.width; c.height = img.height;
+                c.getContext('2d').drawImage(img, 0, 0);
+                c.toBlob(b => b.arrayBuffer().then(buf => resolve({ buf, w: img.width, h: img.height })), 'image/png');
+            };
+            img.src = ev.target.result;
+        };
+        r.readAsDataURL(file);
+    });
+}
+async function buildImgPdf() {
+    const st = document.getElementById('ipdfStatus');
+    if (!ipdfQueue.length) { st.style.color = '#f87171'; st.textContent = 'Add images first.'; return; }
+    st.style.color = '#e2a53a'; st.textContent = 'Generating PDF...';
+    const doc = await PDFLib.PDFDocument.create();
+    const mode = document.getElementById('ipdfSize').value;
+    const margin = Number(document.getElementById('ipdfMargin').value);
+    for (const f of ipdfQueue) {
+        const { buf, w, h } = await fileToPngBytes(f);
+        const embedded = await doc.embedPng(buf);
+        const pageSize = mode === 'a4' ? [595.28, 841.89] : mode === 'letter' ? [612, 792] : [w + margin * 2, h + margin * 2];
+        const page = doc.addPage(pageSize);
+        const maxW = pageSize[0] - margin * 2;
+        const maxH = pageSize[1] - margin * 2;
+        const scale = Math.min(maxW / w, maxH / h);
+        const drawW = w * scale, drawH = h * scale;
+        page.drawImage(embedded, {
+            x: (pageSize[0] - drawW) / 2,
+            y: (pageSize[1] - drawH) / 2,
+            width: drawW,
+            height: drawH
+        });
+    }
+    const bytes = await doc.save();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+    a.download = 'images-aitoolsuite.pdf';
+    a.click();
+    st.style.color = '#34d399'; st.textContent = `Created ${ipdfQueue.length}-page PDF!`;
+}
+</script>

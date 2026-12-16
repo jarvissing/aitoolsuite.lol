@@ -1,0 +1,95 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.fav-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.fav-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 5px; }
+.fav-field input { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+.fav-previews { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.fav-card { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 14px; text-align: center; }
+.fav-card canvas { border-radius: 4px; margin-bottom: 8px; border: 1px solid #22222a; }
+.fav-dl { display: inline-block; background: #e2a53a; color: #08080a; font-size: 11px; font-weight: 600; padding: 5px 10px; border-radius: 4px; text-decoration: none; cursor: pointer; }
+.fav-code { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #38bdf8; white-space: pre-wrap; margin-bottom: 10px; }
+.fav-btn { background: #1e1e28; color: #f0f0f4; border: 1px solid #32323e; padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+</style>
+<div class="tool-container">
+    <div class="fav-grid">
+        <div class="fav-field"><label>Text / Emoji</label><input type="text" id="favText" value="⚡" maxlength="3" oninput="renderFavicons()"></div>
+        <div class="fav-field"><label>Background Color</label><input type="color" id="favBg" value="#141418" style="height:38px; padding:2px;" oninput="renderFavicons()"></div>
+        <div class="fav-field"><label>Text Color</label><input type="color" id="favFg" value="#e2a53a" style="height:38px; padding:2px;" oninput="renderFavicons()"></div>
+        <div class="fav-field"><label>Or Upload Logo Image</label><input type="file" id="favFile" accept="image/*" onchange="loadFavImg(this.files[0])"></div>
+    </div>
+    <div id="favPreviews" class="fav-previews"></div>
+    <label style="display:block; font-size:12px; font-weight:600; color:#8c8c9a; margin-bottom:6px;">HTML &lt;head&gt; Tags</label>
+    <pre id="favHtml" class="fav-code">&lt;link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"&gt;
+&lt;link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"&gt;
+&lt;link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"&gt;</pre>
+    <button class="fav-btn" onclick="copyFavCode(this)">Copy HTML Tags</button>
+</div>
+<script>
+let favUploadImg = null;
+function loadFavImg(file) {
+    if (!file) return;
+    const r = new FileReader();
+    r.onload = ev => {
+        const i = new Image();
+        i.onload = () => { favUploadImg = i; renderFavicons(); };
+        i.src = ev.target.result;
+    };
+    r.readAsDataURL(file);
+}
+function renderFavicons() {
+    const container = document.getElementById('favPreviews');
+    container.innerHTML = '';
+    const txt = document.getElementById('favText').value || 'A';
+    const bg = document.getElementById('favBg').value;
+    const fg = document.getElementById('favFg').value;
+    const sizes = [
+        { s: 16, name: 'favicon-16x16.png' },
+        { s: 32, name: 'favicon-32x32.png' },
+        { s: 180, name: 'apple-touch-icon.png' },
+        { s: 512, name: 'android-chrome-512x512.png' }
+    ];
+    sizes.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'fav-card';
+        const c = document.createElement('canvas');
+        c.width = item.s; c.height = item.s;
+        c.style.width = Math.min(64, Math.max(24, item.s)) + 'px';
+        c.style.height = Math.min(64, Math.max(24, item.s)) + 'px';
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, item.s, item.s);
+        if (favUploadImg) {
+            ctx.drawImage(favUploadImg, 0, 0, item.s, item.s);
+        } else {
+            ctx.fillStyle = fg;
+            ctx.font = `bold ${Math.round(item.s * 0.6)}px sans-serif`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(txt, item.s / 2, item.s / 2 + item.s * 0.04);
+        }
+        const lbl = document.createElement('div');
+        lbl.style.cssText = 'font-size:12px; color:#8c8c9a; margin-bottom:8px; font-family:monospace;';
+        lbl.textContent = `${item.s}x${item.s}`;
+        const a = document.createElement('a');
+        a.className = 'fav-dl';
+        a.textContent = 'Download PNG';
+        a.onclick = () => {
+            c.toBlob(b => {
+                const dl = document.createElement('a');
+                dl.href = URL.createObjectURL(b);
+                dl.download = item.name;
+                dl.click();
+            });
+        };
+        card.appendChild(c); card.appendChild(lbl); card.appendChild(a);
+        container.appendChild(card);
+    });
+}
+function copyFavCode(btn) {
+    navigator.clipboard.writeText(document.getElementById('favHtml').textContent).then(() => {
+        const o = btn.textContent; btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = o, 1600);
+    });
+}
+renderFavicons();
+</script>

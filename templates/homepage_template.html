@@ -870,6 +870,168 @@
             .quicklab-tabs { width: 100%; justify-content: space-between; }
             .quicklab-tab { padding: 5px 8px; font-size: 0.74rem; }
         }
+
+        /* Universal Quick File Drop Box */
+        .universal-drop {
+            max-width: 860px;
+            margin: 0 auto 28px;
+            background: rgba(17, 17, 22, 0.85);
+            border: 1.5px dashed var(--rule-bright);
+            border-radius: 8px;
+            padding: 16px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        .universal-drop:hover, .universal-drop.dragover {
+            border-color: var(--signal);
+            background: rgba(226, 165, 58, 0.06);
+        }
+        .universal-drop-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+        .universal-drop-sub {
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+        }
+        .drop-suggestions {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--rule);
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .drop-suggestions.visible { display: flex; }
+        .drop-file-badge {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.74rem;
+            color: var(--emerald-accent);
+            margin-right: 4px;
+        }
+        .drop-tool-pill {
+            background: var(--signal-dim);
+            border: 1px solid var(--signal-border);
+            color: var(--signal);
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.15s ease;
+        }
+        .drop-tool-pill:hover {
+            background: var(--signal);
+            color: #08080a;
+        }
+
+        /* Common Tasks Quick Bar */
+        .common-tasks-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            max-width: 860px;
+            margin: 0 auto 22px;
+        }
+        .common-tasks-label {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--text-tertiary);
+            margin-right: 4px;
+        }
+        .task-chip {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--rule);
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .task-chip:hover {
+            border-color: var(--signal-border);
+            color: var(--signal);
+            background: var(--signal-dim);
+        }
+
+        /* Your Tools (Pinned & Recent Shelf) */
+        .your-tools-section {
+            display: none;
+            margin-bottom: 40px;
+            text-align: left;
+            background: rgba(17, 17, 22, 0.7);
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+            padding: 18px 20px;
+        }
+        .your-tools-section.visible { display: block; }
+        .your-tools-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .your-tools-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .your-tools-clear {
+            background: transparent;
+            border: none;
+            color: var(--text-tertiary);
+            font-size: 0.75rem;
+            cursor: pointer;
+        }
+        .your-tools-clear:hover { color: var(--signal); }
+        .your-tools-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .your-tool-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--surface);
+            border: 1px solid var(--rule-bright);
+            border-radius: 6px;
+            padding: 7px 12px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 500;
+            transition: border-color 0.2s;
+        }
+        .your-tool-chip:hover {
+            border-color: var(--signal);
+            color: var(--signal);
+        }
+        .your-tool-chip.pinned { border-left: 2px solid var(--signal); }
+
+        /* Pin Toggle inside Tool Cards */
+        .pin-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-tertiary);
+            cursor: pointer;
+            font-size: 0.9rem;
+            line-height: 1;
+            padding: 2px 4px;
+            border-radius: 4px;
+            transition: color 0.15s;
+        }
+        .pin-btn:hover, .pin-btn.pinned { color: var(--signal); }
     </style>
 </head>
 <body>
@@ -882,10 +1044,11 @@
                 <span class="nav-brand">{{ site_name|lower }}</span>
             </a>
             <div class="nav-links">
+                <a href="#pdf-tools" class="nav-link">PDF</a>
                 <a href="#ai-utilities" class="nav-link">AI</a>
                 <a href="#developer-tools" class="nav-link">Developer</a>
-                <a href="#text-tools" class="nav-link">Text</a>
                 <a href="#design-tools" class="nav-link">Design</a>
+                <a href="#text-tools" class="nav-link">Text</a>
                 <a href="#seo-tools" class="nav-link">SEO</a>
             </div>
             <a href="#quicklab" class="nav-cta-btn">QuickLab Sandbox</a>
@@ -898,8 +1061,8 @@
                 <span class="pulse-dot"></span>
                 <span>{{ total_tools }} In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
-            <h1>The In-Browser Developer Workbench</h1>
-            <p class="hero-subhead">High-speed developer, AI, and design utilities running 100% locally in your browser. Zero telemetry, zero logins, instant results.</p>
+            <h1>Everything You Need. Right in Your Browser.</h1>
+            <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
             
             <!-- LIVE QUICKLAB SANDBOX -->
             <section id="quicklab" class="quicklab-container">
@@ -949,6 +1112,14 @@
                 </div>
             </section>
 
+            <!-- Universal Quick File Drop Box -->
+            <div id="universalDrop" class="universal-drop" onclick="document.getElementById('universalFileIn').click()">
+                <input type="file" id="universalFileIn" style="display:none;" onchange="handleUniversalFile(this.files[0])">
+                <div class="universal-drop-title">Drop any file here (PDF, PNG/JPG, JSON, CSV, Markdown)</div>
+                <div class="universal-drop-sub">Instant client-side detection &mdash; suggests matching tools without uploading anything</div>
+                <div id="dropSuggestions" class="drop-suggestions" onclick="event.stopPropagation()"></div>
+            </div>
+
             <!-- Command Search Bar -->
             <div class="search-box-wrapper">
                 <div class="search-box">
@@ -956,13 +1127,25 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search {{ total_tools }}+ developer and AI tools... (Press '/' to focus)" autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search {{ total_tools }} tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
                     <span id="resultsCountText">Showing tools</span>
                     <button onclick="clearSearch()" class="clear-search-btn">Reset filter</button>
                 </div>
+            </div>
+
+            <!-- Common Tasks Plain-English Shortcuts -->
+            <div class="common-tasks-bar">
+                <span class="common-tasks-label">Common tasks:</span>
+                <button class="task-chip" onclick="quickTaskSearch('compress image')">Shrink an image</button>
+                <button class="task-chip" onclick="quickTaskSearch('merge pdf')">Merge PDFs</button>
+                <button class="task-chip" onclick="quickTaskSearch('split pdf')">Extract PDF pages</button>
+                <button class="task-chip" onclick="quickTaskSearch('json')">Format JSON</button>
+                <button class="task-chip" onclick="quickTaskSearch('jwt')">Decode JWT</button>
+                <button class="task-chip" onclick="quickTaskSearch('token')">Count AI tokens</button>
+                <button class="task-chip" onclick="quickTaskSearch('robots')">Block AI bots</button>
             </div>
 
             <!-- Category Filter Pills -->
@@ -974,14 +1157,43 @@
             </div>
         </header>
 
+        <!-- YOUR TOOLS: PINNED & RECENT SHELF (localStorage) -->
+        <section id="yourToolsSection" class="your-tools-section">
+            <div class="your-tools-header">
+                <h2 class="your-tools-title">Your Tools (Pinned &amp; Recent)</h2>
+                <button class="your-tools-clear" onclick="clearRecentTools()">Clear recent</button>
+            </div>
+            <div id="yourToolsList" class="your-tools-list"></div>
+        </section>
+
         <!-- ESSENTIAL SPOTLIGHT SHELF -->
         <section class="spotlight-section">
             <div class="spotlight-header">
-                <h2 class="spotlight-heading">Essential Developer Utilities</h2>
-                <span class="spotlight-hint">Frequently Used</span>
+                <h2 class="spotlight-heading">Most Used Utilities</h2>
+                <span class="spotlight-hint">100% Client-Side</span>
             </div>
             <div class="spotlight-grid">
-                <a href="/json-formatter.html" class="spotlight-card">
+                <a href="/pdf-merger-online.html" class="spotlight-card" onclick="recordToolVisit('pdf-merger-online','Merge PDF Files Online','PDF Tools')">
+                    <div class="spotlight-title-row">
+                        <span class="spotlight-title">Merge PDF Files Online</span>
+                    </div>
+                    <p class="spotlight-desc">Combine and reorder multiple PDF documents locally in your browser with zero uploads.</p>
+                    <div class="spotlight-footer">
+                        <span>📄 PDF ENGINE</span>
+                        <span>RUN TOOL &rarr;</span>
+                    </div>
+                </a>
+                <a href="/image-compressor-online.html" class="spotlight-card" onclick="recordToolVisit('image-compressor-online','Image Compressor & Size Reducer','Design Tools')">
+                    <div class="spotlight-title-row">
+                        <span class="spotlight-title">Image Compressor &amp; Reducer</span>
+                    </div>
+                    <p class="spotlight-desc">Shrink PNG, JPG, and WebP file sizes privately in browser memory using HTML5 Canvas.</p>
+                    <div class="spotlight-footer">
+                        <span>🖼️ ZERO UPLOAD</span>
+                        <span>RUN TOOL &rarr;</span>
+                    </div>
+                </a>
+                <a href="/json-formatter.html" class="spotlight-card" onclick="recordToolVisit('json-formatter','JSON Formatter & Validator','Developer Tools')">
                     <div class="spotlight-title-row">
                         <span class="spotlight-title">JSON Formatter &amp; Validator</span>
                     </div>
@@ -991,27 +1203,7 @@
                         <span>RUN TOOL &rarr;</span>
                     </div>
                 </a>
-                <a href="/cron-expression-generator.html" class="spotlight-card">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">Cron Expression Generator</span>
-                    </div>
-                    <p class="spotlight-desc">Build cron syntax with visual presets and human-readable schedule explanations.</p>
-                    <div class="spotlight-footer">
-                        <span>⏱️ SCHEDULER</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-                <a href="/jwt-decoder-and-debugger.html" class="spotlight-card">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">JWT Decoder &amp; Debugger</span>
-                    </div>
-                    <p class="spotlight-desc">Safely decode JWT header and payload claims client-side without sending tokens away.</p>
-                    <div class="spotlight-footer">
-                        <span>🔒 100% PRIVATE</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-                <a href="/ai-prompt-token-estimator.html" class="spotlight-card">
+                <a href="/ai-prompt-token-estimator.html" class="spotlight-card" onclick="recordToolVisit('ai-prompt-token-estimator','AI Prompt Token Estimator','AI Utilities')">
                     <div class="spotlight-title-row">
                         <span class="spotlight-title">AI Prompt Token Estimator</span>
                     </div>
@@ -1027,7 +1219,7 @@
         <!-- No Results Fallback -->
         <div id="noResults">
             <h3>No matching utilities found</h3>
-            <p>Try searching for terms like <i>json, base64, markdown, token, uuid, or regex</i>.</p>
+            <p>Try searching for terms like <i>pdf, compress image, json, base64, markdown, token, or regex</i>.</p>
         </div>
 
         {% for category in categories %}
@@ -1038,9 +1230,10 @@
             </div>
             <div class="tools-grid">
                 {% for tool in category.tools %}
-                <a href="/{{ tool.slug }}.html" class="tool-card" data-category="{{ category.name|lower }}" data-slug="{{ category.slug }}">
+                <a href="/{{ tool.slug }}.html" class="tool-card" data-category="{{ category.name|lower }}" data-slug="{{ category.slug }}" data-tool-slug="{{ tool.slug }}" data-tags="{{ tool.tags }}" onclick="recordToolVisit('{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">
                     <div class="tool-card-top">
                         <span class="tool-cat-tag">{{ category.name|upper }}</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, '{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">&#9734;</button>
                     </div>
                     <h3>{{ tool.name }}</h3>
                     <p>{{ tool.description }}</p>
@@ -1313,6 +1506,7 @@
 
         function filterTools() {
             const q = document.getElementById('toolSearch').value.toLowerCase().trim();
+            const qTokens = q ? q.split(/\s+/).filter(Boolean) : [];
             const cards = document.querySelectorAll('.tool-card');
             const sections = document.querySelectorAll('.category-section');
             let visibleTotal = 0;
@@ -1320,9 +1514,11 @@
             cards.forEach(card => {
                 const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
                 const desc = (card.querySelector('p')?.textContent || '').toLowerCase();
+                const tags = (card.getAttribute('data-tags') || '').toLowerCase();
                 const cardCat = (card.getAttribute('data-slug') || '').toLowerCase();
-                
-                const matchesSearch = !q || title.includes(q) || desc.includes(q);
+                const haystack = `${title} ${desc} ${tags} ${cardCat}`;
+
+                const matchesSearch = !qTokens.length || qTokens.every(tok => haystack.includes(tok));
                 const matchesCategory = (activeCategoryFilter === 'all') || (cardCat === activeCategoryFilter);
                 
                 const show = matchesSearch && matchesCategory;
@@ -1352,10 +1548,141 @@
             }
         }
 
+        function quickTaskSearch(query) {
+            const input = document.getElementById('toolSearch');
+            input.value = query;
+            filterByCategory('all');
+            input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
         function clearSearch() {
             document.getElementById('toolSearch').value = '';
             filterByCategory('all');
         }
+
+        // Universal File Drop Detection
+        const uDrop = document.getElementById('universalDrop');
+        if (uDrop) {
+            uDrop.addEventListener('dragover', e => { e.preventDefault(); uDrop.classList.add('dragover'); });
+            uDrop.addEventListener('dragleave', () => uDrop.classList.remove('dragover'));
+            uDrop.addEventListener('drop', e => {
+                e.preventDefault();
+                uDrop.classList.remove('dragover');
+                if (e.dataTransfer.files[0]) handleUniversalFile(e.dataTransfer.files[0]);
+            });
+        }
+
+        function handleUniversalFile(file) {
+            if (!file) return;
+            const ext = (file.name.split('.').pop() || '').toLowerCase();
+            let suggestions = [];
+            if (ext === 'pdf') {
+                suggestions = [
+                    { name: 'Merge PDFs', url: '/pdf-merger-online.html' },
+                    { name: 'Split / Extract PDF', url: '/pdf-splitter-online.html' },
+                    { name: 'Rotate / Delete Pages', url: '/pdf-page-organizer.html' }
+                ];
+            } else if (['png', 'jpg', 'jpeg', 'webp', 'bmp'].includes(ext)) {
+                suggestions = [
+                    { name: 'Compress Image', url: '/image-compressor-online.html' },
+                    { name: 'Convert PNG/JPG/WebP', url: '/image-format-converter.html' },
+                    { name: 'Resize Image', url: '/image-resizer-online.html' },
+                    { name: 'Convert Image to PDF', url: '/image-to-pdf-converter.html' }
+                ];
+            } else if (ext === 'svg') {
+                suggestions = [
+                    { name: 'Optimize SVG', url: '/svg-optimizer-and-viewer.html' },
+                    { name: 'Convert SVG to PNG', url: '/svg-to-png-converter.html' },
+                    { name: 'Generate Favicon', url: '/favicon-generator.html' }
+                ];
+            } else if (ext === 'json') {
+                suggestions = [
+                    { name: 'JSON Formatter', url: '/json-formatter.html' },
+                    { name: 'JSON to TypeScript', url: '/json-to-typescript-generator.html' },
+                    { name: 'JSON to CSV', url: '/json-to-csv-converter.html' },
+                    { name: 'JSON to YAML', url: '/json-to-yaml-converter.html' }
+                ];
+            } else if (ext === 'csv') {
+                suggestions = [
+                    { name: 'CSV to JSON', url: '/csv-to-json-converter.html' },
+                    { name: 'CSV to Markdown', url: '/csv-to-markdown-table-converter.html' },
+                    { name: 'CSV Cleaner', url: '/csv-deduplicator-and-cleaner.html' }
+                ];
+            } else {
+                suggestions = [
+                    { name: 'Markdown to HTML', url: '/markdown-to-html-converter.html' },
+                    { name: 'Word Counter', url: '/word-counter.html' },
+                    { name: 'Diff Checker', url: '/diff-checker-and-text-compare.html' },
+                    { name: 'Text Line Sorter', url: '/text-line-sorter.html' }
+                ];
+            }
+            const box = document.getElementById('dropSuggestions');
+            box.innerHTML = `<span class="drop-file-badge">Detected .${ext || 'file'} (${file.name}):</span>` +
+                suggestions.map(s => `<a href="${s.url}" class="drop-tool-pill">${s.name} &rarr;</a>`).join('');
+            box.classList.add('visible');
+        }
+
+        // Pinned & Recent Tools (localStorage)
+        const PIN_KEY = 'aitoolsuite_pinned';
+        const RECENT_KEY = 'aitoolsuite_recent';
+
+        function getStoredList(key) {
+            try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch { return []; }
+        }
+        function recordToolVisit(slug, name, category) {
+            const list = getStoredList(RECENT_KEY).filter(x => x.slug !== slug);
+            list.unshift({ slug, name, category });
+            localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 6)));
+        }
+        function togglePinTool(e, slug, name, category) {
+            e.preventDefault();
+            e.stopPropagation();
+            let pinned = getStoredList(PIN_KEY);
+            if (pinned.some(x => x.slug === slug)) {
+                pinned = pinned.filter(x => x.slug !== slug);
+            } else {
+                pinned.unshift({ slug, name, category });
+            }
+            localStorage.setItem(PIN_KEY, JSON.stringify(pinned.slice(0, 10)));
+            renderYourTools();
+        }
+        function clearRecentTools() {
+            localStorage.removeItem(RECENT_KEY);
+            renderYourTools();
+        }
+        function renderYourTools() {
+            const pinned = getStoredList(PIN_KEY);
+            const recent = getStoredList(RECENT_KEY).filter(r => !pinned.some(p => p.slug === r.slug));
+            const pinnedSlugs = new Set(pinned.map(p => p.slug));
+
+            document.querySelectorAll('.tool-card').forEach(card => {
+                const s = card.getAttribute('data-tool-slug');
+                const btn = card.querySelector('.pin-btn');
+                if (btn) {
+                    const isPinned = pinnedSlugs.has(s);
+                    btn.innerHTML = isPinned ? '&#9733;' : '&#9734;';
+                    btn.classList.toggle('pinned', isPinned);
+                }
+            });
+
+            const sec = document.getElementById('yourToolsSection');
+            const listEl = document.getElementById('yourToolsList');
+            const combined = [
+                ...pinned.map(x => ({ ...x, isPinned: true })),
+                ...recent.map(x => ({ ...x, isPinned: false }))
+            ].slice(0, 8);
+
+            if (!combined.length) {
+                sec.classList.remove('visible');
+                return;
+            }
+            listEl.innerHTML = combined.map(item =>
+                `<a href="/${item.slug}.html" class="your-tool-chip ${item.isPinned ? 'pinned' : ''}">` +
+                `${item.isPinned ? '★ ' : ''}${item.name}</a>`
+            ).join('');
+            sec.classList.add('visible');
+        }
+        renderYourTools();
 
         // Shortcut: Press '/' to focus search bar
         document.addEventListener('keydown', e => {
@@ -1369,10 +1696,10 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search {{ total_tools }}+ tools (e.g. 'jwt', 'cron', 'json')...",
-            "Try 'base64', 'uuid', 'regex', 'curl'...",
-            "Try 'color picker', 'markdown', 'token estimator'...",
-            "Try 'diff checker', 'subnet', 'sql formatter'..."
+            "Search {{ total_tools }} tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
+            "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
+            "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
+            "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."
         ];
         let promptIdx = 0;
         let charIdx = 0;

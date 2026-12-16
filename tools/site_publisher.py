@@ -49,6 +49,11 @@ RELATED_SLUG_ALIASES = {
     "url-parser-query-parameter-extractor": "url-parser-and-query-params",
     "url-parser-query-string-extractor": "url-parser-and-query-params",
     "uuid-v4-generator": "uuid-generator",
+    "merge-pdf-files-online": "pdf-merger-online",
+    "split-pdf-and-extract-pages": "pdf-splitter-online",
+    "images-to-pdf-converter": "image-to-pdf-converter",
+    "png-jpg-webp-converter": "image-format-converter",
+    "image-resizer-and-cropper": "image-resizer-online",
 }
 
 

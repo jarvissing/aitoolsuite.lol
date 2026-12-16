@@ -1,0 +1,95 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ir-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 24px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; }
+.ir-drop:hover { border-color: #e2a53a; }
+.ir-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.ir-preset { background: #1e1e28; border: 1px solid #32323e; color: #f0f0f4; padding: 6px 10px; border-radius: 4px; font-size: 12px; cursor: pointer; }
+.ir-preset:hover { border-color: #e2a53a; color: #e2a53a; }
+.ir-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+@media (max-width: 640px) { .ir-grid { grid-template-columns: 1fr; } }
+.ir-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 4px; }
+.ir-field input, .ir-field select { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 9px; box-sizing: border-box; font-family: 'IBM Plex Mono', monospace; }
+.ir-prev { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px; text-align: center; margin-bottom: 14px; display: none; }
+.ir-prev canvas { max-width: 100%; max-height: 280px; border-radius: 4px; }
+.ir-btn { background: #e2a53a; color: #08080a; border: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; display: none; }
+</style>
+<div class="tool-container">
+    <div class="ir-drop" onclick="document.getElementById('irFile').click()">
+        <input type="file" id="irFile" accept="image/*" style="display:none;" onchange="loadIrImage(this.files[0])">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Click or drop an image to resize</div>
+        <div style="font-size:12px; color:#8c8c9a;">Exact pixel dimensions or social media presets</div>
+    </div>
+    <div class="ir-presets">
+        <button class="ir-preset" onclick="setIrPreset(1200, 630)">OG Image (1200x630)</button>
+        <button class="ir-preset" onclick="setIrPreset(1920, 1080)">Full HD (1920x1080)</button>
+        <button class="ir-preset" onclick="setIrPreset(1080, 1080)">Square (1080x1080)</button>
+        <button class="ir-preset" onclick="setIrPreset(512, 512)">App Icon (512x512)</button>
+    </div>
+    <div class="ir-grid">
+        <div class="ir-field"><label>Width (px)</label><input type="number" id="irW" value="1200" min="1" oninput="syncHeight()"></div>
+        <div class="ir-field"><label>Height (px)</label><input type="number" id="irH" value="630" min="1" oninput="syncWidth()"></div>
+        <div class="ir-field">
+            <label>Aspect Ratio Lock</label>
+            <select id="irLock" onchange="renderResized()"><option value="free">Custom / Exact Fit</option><option value="lock">Lock Original Ratio</option></select>
+        </div>
+    </div>
+    <div id="irPrevBox" class="ir-prev"><canvas id="irCanvas"></canvas></div>
+    <button id="irDlBtn" class="ir-btn" onclick="downloadResized()">Download Resized PNG</button>
+</div>
+<script>
+let irImg = null, irName = 'resized', irRatio = 1;
+function loadIrImage(file) {
+    if (!file) return;
+    irName = file.name.replace(/\.[^.]+$/, '');
+    const r = new FileReader();
+    r.onload = ev => {
+        const img = new Image();
+        img.onload = () => {
+            irImg = img;
+            irRatio = img.width / img.height;
+            document.getElementById('irW').value = img.width;
+            document.getElementById('irH').value = img.height;
+            renderResized();
+        };
+        img.src = ev.target.result;
+    };
+    r.readAsDataURL(file);
+}
+function setIrPreset(w, h) {
+    document.getElementById('irLock').value = 'free';
+    document.getElementById('irW').value = w;
+    document.getElementById('irH').value = h;
+    renderResized();
+}
+function syncHeight() {
+    if (irImg && document.getElementById('irLock').value === 'lock') {
+        document.getElementById('irH').value = Math.max(1, Math.round(Number(document.getElementById('irW').value) / irRatio));
+    }
+    renderResized();
+}
+function syncWidth() {
+    if (irImg && document.getElementById('irLock').value === 'lock') {
+        document.getElementById('irW').value = Math.max(1, Math.round(Number(document.getElementById('irH').value) * irRatio));
+    }
+    renderResized();
+}
+function renderResized() {
+    if (!irImg) return;
+    const w = Math.max(1, Number(document.getElementById('irW').value) || 100);
+    const h = Math.max(1, Number(document.getElementById('irH').value) || 100);
+    const c = document.getElementById('irCanvas');
+    c.width = w; c.height = h;
+    c.getContext('2d').drawImage(irImg, 0, 0, w, h);
+    document.getElementById('irPrevBox').style.display = 'block';
+    document.getElementById('irDlBtn').style.display = 'inline-block';
+}
+function downloadResized() {
+    const c = document.getElementById('irCanvas');
+    c.toBlob(blob => {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${irName}-${c.width}x${c.height}.png`;
+        a.click();
+    }, 'image/png');
+}
+</script>

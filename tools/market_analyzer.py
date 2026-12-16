@@ -43,6 +43,9 @@ ALLOWED_CATEGORIES = {
         "rem", "hex", "rgb", "hsl", "hsv", "shadow", "grid", "glassmorphism", "blur",
         "border", "radius", "blob", "shades", "tints", "clamp", "flexbox"
     ],
+    "PDF Tools": [
+        "pdf", "document", "page", "merge", "split", "compress"
+    ],
     "SEO Tools": [
         "meta", "sitemap", "robots", "schema", "ogimage", "canonical", "redirect",
         "slug", "header", "seo", "opengraph", "twitter"
@@ -451,6 +454,87 @@ HIGH_DEMAND_EXPANSIONS = [
         "search_demand": 95,
         "faq_items": "Does it show characters without spaces?:::Yes, displays both total characters and characters excluding whitespace.|||How is reading time estimated?:::Uses average adult reading speed (~200-238 words per minute).|||Is my draft saved or sent online?:::Never. Everything remains strictly inside your browser.",
         "related_tools": "Word Counter,Case Converter,Lorem Ipsum Generator"
+    },
+    # --- Mass-Appeal Client-Side PDF & Image Suite ---
+    {
+        "keyword": "pdf merger online",
+        "tool_name": "Merge PDF Files Online (Zero Upload)",
+        "description": "Combine multiple PDF documents into one clean file 100% inside your browser. Reorder files privately with zero uploads.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-merger",
+        "search_demand": 99,
+        "faq_items": "Are my PDFs uploaded to a server?:::No. Merging happens entirely inside your browser memory using client-side PDF processing.|||Can I reorder PDFs before merging?:::Yes, use the Up and Down buttons to arrange file order before downloading.|||Is there a file limit or watermark?:::Zero watermarks, zero logins, and no artificial daily caps.",
+        "related_tools": "Split PDF and Extract Pages,Images to PDF Converter,PDF Page Organizer"
+    },
+    {
+        "keyword": "pdf splitter online",
+        "tool_name": "Split PDF & Extract Pages Online",
+        "description": "Extract specific page ranges or split every PDF page into separate files locally in your browser without uploading.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-splitter",
+        "search_demand": 99,
+        "faq_items": "How do I extract specific PDF pages?:::Enter ranges like 1-3, 5, 7-9 and click Extract Selected Pages to download a custom PDF.|||Can I split every page into its own PDF?:::Yes, click Download Each Page Separately to save individual pages.|||Are confidential documents kept private?:::Yes, processing stays strictly offline in browser memory.",
+        "related_tools": "Merge PDF Files Online,PDF Page Organizer,Images to PDF Converter"
+    },
+    {
+        "keyword": "image to pdf converter",
+        "tool_name": "Images to PDF Converter (JPG/PNG to PDF)",
+        "description": "Convert JPG, PNG, and WebP images into a multi-page PDF locally in your browser with custom A4, Letter, or Fit sizing.",
+        "category": "PDF Tools",
+        "tool_type": "image-to-pdf",
+        "search_demand": 98,
+        "faq_items": "Which image formats are supported?:::Supports JPG, PNG, and WebP images converted straight into embedded PDF pages.|||Can I match page size to my images?:::Choose Fit Each Image Exactly, A4 Portrait, or US Letter layouts.|||Are photos uploaded anywhere?:::No, image-to-PDF conversion executes locally inside your browser.",
+        "related_tools": "Merge PDF Files Online,Image Compressor Online,PNG JPG WebP Converter"
+    },
+    {
+        "keyword": "pdf page organizer",
+        "tool_name": "PDF Page Rotator & Delete Pages Tool",
+        "description": "Rotate individual PDF pages by 90 degrees or remove unwanted pages privately in your browser with zero server uploads.",
+        "category": "PDF Tools",
+        "tool_type": "pdf-page-organizer",
+        "search_demand": 98,
+        "faq_items": "Can I rotate only specific pages in a PDF?:::Yes, click Rotate +90 on individual pages before saving your updated PDF.|||Can I delete blank or unwanted pages?:::Click Delete on any page card to exclude it from the final downloaded document.|||Does it keep my PDF private?:::Yes, 100% client-side execution with zero uploads.",
+        "related_tools": "Merge PDF Files Online,Split PDF and Extract Pages,Images to PDF Converter"
+    },
+    {
+        "keyword": "image compressor online",
+        "tool_name": "Image Compressor & Size Reducer",
+        "description": "Compress PNG, JPG, and WebP images privately inside your browser with live before/after file size comparison.",
+        "category": "Design Tools",
+        "tool_type": "image-compressor",
+        "search_demand": 99,
+        "faq_items": "How does browser image compression work?:::Images are re-encoded locally using HTML5 Canvas with your chosen quality percentage and optional max width.|||Which format shrinks images the most?:::WebP typically cuts file size by 30-70% compared to PNG or high-quality JPEG.|||Are photos uploaded to any cloud?:::Never. Images never leave your computer.",
+        "related_tools": "Image Format Converter,Image Resizer and Cropper,SVG to PNG Converter"
+    },
+    {
+        "keyword": "image format converter",
+        "tool_name": "PNG, JPG & WebP Image Format Converter",
+        "description": "Batch convert images between PNG, JPG, and WebP formats instantly in browser memory with custom quality and JPG background fill.",
+        "category": "Design Tools",
+        "tool_type": "image-format-converter",
+        "search_demand": 98,
+        "faq_items": "Can I convert multiple images at once?:::Yes, drop multiple PNG, JPG, WebP, or SVG files to convert them together.|||How is transparency handled when converting PNG to JPG?:::Choose any background color fill to cleanly replace transparent pixels in JPG output.|||Is there a limit?:::No sign-ups, no daily limits, and zero watermarks.",
+        "related_tools": "Image Compressor Online,Image Resizer and Cropper,Favicon Generator"
+    },
+    {
+        "keyword": "image resizer online",
+        "tool_name": "Image Resizer & Social Presets Tool",
+        "description": "Resize images to exact pixel dimensions with aspect ratio lock and 1-click OG Image, Full HD, Square, and App Icon presets.",
+        "category": "Design Tools",
+        "tool_type": "image-resizer",
+        "search_demand": 97,
+        "faq_items": "Can I keep the original aspect ratio?:::Yes, choose Lock Original Ratio and updating width automatically scales height proportionally.|||Are social media presets included?:::Includes 1-click presets for 1200x630 OG cards, 1920x1080 HD, 1080x1080 square, and 512x512 icons.|||Does resizing happen offline?:::Yes, uses local HTML5 Canvas rendering.",
+        "related_tools": "Image Compressor Online,Image Format Converter,Aspect Ratio Calculator"
+    },
+    {
+        "keyword": "favicon generator",
+        "tool_name": "Favicon & App Icon Generator",
+        "description": "Generate crisp 16x16, 32x32, 180x180 Apple Touch, and 512x512 PNG favicons from text, emoji, or uploaded logos plus HTML tags.",
+        "category": "Design Tools",
+        "tool_type": "favicon-generator",
+        "search_demand": 97,
+        "faq_items": "Which favicon sizes are generated?:::Generates 16x16, 32x32, 180x180 (Apple Touch Icon), and 512x512 PNG icons.|||Can I upload my own logo image?:::Yes, upload any image or design one live using text/emoji and custom hex colors.|||Does it provide HTML head tags?:::Yes, copy the ready-to-paste link tags directly into your site head.",
+        "related_tools": "SVG Optimizer and Viewer,Image Resizer Online,OG Meta Tag Generator"
     }
 ]
 
@@ -473,7 +557,11 @@ def validate_guardrails(tool_candidate: dict, existing_slugs: set) -> tuple[bool
     if not any(term in keyword for term in allowed_terms):
         return False, f"Keyword '{keyword}' fails domain semantic relevance check."
 
-    # Guardrail 3: Check duplicate / cannibalization
+    # Guardrail 3: Check duplicate / cannibalization & block synthetic filler permutations
+    filler_prefixes = ("payload-", "string-", "manifest-", "config-", "object-", "dataset-", "variable-", "markup-", "query-", "matrix-", "collection-", "buffer-")
+    filler_suffixes = ("-base64-encoder", "-diff-data", "-text-lines", "-css-grid", "-color-hex", "-json-schema", "-text-strip", "-binary-base")
+    if slug.startswith(filler_prefixes) and slug.endswith(filler_suffixes):
+        return False, f"Blocked synthetic filler permutation '{slug}'."
     if slug in existing_slugs or (PAGES_DIR / f"{slug}.html").exists():
         return False, f"Page '{slug}.html' already exists on site (cannibalization prevented)."
 
@@ -507,12 +595,12 @@ def generate_algorithmic_fallback(existing_slugs: set, needed: int = 5) -> list[
     ]
 
     qualifiers = [
-        "Payload", "String", "Manifest", "Config", "Object", "Dataset",
-        "Variable", "Markup", "Query", "Matrix", "Collection", "Buffer",
-        "Webhook", "GraphQL", "Session", "Header", "Endpoint", "Cookie",
-        "Docker", "Nginx", "OAuth", "Schema", "Server", "Client",
-        "Worker", "Socket", "Cache", "Stream", "Token", "Vector",
-        "Batch", "Trace", "Proxy", "Static", "Cloud", "Edge"
+        "Webhook", "GraphQL", "Docker", "Nginx", "OAuth", "Kubernetes",
+        "Terraform", "OpenAPI", "Supabase", "NextJS", "React", "Postgres",
+        "Redis", "Stripe", "Cloudflare", "Vercel", "GitHub", "GitLab",
+        "JWT", "REST", "gRPC", "Linux", "Apache", "Caddy",
+        "Browser", "Edge", "Worker", "Serverless", "Lambda", "FastAPI",
+        "TypeScript", "Tailwind", "Vite", "Bun", "Python", "Golang"
     ]
 
     secondary_modifiers = [

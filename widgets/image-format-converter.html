@@ -1,0 +1,90 @@
+<style>
+.tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 880px; margin: 0 auto; color: #f0f0f4; }
+.ifc-drop { border: 2px dashed #32323e; background: #08080a; border-radius: 8px; padding: 26px 16px; text-align: center; cursor: pointer; margin-bottom: 16px; transition: border-color 0.2s; }
+.ifc-drop:hover, .ifc-drop.dragover { border-color: #e2a53a; }
+.ifc-controls { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+@media (max-width: 640px) { .ifc-controls { grid-template-columns: 1fr; } }
+.ifc-field label { display: block; font-size: 12px; font-weight: 600; color: #8c8c9a; margin-bottom: 6px; }
+.ifc-field select, .ifc-field input { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+.ifc-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+.ifc-item { background: #08080a; border: 1px solid #22222a; border-radius: 6px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ifc-meta { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8c8c9a; }
+.ifc-meta strong { color: #f0f0f4; font-size: 13px; display: block; }
+.ifc-btn { background: #e2a53a; color: #08080a; border: none; padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 600; text-decoration: none; }
+.ifc-btn:hover { background: #f0be63; }
+</style>
+<div class="tool-container">
+    <div id="ifcDrop" class="ifc-drop" onclick="document.getElementById('ifcFiles').click()">
+        <input type="file" id="ifcFiles" accept="image/*" multiple style="display:none;" onchange="convertBatch(this.files)">
+        <div style="font-size:15px; font-weight:600; margin-bottom:4px;">Drop one or multiple images (PNG, JPG, WebP, SVG, BMP)</div>
+        <div style="font-size:12px; color:#8c8c9a;">Batch convert formats instantly in browser memory</div>
+    </div>
+    <div class="ifc-controls">
+        <div class="ifc-field">
+            <label>Target Format</label>
+            <select id="ifcTarget" onchange="reconvertAll()">
+                <option value="image/webp">WebP (.webp)</option>
+                <option value="image/png">PNG (.png)</option>
+                <option value="image/jpeg">JPG (.jpg)</option>
+            </select>
+        </div>
+        <div class="ifc-field">
+            <label>Quality: <span id="ifcQVal">90</span>%</label>
+            <input type="range" id="ifcQual" min="10" max="100" value="90" oninput="document.getElementById('ifcQVal').textContent=this.value; reconvertAll();">
+        </div>
+        <div class="ifc-field">
+            <label>Transparency Fill (for JPG)</label>
+            <input type="color" id="ifcBg" value="#ffffff" style="height:36px; padding:2px;" oninput="reconvertAll()">
+        </div>
+    </div>
+    <div id="ifcList" class="ifc-list"></div>
+</div>
+<script>
+let ifcLoaded = [];
+const ifcDrop = document.getElementById('ifcDrop');
+ifcDrop.addEventListener('dragover', e => { e.preventDefault(); ifcDrop.classList.add('dragover'); });
+ifcDrop.addEventListener('dragleave', () => ifcDrop.classList.remove('dragover'));
+ifcDrop.addEventListener('drop', e => { e.preventDefault(); ifcDrop.classList.remove('dragover'); convertBatch(e.dataTransfer.files); });
+function convertBatch(files) {
+    Array.from(files).forEach(file => {
+        const r = new FileReader();
+        r.onload = ev => {
+            const img = new Image();
+            img.onload = () => {
+                ifcLoaded.push({ name: file.name.replace(/\.[^.]+$/, ''), origSize: file.size, img });
+                reconvertAll();
+            };
+            img.src = ev.target.result;
+        };
+        r.readAsDataURL(file);
+    });
+}
+function reconvertAll() {
+    const list = document.getElementById('ifcList');
+    list.innerHTML = '';
+    const fmt = document.getElementById('ifcTarget').value;
+    const ext = fmt.split('/')[1].replace('jpeg', 'jpg');
+    const qual = Number(document.getElementById('ifcQual').value) / 100;
+    const bg = document.getElementById('ifcBg').value;
+    ifcLoaded.forEach(item => {
+        const c = document.createElement('canvas');
+        c.width = item.img.width; c.height = item.img.height;
+        const ctx = c.getContext('2d');
+        if (fmt === 'image/jpeg') { ctx.fillStyle = bg; ctx.fillRect(0, 0, c.width, c.height); }
+        ctx.drawImage(item.img, 0, 0);
+        c.toBlob(blob => {
+            if (!blob) return;
+            const row = document.createElement('div');
+            row.className = 'ifc-item';
+            row.innerHTML = `<div class="ifc-meta"><strong>${item.name}.${ext}</strong><span>${c.width}x${c.height} &bull; ${(blob.size/1024).toFixed(1)} KB</span></div>`;
+            const a = document.createElement('a');
+            a.className = 'ifc-btn';
+            a.href = URL.createObjectURL(blob);
+            a.download = `${item.name}.${ext}`;
+            a.textContent = 'Download ' + ext.toUpperCase();
+            row.appendChild(a);
+            list.appendChild(row);
+        }, fmt, qual);
+    });
+}
+</script>
