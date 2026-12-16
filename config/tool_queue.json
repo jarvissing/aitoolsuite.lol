@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "javascript minifier online",
-    "tool_name": "JavaScript Minifier & Compressor",
-    "description": "Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.",
-    "category": "Developer Tools",
-    "tool_type": "js-minifier",
-    "search_demand": 96,
-    "faq_items": "Does it preserve string literals and template strings?:::Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.|||Are my scripts uploaded anywhere?:::No, minification executes 100% client-side in browser memory.|||How much size can I save?:::The savings badge displays exact percentage and byte reductions immediately.",
-    "related_tools": "CSS Minifier,HTML Minifier,JSON Minifier",
-    "status": "published",
-    "priority_score": 96,
-    "discovered_at": "2026-12-13T11:16:33.206731",
-    "published_at": "2026-12-15T05:55:11.596379"
-  },
-  {
     "keyword": "query string to json converter",
     "tool_name": "URL Query String to JSON Converter",
     "description": "Convert URL query parameters into structured JSON objects and serialize JSON back into encoded query strings.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "How are repeated query parameters handled?:::Duplicate keys like tag=dev&tag=ai are automatically grouped into JSON arrays.|||Can I paste a full URL with protocol and path?:::Yes, the parser extracts only the query string portion and ignores fragments.|||Can I convert JSON back to a query string?:::Yes, click JSON to Query String to serialize key-value pairs cleanly.",
     "related_tools": "URL Parser and Query Params,URL Encoder,JSON Formatter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.206214"
+    "discovered_at": "2026-12-13T11:16:33.206214",
+    "published_at": "2026-12-16T03:59:58.669501"
   },
   {
     "keyword": "claude prompt token counter",
@@ -298,6 +285,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "javascript minifier online",
+    "tool_name": "JavaScript Minifier & Compressor",
+    "description": "Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.",
+    "category": "Developer Tools",
+    "tool_type": "js-minifier",
+    "search_demand": 96,
+    "faq_items": "Does it preserve string literals and template strings?:::Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.|||Are my scripts uploaded anywhere?:::No, minification executes 100% client-side in browser memory.|||How much size can I save?:::The savings badge displays exact percentage and byte reductions immediately.",
+    "related_tools": "CSS Minifier,HTML Minifier,JSON Minifier",
+    "status": "published",
+    "priority_score": 96,
+    "discovered_at": "2026-12-13T11:16:33.206731",
+    "published_at": "2026-12-15T05:55:11.596379"
   },
   {
     "keyword": "css gradient generator",
