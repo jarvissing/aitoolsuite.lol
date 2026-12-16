@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "pdf metadata editor",
-    "tool_name": "PDF Metadata Viewer & Privacy Stripper",
-    "description": "Inspect, edit, or completely strip hidden Title, Author, Subject, and Creator metadata from PDF files in-browser.",
-    "category": "PDF Tools",
-    "tool_type": "pdf-metadata-editor",
-    "search_demand": 97,
-    "faq_items": "Why strip PDF metadata before sharing?:::PDFs often store your name, computer username, and authoring software tags inside hidden document properties.|||Can I strip all metadata in one click?:::Yes, click Strip All Metadata & Download to wipe Title, Author, Subject, and Creator fields cleanly.|||Are files uploaded?:::Zero uploads \u2014 runs purely in browser memory.",
-    "related_tools": "Merge PDF Files Online,EXIF Privacy Stripper,Split PDF and Extract Pages",
-    "status": "published",
-    "priority_score": 97,
-    "discovered_at": "2026-12-16T22:58:09.733773",
-    "published_at": "2026-12-16T22:58:14.535277"
-  },
-  {
     "keyword": "claude prompt token counter",
     "tool_name": "Claude & LLM Prompt Token Counter",
     "description": "Count prompt tokens, character length, and context window utilization for Claude, GPT, and Gemini models.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "How accurate is browser token estimation?:::It estimates byte-pair token counts reliably for budgeting prompts and avoiding context truncation.|||Does it count system and user prompts together?:::Paste your full combined prompt text to view total estimated tokens immediately.|||Are prompts logged or saved?:::Never. Everything stays inside your browser session.",
     "related_tools": "AI Prompt Token Estimator,LLM Context Window Calculator,AI Prompt Cost Calculator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.207736"
+    "discovered_at": "2026-12-13T11:16:33.207736",
+    "published_at": "2026-12-16T19:13:13.018667"
   },
   {
     "keyword": "sha256 hmac hash generator",
@@ -285,6 +272,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "pdf metadata editor",
+    "tool_name": "PDF Metadata Viewer & Privacy Stripper",
+    "description": "Inspect, edit, or completely strip hidden Title, Author, Subject, and Creator metadata from PDF files in-browser.",
+    "category": "PDF Tools",
+    "tool_type": "pdf-metadata-editor",
+    "search_demand": 97,
+    "faq_items": "Why strip PDF metadata before sharing?:::PDFs often store your name, computer username, and authoring software tags inside hidden document properties.|||Can I strip all metadata in one click?:::Yes, click Strip All Metadata & Download to wipe Title, Author, Subject, and Creator fields cleanly.|||Are files uploaded?:::Zero uploads \u2014 runs purely in browser memory.",
+    "related_tools": "Merge PDF Files Online,EXIF Privacy Stripper,Split PDF and Extract Pages",
+    "status": "published",
+    "priority_score": 97,
+    "discovered_at": "2026-12-16T22:58:09.733773",
+    "published_at": "2026-12-16T22:58:14.535277"
   },
   {
     "keyword": "voice recorder online",

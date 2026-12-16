@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 105+ free tools.">
+    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 106+ free tools.">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench">
     <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
@@ -1061,7 +1061,7 @@
         <header>
             <div class="lab-status-badge">
                 <span class="pulse-dot"></span>
-                <span>105 In-Browser Utilities Active &bull; Zero Server Latency</span>
+                <span>106 In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
             <h1>Everything You Need. Right in Your Browser.</h1>
             <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
@@ -1129,7 +1129,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search 105 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search 106 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
@@ -1152,11 +1152,11 @@
 
             <!-- Category Filter Pills -->
             <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">105</span></button>
+                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">106</span></button>
                 
                 <button class="cat-pill" id="pill-pdf-tools" onclick="filterByCategory('pdf-tools')">PDF Tools <span class="pill-cnt">8</span></button>
                 
-                <button class="cat-pill" id="pill-ai-utilities" onclick="filterByCategory('ai-utilities')">AI Utilities <span class="pill-cnt">8</span></button>
+                <button class="cat-pill" id="pill-ai-utilities" onclick="filterByCategory('ai-utilities')">AI Utilities <span class="pill-cnt">9</span></button>
                 
                 <button class="cat-pill" id="pill-developer-tools" onclick="filterByCategory('developer-tools')">Developer Tools <span class="pill-cnt">46</span></button>
                 
@@ -1352,7 +1352,7 @@
         <section id="ai-utilities" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">AI Utilities</h2>
-                <span class="category-count">8 tools</span>
+                <span class="category-count">9 tools</span>
             </div>
             <div class="tools-grid">
                 
@@ -1376,6 +1376,19 @@
                     </div>
                     <h3>AI Prompt Token Estimator & Chunker</h3>
                     <p>Estimate prompt token usage across GPT-4o, Claude 3.5, and Gemini models with chunk size recommendations. 100%...</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
+                <a href="/claude-prompt-token-counter.html" class="tool-card" data-category="ai utilities" data-slug="ai-utilities" data-tool-slug="claude-prompt-token-counter" data-tags="ai pricing chatgpt claude context gemini gpt openai" onclick="recordToolVisit('claude-prompt-token-counter', 'Claude &amp; LLM Prompt Token Counter', 'AI Utilities')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">AI UTILITIES</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'claude-prompt-token-counter', 'Claude &amp; LLM Prompt Token Counter', 'AI Utilities')">&#9734;</button>
+                    </div>
+                    <h3>Claude & LLM Prompt Token Counter</h3>
+                    <p>Count prompt tokens, character length, and context window utilization for Claude, GPT, and Gemini models.</p>
                     <div class="tool-card-bottom">
                         <span>Client-side</span>
                         <span>Use Tool &rarr;</span>
@@ -2713,7 +2726,7 @@
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 105,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 106,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -3115,7 +3128,7 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search 105 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
+            "Search 106 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
             "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
             "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
             "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."
