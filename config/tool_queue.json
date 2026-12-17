@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "claude prompt token counter",
-    "tool_name": "Claude & LLM Prompt Token Counter",
-    "description": "Count prompt tokens, character length, and context window utilization for Claude, GPT, and Gemini models.",
-    "category": "AI Utilities",
-    "tool_type": "token-counter",
-    "search_demand": 95,
-    "faq_items": "How accurate is browser token estimation?:::It estimates byte-pair token counts reliably for budgeting prompts and avoiding context truncation.|||Does it count system and user prompts together?:::Paste your full combined prompt text to view total estimated tokens immediately.|||Are prompts logged or saved?:::Never. Everything stays inside your browser session.",
-    "related_tools": "AI Prompt Token Estimator,LLM Context Window Calculator,AI Prompt Cost Calculator",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.207736",
-    "published_at": "2026-12-16T19:13:13.018667"
-  },
-  {
     "keyword": "sha256 hmac hash generator",
     "tool_name": "SHA-256 & Cryptographic Hash Generator",
     "description": "Generate SHA-256, SHA-1, SHA-512, and MD5 digests locally using WebCrypto for webhook and checksum verification.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "Does hashing run in my browser?:::Yes, hashes use the browser's built-in WebCrypto API with zero network traffic.|||Which algorithms are supported?:::Generates SHA-256, SHA-512, SHA-1, and MD5 checksums.|||Can I use this for secrets or API keys?:::Yes, since no inputs leave your machine, it is safe for internal verification.",
     "related_tools": "Hash Generator,JWT Secret Verifier,Base64 Encoder",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.209761"
+    "discovered_at": "2026-12-13T11:16:33.209761",
+    "published_at": "2026-12-17T01:39:40.511591"
   },
   {
     "keyword": "cron schedule expression builder",
@@ -272,6 +259,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "claude prompt token counter",
+    "tool_name": "Claude & LLM Prompt Token Counter",
+    "description": "Count prompt tokens, character length, and context window utilization for Claude, GPT, and Gemini models.",
+    "category": "AI Utilities",
+    "tool_type": "token-counter",
+    "search_demand": 95,
+    "faq_items": "How accurate is browser token estimation?:::It estimates byte-pair token counts reliably for budgeting prompts and avoiding context truncation.|||Does it count system and user prompts together?:::Paste your full combined prompt text to view total estimated tokens immediately.|||Are prompts logged or saved?:::Never. Everything stays inside your browser session.",
+    "related_tools": "AI Prompt Token Estimator,LLM Context Window Calculator,AI Prompt Cost Calculator",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.207736",
+    "published_at": "2026-12-16T19:13:13.018667"
   },
   {
     "keyword": "pdf metadata editor",
