@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "sha256 hmac hash generator",
-    "tool_name": "SHA-256 & Cryptographic Hash Generator",
-    "description": "Generate SHA-256, SHA-1, SHA-512, and MD5 digests locally using WebCrypto for webhook and checksum verification.",
-    "category": "Developer Tools",
-    "tool_type": "hash-generator",
-    "search_demand": 95,
-    "faq_items": "Does hashing run in my browser?:::Yes, hashes use the browser's built-in WebCrypto API with zero network traffic.|||Which algorithms are supported?:::Generates SHA-256, SHA-512, SHA-1, and MD5 checksums.|||Can I use this for secrets or API keys?:::Yes, since no inputs leave your machine, it is safe for internal verification.",
-    "related_tools": "Hash Generator,JWT Secret Verifier,Base64 Encoder",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.209761",
-    "published_at": "2026-12-17T01:39:40.511591"
-  },
-  {
     "keyword": "cron schedule expression builder",
     "tool_name": "Cron Schedule Expression Builder & Presets",
     "description": "Generate 5-field Linux and GitHub Actions cron expressions with human-readable descriptions and quick presets.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "Does this work for GitHub Actions and Kubernetes CronJobs?:::Yes, both use standard 5-field UTC cron syntax (minute hour day month weekday).|||What does */15 * * * * mean?:::It triggers every 15 minutes continuously.|||Can I test common intervals quickly?:::Click any preset button to populate and preview standard schedules.",
     "related_tools": "Cron Expression Generator,Unix Timestamp Converter,Chmod Calculator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.211684"
+    "discovered_at": "2026-12-13T11:16:33.211684",
+    "published_at": "2026-12-17T15:30:08.602540"
   },
   {
     "keyword": "json to typescript interface",
@@ -259,6 +246,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "sha256 hmac hash generator",
+    "tool_name": "SHA-256 & Cryptographic Hash Generator",
+    "description": "Generate SHA-256, SHA-1, SHA-512, and MD5 digests locally using WebCrypto for webhook and checksum verification.",
+    "category": "Developer Tools",
+    "tool_type": "hash-generator",
+    "search_demand": 95,
+    "faq_items": "Does hashing run in my browser?:::Yes, hashes use the browser's built-in WebCrypto API with zero network traffic.|||Which algorithms are supported?:::Generates SHA-256, SHA-512, SHA-1, and MD5 checksums.|||Can I use this for secrets or API keys?:::Yes, since no inputs leave your machine, it is safe for internal verification.",
+    "related_tools": "Hash Generator,JWT Secret Verifier,Base64 Encoder",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.209761",
+    "published_at": "2026-12-17T01:39:40.511591"
   },
   {
     "keyword": "claude prompt token counter",

@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-17 01:39:40
+  QA REPORT — 2026-12-17 15:30:08
 ============================================================
 
-Found 107 tool pages to check.
+Found 108 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -21,6 +21,7 @@ Found 107 tool pages to check.
 ✅ color-picker — 12/12 checks passed
 ✅ color-shades-generator — 12/12 checks passed
 ✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
 ✅ css-border-radius-generator — 12/12 checks passed
 ✅ css-box-shadow-generator — 12/12 checks passed
 ✅ css-flexbox-playground — 12/12 checks passed
@@ -114,9 +115,9 @@ Found 107 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 107/107 tools listed on homepage
+✅ 108/108 tools listed on homepage
 
 ============================================================
-SUMMARY: 107 passed, 0 failed out of 107 pages
+SUMMARY: 108 passed, 0 failed out of 108 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
