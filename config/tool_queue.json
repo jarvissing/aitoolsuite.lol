@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "cron schedule expression builder",
-    "tool_name": "Cron Schedule Expression Builder & Presets",
-    "description": "Generate 5-field Linux and GitHub Actions cron expressions with human-readable descriptions and quick presets.",
-    "category": "Developer Tools",
-    "tool_type": "cron-generator",
-    "search_demand": 95,
-    "faq_items": "Does this work for GitHub Actions and Kubernetes CronJobs?:::Yes, both use standard 5-field UTC cron syntax (minute hour day month weekday).|||What does */15 * * * * mean?:::It triggers every 15 minutes continuously.|||Can I test common intervals quickly?:::Click any preset button to populate and preview standard schedules.",
-    "related_tools": "Cron Expression Generator,Unix Timestamp Converter,Chmod Calculator",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.211684",
-    "published_at": "2026-12-17T15:30:08.602540"
-  },
-  {
     "keyword": "json to typescript interface",
     "tool_name": "JSON to TypeScript Interface Generator",
     "description": "Infer strict TypeScript interfaces and nested type definitions directly from any sample JSON payload.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "Does it generate nested interfaces?:::Yes, nested objects and typed arrays are extracted cleanly into TypeScript definitions.|||Can it handle arrays of objects?:::Yes, array element structures are inspected automatically.|||Does any API payload leave my browser?:::No, conversion runs locally in JavaScript.",
     "related_tools": "JSON to TypeScript Generator,JSON to Go Struct,JSON to Rust Struct",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.213155"
+    "discovered_at": "2026-12-13T11:16:33.213155",
+    "published_at": "2026-12-18T00:02:28.430559"
   },
   {
     "keyword": "seo meta tag analyzer generator",
@@ -246,6 +233,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "cron schedule expression builder",
+    "tool_name": "Cron Schedule Expression Builder & Presets",
+    "description": "Generate 5-field Linux and GitHub Actions cron expressions with human-readable descriptions and quick presets.",
+    "category": "Developer Tools",
+    "tool_type": "cron-generator",
+    "search_demand": 95,
+    "faq_items": "Does this work for GitHub Actions and Kubernetes CronJobs?:::Yes, both use standard 5-field UTC cron syntax (minute hour day month weekday).|||What does */15 * * * * mean?:::It triggers every 15 minutes continuously.|||Can I test common intervals quickly?:::Click any preset button to populate and preview standard schedules.",
+    "related_tools": "Cron Expression Generator,Unix Timestamp Converter,Chmod Calculator",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.211684",
+    "published_at": "2026-12-17T15:30:08.602540"
   },
   {
     "keyword": "sha256 hmac hash generator",
