@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-18 00:02:28
+  QA REPORT — 2026-12-18 15:29:53
 ============================================================
 
-Found 109 tool pages to check.
+Found 110 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -93,6 +93,7 @@ Found 109 tool pages to check.
 ✅ robots-txt-generator — 12/12 checks passed
 ✅ rot13-cipher-encoder — 12/12 checks passed
 ✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
 ✅ sha256-hmac-hash-generator — 12/12 checks passed
 ✅ sql-formatter-and-beautifier — 12/12 checks passed
 ✅ sql-to-json-converter — 12/12 checks passed
@@ -116,9 +117,9 @@ Found 109 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 109/109 tools listed on homepage
+✅ 110/110 tools listed on homepage
 
 ============================================================
-SUMMARY: 109 passed, 0 failed out of 109 pages
+SUMMARY: 110 passed, 0 failed out of 110 pages
 🎉 ALL PAGES PASS QA!
 ============================================================

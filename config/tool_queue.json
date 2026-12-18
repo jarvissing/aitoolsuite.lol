@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "json to typescript interface",
-    "tool_name": "JSON to TypeScript Interface Generator",
-    "description": "Infer strict TypeScript interfaces and nested type definitions directly from any sample JSON payload.",
-    "category": "Developer Tools",
-    "tool_type": "json-to-ts",
-    "search_demand": 95,
-    "faq_items": "Does it generate nested interfaces?:::Yes, nested objects and typed arrays are extracted cleanly into TypeScript definitions.|||Can it handle arrays of objects?:::Yes, array element structures are inspected automatically.|||Does any API payload leave my browser?:::No, conversion runs locally in JavaScript.",
-    "related_tools": "JSON to TypeScript Generator,JSON to Go Struct,JSON to Rust Struct",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.213155",
-    "published_at": "2026-12-18T00:02:28.430559"
-  },
-  {
     "keyword": "seo meta tag analyzer generator",
     "tool_name": "SEO Meta & Open Graph Tag Generator",
     "description": "Generate clean HTML title, meta description, canonical, Open Graph, and Twitter Card tags with zero bloat.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "How long should a meta description be?:::Keep meta descriptions between 120 and 155 characters so search engines avoid truncating key details.|||Why include Open Graph tags?:::Open Graph tags control the title, description, and preview image when links are shared on LinkedIn, X, and Slack.|||Can I copy all tags at once?:::Yes, click 'Copy All Meta Tags' to copy the complete head snippet.",
     "related_tools": "OG Meta Tag Generator,Robots.txt Generator,URL Slug Generator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.214954"
+    "discovered_at": "2026-12-13T11:16:33.214954",
+    "published_at": "2026-12-18T15:29:53.312157"
   },
   {
     "keyword": "word and character counter",
@@ -233,6 +220,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "json to typescript interface",
+    "tool_name": "JSON to TypeScript Interface Generator",
+    "description": "Infer strict TypeScript interfaces and nested type definitions directly from any sample JSON payload.",
+    "category": "Developer Tools",
+    "tool_type": "json-to-ts",
+    "search_demand": 95,
+    "faq_items": "Does it generate nested interfaces?:::Yes, nested objects and typed arrays are extracted cleanly into TypeScript definitions.|||Can it handle arrays of objects?:::Yes, array element structures are inspected automatically.|||Does any API payload leave my browser?:::No, conversion runs locally in JavaScript.",
+    "related_tools": "JSON to TypeScript Generator,JSON to Go Struct,JSON to Rust Struct",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.213155",
+    "published_at": "2026-12-18T00:02:28.430559"
   },
   {
     "keyword": "cron schedule expression builder",
