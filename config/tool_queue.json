@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "seo meta tag analyzer generator",
-    "tool_name": "SEO Meta & Open Graph Tag Generator",
-    "description": "Generate clean HTML title, meta description, canonical, Open Graph, and Twitter Card tags with zero bloat.",
-    "category": "SEO Tools",
-    "tool_type": "meta-tag-generator",
-    "search_demand": 95,
-    "faq_items": "How long should a meta description be?:::Keep meta descriptions between 120 and 155 characters so search engines avoid truncating key details.|||Why include Open Graph tags?:::Open Graph tags control the title, description, and preview image when links are shared on LinkedIn, X, and Slack.|||Can I copy all tags at once?:::Yes, click 'Copy All Meta Tags' to copy the complete head snippet.",
-    "related_tools": "OG Meta Tag Generator,Robots.txt Generator,URL Slug Generator",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.214954",
-    "published_at": "2026-12-18T15:29:53.312157"
-  },
-  {
     "keyword": "word and character counter",
     "tool_name": "Word, Character & Reading Time Counter",
     "description": "Count words, characters with and without spaces, sentences, paragraphs, and estimated reading time in real time.",
@@ -22,9 +8,10 @@
     "search_demand": 95,
     "faq_items": "Does it show characters without spaces?:::Yes, displays both total characters and characters excluding whitespace.|||How is reading time estimated?:::Uses average adult reading speed (~200-238 words per minute).|||Is my draft saved or sent online?:::Never. Everything remains strictly inside your browser.",
     "related_tools": "Word Counter,Case Converter,Lorem Ipsum Generator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.216384"
+    "discovered_at": "2026-12-13T11:16:33.216384",
+    "published_at": "2026-12-18T23:59:57.713471"
   },
   {
     "keyword": "yaml syntax validator",
@@ -220,6 +207,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "seo meta tag analyzer generator",
+    "tool_name": "SEO Meta & Open Graph Tag Generator",
+    "description": "Generate clean HTML title, meta description, canonical, Open Graph, and Twitter Card tags with zero bloat.",
+    "category": "SEO Tools",
+    "tool_type": "meta-tag-generator",
+    "search_demand": 95,
+    "faq_items": "How long should a meta description be?:::Keep meta descriptions between 120 and 155 characters so search engines avoid truncating key details.|||Why include Open Graph tags?:::Open Graph tags control the title, description, and preview image when links are shared on LinkedIn, X, and Slack.|||Can I copy all tags at once?:::Yes, click 'Copy All Meta Tags' to copy the complete head snippet.",
+    "related_tools": "OG Meta Tag Generator,Robots.txt Generator,URL Slug Generator",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.214954",
+    "published_at": "2026-12-18T15:29:53.312157"
   },
   {
     "keyword": "json to typescript interface",
