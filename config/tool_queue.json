@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "word and character counter",
-    "tool_name": "Word, Character & Reading Time Counter",
-    "description": "Count words, characters with and without spaces, sentences, paragraphs, and estimated reading time in real time.",
-    "category": "Text Tools",
-    "tool_type": "word-counter",
-    "search_demand": 95,
-    "faq_items": "Does it show characters without spaces?:::Yes, displays both total characters and characters excluding whitespace.|||How is reading time estimated?:::Uses average adult reading speed (~200-238 words per minute).|||Is my draft saved or sent online?:::Never. Everything remains strictly inside your browser.",
-    "related_tools": "Word Counter,Case Converter,Lorem Ipsum Generator",
-    "status": "published",
-    "priority_score": 95,
-    "discovered_at": "2026-12-13T11:16:33.216384",
-    "published_at": "2026-12-18T23:59:57.713471"
-  },
-  {
     "keyword": "yaml syntax validator",
     "tool_name": "YAML Validator & JSON Converter",
     "description": "Validate YAML indentation, check syntax errors, and convert YAML configs cleanly to JSON in your browser.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Why does YAML fail on indentation?:::YAML requires consistent spaces rather than tab characters for nested mappings and lists.|||Is Kubernetes and Docker Compose YAML supported?:::Yes, standard multi-level YAML configuration files parse directly.|||Is my config kept private?:::Yes, validation runs locally with zero server requests.",
     "related_tools": "YAML to JSON Converter,JSON to YAML Converter,JSON Formatter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.207268"
+    "discovered_at": "2026-12-13T11:16:33.207268",
+    "published_at": "2026-12-19T14:48:46.173432"
   },
   {
     "keyword": "openai cost calculator",
@@ -207,6 +194,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "word and character counter",
+    "tool_name": "Word, Character & Reading Time Counter",
+    "description": "Count words, characters with and without spaces, sentences, paragraphs, and estimated reading time in real time.",
+    "category": "Text Tools",
+    "tool_type": "word-counter",
+    "search_demand": 95,
+    "faq_items": "Does it show characters without spaces?:::Yes, displays both total characters and characters excluding whitespace.|||How is reading time estimated?:::Uses average adult reading speed (~200-238 words per minute).|||Is my draft saved or sent online?:::Never. Everything remains strictly inside your browser.",
+    "related_tools": "Word Counter,Case Converter,Lorem Ipsum Generator",
+    "status": "published",
+    "priority_score": 95,
+    "discovered_at": "2026-12-13T11:16:33.216384",
+    "published_at": "2026-12-18T23:59:57.713471"
   },
   {
     "keyword": "seo meta tag analyzer generator",
