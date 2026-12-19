@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-19 14:48:46
+  QA REPORT — 2026-12-19 23:39:11
 ============================================================
 
-Found 112 tool pages to check.
+Found 113 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -76,6 +76,7 @@ Found 112 tool pages to check.
 ✅ markdown-table-to-json — 12/12 checks passed
 ✅ markdown-to-html-converter — 12/12 checks passed
 ✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
 ✅ openai-json-schema-generator — 12/12 checks passed
 ✅ pdf-merger-online — 12/12 checks passed
 ✅ pdf-metadata-editor — 12/12 checks passed
@@ -119,9 +120,9 @@ Found 112 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 112/112 tools listed on homepage
+✅ 113/113 tools listed on homepage
 
 ============================================================
-SUMMARY: 112 passed, 0 failed out of 112 pages
+SUMMARY: 113 passed, 0 failed out of 113 pages
 🎉 ALL PAGES PASS QA!
 ============================================================

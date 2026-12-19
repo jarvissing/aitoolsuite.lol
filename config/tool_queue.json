@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "yaml syntax validator",
-    "tool_name": "YAML Validator & JSON Converter",
-    "description": "Validate YAML indentation, check syntax errors, and convert YAML configs cleanly to JSON in your browser.",
-    "category": "Developer Tools",
-    "tool_type": "yaml-to-json",
-    "search_demand": 94,
-    "faq_items": "Why does YAML fail on indentation?:::YAML requires consistent spaces rather than tab characters for nested mappings and lists.|||Is Kubernetes and Docker Compose YAML supported?:::Yes, standard multi-level YAML configuration files parse directly.|||Is my config kept private?:::Yes, validation runs locally with zero server requests.",
-    "related_tools": "YAML to JSON Converter,JSON to YAML Converter,JSON Formatter",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.207268",
-    "published_at": "2026-12-19T14:48:46.173432"
-  },
-  {
     "keyword": "openai cost calculator",
     "tool_name": "LLM & OpenAI API Cost Calculator",
     "description": "Estimate monthly and per-request API expenses across frontier LLM input and output token pricing tiers.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "How is API token cost calculated?:::Costs are derived from input token volume plus output token volume multiplied by model rates.|||Can I compare different batch sizes?:::Yes, adjust request counts and token estimates to model scale costs.|||Is this free to use?:::Yes, completely free with instant calculation.",
     "related_tools": "AI Prompt Cost Calculator,Embedding Cost Calculator,AI Prompt Token Estimator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.208198"
+    "discovered_at": "2026-12-13T11:16:33.208198",
+    "published_at": "2026-12-19T23:39:11.551383"
   },
   {
     "keyword": "jwt hs256 signature verifier",
@@ -194,6 +181,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "yaml syntax validator",
+    "tool_name": "YAML Validator & JSON Converter",
+    "description": "Validate YAML indentation, check syntax errors, and convert YAML configs cleanly to JSON in your browser.",
+    "category": "Developer Tools",
+    "tool_type": "yaml-to-json",
+    "search_demand": 94,
+    "faq_items": "Why does YAML fail on indentation?:::YAML requires consistent spaces rather than tab characters for nested mappings and lists.|||Is Kubernetes and Docker Compose YAML supported?:::Yes, standard multi-level YAML configuration files parse directly.|||Is my config kept private?:::Yes, validation runs locally with zero server requests.",
+    "related_tools": "YAML to JSON Converter,JSON to YAML Converter,JSON Formatter",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.207268",
+    "published_at": "2026-12-19T14:48:46.173432"
   },
   {
     "keyword": "word and character counter",
