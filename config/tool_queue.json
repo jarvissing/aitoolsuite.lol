@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "openai cost calculator",
-    "tool_name": "LLM & OpenAI API Cost Calculator",
-    "description": "Estimate monthly and per-request API expenses across frontier LLM input and output token pricing tiers.",
-    "category": "AI Utilities",
-    "tool_type": "embedding-cost",
-    "search_demand": 94,
-    "faq_items": "How is API token cost calculated?:::Costs are derived from input token volume plus output token volume multiplied by model rates.|||Can I compare different batch sizes?:::Yes, adjust request counts and token estimates to model scale costs.|||Is this free to use?:::Yes, completely free with instant calculation.",
-    "related_tools": "AI Prompt Cost Calculator,Embedding Cost Calculator,AI Prompt Token Estimator",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.208198",
-    "published_at": "2026-12-19T23:39:11.551383"
-  },
-  {
     "keyword": "jwt hs256 signature verifier",
     "tool_name": "JWT HS256 Signature & Claims Verifier",
     "description": "Verify HMAC-SHA256 JSON Web Token signatures and inspect decoded header/payload claims privately.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Is it safe to paste production JWT secrets here?:::Verification executes strictly in your local browser via WebCrypto without sending tokens to any server.|||Does it validate expiration claims?:::Yes, decoded timestamps and standard JWT claims are displayed clearly.|||Which JWT signing algorithm is verified?:::Supports HS256 (HMAC with SHA-256) signature verification.",
     "related_tools": "JWT Secret Verifier,JWT Decoder and Debugger,Base64 URL Safe Encoder",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.210199"
+    "discovered_at": "2026-12-13T11:16:33.210199",
+    "published_at": "2026-12-20T14:58:30.843301"
   },
   {
     "keyword": "sql beautifier and formatter",
@@ -181,6 +168,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "openai cost calculator",
+    "tool_name": "LLM & OpenAI API Cost Calculator",
+    "description": "Estimate monthly and per-request API expenses across frontier LLM input and output token pricing tiers.",
+    "category": "AI Utilities",
+    "tool_type": "embedding-cost",
+    "search_demand": 94,
+    "faq_items": "How is API token cost calculated?:::Costs are derived from input token volume plus output token volume multiplied by model rates.|||Can I compare different batch sizes?:::Yes, adjust request counts and token estimates to model scale costs.|||Is this free to use?:::Yes, completely free with instant calculation.",
+    "related_tools": "AI Prompt Cost Calculator,Embedding Cost Calculator,AI Prompt Token Estimator",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.208198",
+    "published_at": "2026-12-19T23:39:11.551383"
   },
   {
     "keyword": "yaml syntax validator",
