@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "jwt hs256 signature verifier",
-    "tool_name": "JWT HS256 Signature & Claims Verifier",
-    "description": "Verify HMAC-SHA256 JSON Web Token signatures and inspect decoded header/payload claims privately.",
-    "category": "Developer Tools",
-    "tool_type": "jwt-verifier",
-    "search_demand": 94,
-    "faq_items": "Is it safe to paste production JWT secrets here?:::Verification executes strictly in your local browser via WebCrypto without sending tokens to any server.|||Does it validate expiration claims?:::Yes, decoded timestamps and standard JWT claims are displayed clearly.|||Which JWT signing algorithm is verified?:::Supports HS256 (HMAC with SHA-256) signature verification.",
-    "related_tools": "JWT Secret Verifier,JWT Decoder and Debugger,Base64 URL Safe Encoder",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.210199",
-    "published_at": "2026-12-20T14:58:30.843301"
-  },
-  {
     "keyword": "sql beautifier and formatter",
     "tool_name": "SQL Query Beautifier & Indentation Formatter",
     "description": "Format messy SELECT, JOIN, CTE, and CREATE TABLE queries into clean, readable SQL with uppercased keywords.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Which SQL dialects work?:::Works cleanly across PostgreSQL, MySQL, SQLite, SQL Server, and BigQuery queries.|||Does it alter query logic?:::No, formatting only adjusts whitespace, line breaks, and keyword casing.|||Is my database schema sent anywhere?:::No, formatting happens entirely inside your browser.",
     "related_tools": "SQL Formatter and Beautifier,SQL to JSON Converter,JSON Formatter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.210682"
+    "discovered_at": "2026-12-13T11:16:33.210682",
+    "published_at": "2026-12-21T00:02:49.989365"
   },
   {
     "keyword": "regex cheat sheet tester",
@@ -168,6 +155,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "jwt hs256 signature verifier",
+    "tool_name": "JWT HS256 Signature & Claims Verifier",
+    "description": "Verify HMAC-SHA256 JSON Web Token signatures and inspect decoded header/payload claims privately.",
+    "category": "Developer Tools",
+    "tool_type": "jwt-verifier",
+    "search_demand": 94,
+    "faq_items": "Is it safe to paste production JWT secrets here?:::Verification executes strictly in your local browser via WebCrypto without sending tokens to any server.|||Does it validate expiration claims?:::Yes, decoded timestamps and standard JWT claims are displayed clearly.|||Which JWT signing algorithm is verified?:::Supports HS256 (HMAC with SHA-256) signature verification.",
+    "related_tools": "JWT Secret Verifier,JWT Decoder and Debugger,Base64 URL Safe Encoder",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.210199",
+    "published_at": "2026-12-20T14:58:30.843301"
   },
   {
     "keyword": "openai cost calculator",
