@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "sql beautifier and formatter",
-    "tool_name": "SQL Query Beautifier & Indentation Formatter",
-    "description": "Format messy SELECT, JOIN, CTE, and CREATE TABLE queries into clean, readable SQL with uppercased keywords.",
-    "category": "Developer Tools",
-    "tool_type": "sql-formatter",
-    "search_demand": 94,
-    "faq_items": "Which SQL dialects work?:::Works cleanly across PostgreSQL, MySQL, SQLite, SQL Server, and BigQuery queries.|||Does it alter query logic?:::No, formatting only adjusts whitespace, line breaks, and keyword casing.|||Is my database schema sent anywhere?:::No, formatting happens entirely inside your browser.",
-    "related_tools": "SQL Formatter and Beautifier,SQL to JSON Converter,JSON Formatter",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.210682",
-    "published_at": "2026-12-21T00:02:49.989365"
-  },
-  {
     "keyword": "regex cheat sheet tester",
     "tool_name": "Interactive Regex Tester & Pattern Debugger",
     "description": "Test JavaScript regular expressions against sample text with live match highlighting, capture groups, and flags.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Which regex flags are supported?:::Supports global (g), case-insensitive (i), multiline (m), and dotAll (s) flags.|||Does it show capture groups?:::Yes, matched groups and indices are extracted live.|||Does it work offline?:::Yes, uses your browser's native RegExp engine.",
     "related_tools": "Regex Tester and Cheat Sheet,Regex Pattern Library,Diff Checker",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.211181"
+    "discovered_at": "2026-12-13T11:16:33.211181",
+    "published_at": "2026-12-21T18:25:02.623198"
   },
   {
     "keyword": "ipv4 cidr range calculator",
@@ -155,6 +142,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "sql beautifier and formatter",
+    "tool_name": "SQL Query Beautifier & Indentation Formatter",
+    "description": "Format messy SELECT, JOIN, CTE, and CREATE TABLE queries into clean, readable SQL with uppercased keywords.",
+    "category": "Developer Tools",
+    "tool_type": "sql-formatter",
+    "search_demand": 94,
+    "faq_items": "Which SQL dialects work?:::Works cleanly across PostgreSQL, MySQL, SQLite, SQL Server, and BigQuery queries.|||Does it alter query logic?:::No, formatting only adjusts whitespace, line breaks, and keyword casing.|||Is my database schema sent anywhere?:::No, formatting happens entirely inside your browser.",
+    "related_tools": "SQL Formatter and Beautifier,SQL to JSON Converter,JSON Formatter",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.210682",
+    "published_at": "2026-12-21T00:02:49.989365"
   },
   {
     "keyword": "jwt hs256 signature verifier",

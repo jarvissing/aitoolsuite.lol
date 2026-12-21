@@ -163,3 +163,4 @@ timestamp,action_type,tool_name,keyword,url,status,details
 2026-12-19T23:39:11.633208,PUBLISH,LLM & OpenAI API Cost Calculator,openai cost calculator,https://aitoolsuite.lol/openai-cost-calculator.html,SUCCESS,Published LLM & OpenAI API Cost Calculator
 2026-12-20T14:58:30.887084,PUBLISH,JWT HS256 Signature & Claims Verifier,jwt hs256 signature verifier,https://aitoolsuite.lol/jwt-hs256-signature-verifier.html,SUCCESS,Published JWT HS256 Signature & Claims Verifier
 2026-12-21T00:02:50.060269,PUBLISH,SQL Query Beautifier & Indentation Formatter,sql beautifier and formatter,https://aitoolsuite.lol/sql-beautifier-and-formatter.html,SUCCESS,Published SQL Query Beautifier & Indentation Formatter
+2026-12-21T18:25:02.714876,PUBLISH,Interactive Regex Tester & Pattern Debugger,regex cheat sheet tester,https://aitoolsuite.lol/regex-cheat-sheet-tester.html,SUCCESS,Published Interactive Regex Tester & Pattern Debugger
