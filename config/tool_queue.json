@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "regex cheat sheet tester",
-    "tool_name": "Interactive Regex Tester & Pattern Debugger",
-    "description": "Test JavaScript regular expressions against sample text with live match highlighting, capture groups, and flags.",
-    "category": "Developer Tools",
-    "tool_type": "regex-tester",
-    "search_demand": 94,
-    "faq_items": "Which regex flags are supported?:::Supports global (g), case-insensitive (i), multiline (m), and dotAll (s) flags.|||Does it show capture groups?:::Yes, matched groups and indices are extracted live.|||Does it work offline?:::Yes, uses your browser's native RegExp engine.",
-    "related_tools": "Regex Tester and Cheat Sheet,Regex Pattern Library,Diff Checker",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.211181",
-    "published_at": "2026-12-21T18:25:02.623198"
-  },
-  {
     "keyword": "ipv4 cidr range calculator",
     "tool_name": "IPv4 CIDR Subnet Range & Netmask Calculator",
     "description": "Compute network address, broadcast IP, usable host count, and wildcard mask from any IPv4 CIDR block.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "What is a /24 CIDR block?:::A /24 subnet mask (255.255.255.0) provides 256 total addresses and 254 usable host IPs.|||Does it show the subnet mask and wildcard mask?:::Yes, both dotted-decimal masks and binary boundaries are shown.|||Are /31 and /32 point-to-point prefixes supported?:::Yes, edge prefixes calculate cleanly.",
     "related_tools": "CIDR Subnet Calculator,Subdomain Finder and DNS Lookup,HTTP Status Code Lookup",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.212169"
+    "discovered_at": "2026-12-13T11:16:33.212169",
+    "published_at": "2026-12-22T02:29:33.749793"
   },
   {
     "keyword": "wcag color contrast validator",
@@ -142,6 +129,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "regex cheat sheet tester",
+    "tool_name": "Interactive Regex Tester & Pattern Debugger",
+    "description": "Test JavaScript regular expressions against sample text with live match highlighting, capture groups, and flags.",
+    "category": "Developer Tools",
+    "tool_type": "regex-tester",
+    "search_demand": 94,
+    "faq_items": "Which regex flags are supported?:::Supports global (g), case-insensitive (i), multiline (m), and dotAll (s) flags.|||Does it show capture groups?:::Yes, matched groups and indices are extracted live.|||Does it work offline?:::Yes, uses your browser's native RegExp engine.",
+    "related_tools": "Regex Tester and Cheat Sheet,Regex Pattern Library,Diff Checker",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.211181",
+    "published_at": "2026-12-21T18:25:02.623198"
   },
   {
     "keyword": "sql beautifier and formatter",
