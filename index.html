@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 117+ free tools.">
+    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore 118+ free tools.">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="AI Tool Suite — Interactive Developer &amp; AI Utilities Workbench">
     <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
@@ -1061,7 +1061,7 @@
         <header>
             <div class="lab-status-badge">
                 <span class="pulse-dot"></span>
-                <span>117 In-Browser Utilities Active &bull; Zero Server Latency</span>
+                <span>118 In-Browser Utilities Active &bull; Zero Server Latency</span>
             </div>
             <h1>Everything You Need. Right in Your Browser.</h1>
             <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
@@ -1129,7 +1129,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="text" id="toolSearch" placeholder="Search 117 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
+                    <input type="text" id="toolSearch" placeholder="Search 118 tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
                     <span class="search-shortcut">/</span>
                 </div>
                 <div id="searchResultsBar" class="search-results-bar" style="display:none;">
@@ -1152,7 +1152,7 @@
 
             <!-- Category Filter Pills -->
             <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">117</span></button>
+                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">118</span></button>
                 
                 <button class="cat-pill" id="pill-pdf-tools" onclick="filterByCategory('pdf-tools')">PDF Tools <span class="pill-cnt">8</span></button>
                 
@@ -1160,7 +1160,7 @@
                 
                 <button class="cat-pill" id="pill-developer-tools" onclick="filterByCategory('developer-tools')">Developer Tools <span class="pill-cnt">54</span></button>
                 
-                <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">29</span></button>
+                <button class="cat-pill" id="pill-design-tools" onclick="filterByCategory('design-tools')">Design Tools <span class="pill-cnt">30</span></button>
                 
                 <button class="cat-pill" id="pill-text-tools" onclick="filterByCategory('text-tools')">Text Tools <span class="pill-cnt">12</span></button>
                 
@@ -2204,7 +2204,7 @@
         <section id="design-tools" class="category-section">
             <div class="category-header">
                 <h2 class="category-title">Design Tools</h2>
-                <span class="category-count">29 tools</span>
+                <span class="category-count">30 tools</span>
             </div>
             <div class="tools-grid">
                 
@@ -2585,6 +2585,19 @@
                     </div>
                 </a>
                 
+                <a href="/wcag-color-contrast-validator.html" class="tool-card" data-category="design tools" data-slug="design-tools" data-tool-slug="wcag-color-contrast-validator" data-tags="" onclick="recordToolVisit('wcag-color-contrast-validator', 'WCAG AA &amp; AAA Color Contrast Checker', 'Design Tools')">
+                    <div class="tool-card-top">
+                        <span class="tool-cat-tag">DESIGN TOOLS</span>
+                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, 'wcag-color-contrast-validator', 'WCAG AA &amp; AAA Color Contrast Checker', 'Design Tools')">&#9734;</button>
+                    </div>
+                    <h3>WCAG AA & AAA Color Contrast Checker</h3>
+                    <p>Check foreground and background hex color pairs against WCAG 2.1 AA and AAA accessibility contrast ratios.</p>
+                    <div class="tool-card-bottom">
+                        <span>Client-side</span>
+                        <span>Use Tool &rarr;</span>
+                    </div>
+                </a>
+                
             </div>
         </section>
         
@@ -2869,7 +2882,7 @@
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 117,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": 118,\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -3271,7 +3284,7 @@
 
         // Animated Search Placeholder Prompts
         const SEARCH_PROMPTS = [
-            "Search 117 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
+            "Search 118 tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
             "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
             "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
             "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."

@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-22 02:29:33
+  QA REPORT — 2026-12-22 16:20:13
 ============================================================
 
-Found 117 tool pages to check.
+Found 118 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -117,6 +117,7 @@ Found 117 tool pages to check.
 ✅ url-slug-generator — 12/12 checks passed
 ✅ uuid-generator — 12/12 checks passed
 ✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
 ✅ word-and-character-counter — 12/12 checks passed
 ✅ word-counter — 12/12 checks passed
 ✅ yaml-syntax-validator — 12/12 checks passed
@@ -124,9 +125,9 @@ Found 117 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 117/117 tools listed on homepage
+✅ 118/118 tools listed on homepage
 
 ============================================================
-SUMMARY: 117 passed, 0 failed out of 117 pages
+SUMMARY: 118 passed, 0 failed out of 118 pages
 🎉 ALL PAGES PASS QA!
 ============================================================

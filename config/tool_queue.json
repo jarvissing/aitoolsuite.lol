@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "ipv4 cidr range calculator",
-    "tool_name": "IPv4 CIDR Subnet Range & Netmask Calculator",
-    "description": "Compute network address, broadcast IP, usable host count, and wildcard mask from any IPv4 CIDR block.",
-    "category": "Developer Tools",
-    "tool_type": "cidr-calculator",
-    "search_demand": 94,
-    "faq_items": "What is a /24 CIDR block?:::A /24 subnet mask (255.255.255.0) provides 256 total addresses and 254 usable host IPs.|||Does it show the subnet mask and wildcard mask?:::Yes, both dotted-decimal masks and binary boundaries are shown.|||Are /31 and /32 point-to-point prefixes supported?:::Yes, edge prefixes calculate cleanly.",
-    "related_tools": "CIDR Subnet Calculator,Subdomain Finder and DNS Lookup,HTTP Status Code Lookup",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.212169",
-    "published_at": "2026-12-22T02:29:33.749793"
-  },
-  {
     "keyword": "wcag color contrast validator",
     "tool_name": "WCAG AA & AAA Color Contrast Checker",
     "description": "Check foreground and background hex color pairs against WCAG 2.1 AA and AAA accessibility contrast ratios.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "What contrast ratio is required for WCAG AA?:::Normal text requires at least 4.5:1 contrast, and large text (18pt+) requires at least 3:1.|||What is WCAG AAA?:::AAA is the stricter accessibility standard requiring 7:1 contrast for normal body text.|||Can I swap foreground and background colors?:::Yes, adjust either color picker or hex input to test both directions instantly.",
     "related_tools": "Color Contrast Checker,Hex to RGB Converter,RGB to HSL Converter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.214086"
+    "discovered_at": "2026-12-13T11:16:33.214086",
+    "published_at": "2026-12-22T16:20:13.489046"
   },
   {
     "keyword": "text case format converter",
@@ -129,6 +116,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "ipv4 cidr range calculator",
+    "tool_name": "IPv4 CIDR Subnet Range & Netmask Calculator",
+    "description": "Compute network address, broadcast IP, usable host count, and wildcard mask from any IPv4 CIDR block.",
+    "category": "Developer Tools",
+    "tool_type": "cidr-calculator",
+    "search_demand": 94,
+    "faq_items": "What is a /24 CIDR block?:::A /24 subnet mask (255.255.255.0) provides 256 total addresses and 254 usable host IPs.|||Does it show the subnet mask and wildcard mask?:::Yes, both dotted-decimal masks and binary boundaries are shown.|||Are /31 and /32 point-to-point prefixes supported?:::Yes, edge prefixes calculate cleanly.",
+    "related_tools": "CIDR Subnet Calculator,Subdomain Finder and DNS Lookup,HTTP Status Code Lookup",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.212169",
+    "published_at": "2026-12-22T02:29:33.749793"
   },
   {
     "keyword": "regex cheat sheet tester",
