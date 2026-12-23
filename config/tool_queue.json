@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "text case format converter",
-    "tool_name": "Developer Text Case Converter (camelCase, snake_case)",
-    "description": "Transform variable names and headings between camelCase, snake_case, kebab-case, PascalCase, and Title Case.",
-    "category": "Text Tools",
-    "tool_type": "case-converter",
-    "search_demand": 94,
-    "faq_items": "Which naming conventions are supported?:::Supports camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, and Sentence case.|||Can I paste multi-line identifiers?:::Yes, transform identifiers or prose in one click.|||Does it work offline?:::Yes, runs purely in client-side JavaScript.",
-    "related_tools": "Case Converter,URL Slug Generator,Word Counter",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.215956",
-    "published_at": "2026-12-23T00:53:38.675956"
-  },
-  {
     "keyword": "duplicate line remover tool",
     "tool_name": "Duplicate Line Remover & Text Cleaner",
     "description": "Remove duplicate lines, sort entries alphabetically or numerically, and strip blank lines cleanly in-browser.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Does deduplication preserve original order?:::Yes, you can remove duplicates while keeping the first occurrence in its original position.|||Can it handle large lists?:::Handles tens of thousands of lines instantaneously in browser memory.|||Is any text uploaded?:::No, processing stays local inside your browser.",
     "related_tools": "Text Line Sorter,Word Counter,CSV Deduplicator and Cleaner",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:18:14.996210"
+    "discovered_at": "2026-12-13T11:18:14.996210",
+    "published_at": "2026-12-23T16:07:56.490276"
   },
   {
     "keyword": "rag embedding cost estimator",
@@ -103,6 +90,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "text case format converter",
+    "tool_name": "Developer Text Case Converter (camelCase, snake_case)",
+    "description": "Transform variable names and headings between camelCase, snake_case, kebab-case, PascalCase, and Title Case.",
+    "category": "Text Tools",
+    "tool_type": "case-converter",
+    "search_demand": 94,
+    "faq_items": "Which naming conventions are supported?:::Supports camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, and Sentence case.|||Can I paste multi-line identifiers?:::Yes, transform identifiers or prose in one click.|||Does it work offline?:::Yes, runs purely in client-side JavaScript.",
+    "related_tools": "Case Converter,URL Slug Generator,Word Counter",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.215956",
+    "published_at": "2026-12-23T00:53:38.675956"
   },
   {
     "keyword": "wcag color contrast validator",
