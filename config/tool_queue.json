@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "wcag color contrast validator",
-    "tool_name": "WCAG AA & AAA Color Contrast Checker",
-    "description": "Check foreground and background hex color pairs against WCAG 2.1 AA and AAA accessibility contrast ratios.",
-    "category": "Design Tools",
-    "tool_type": "color-contrast-checker",
-    "search_demand": 94,
-    "faq_items": "What contrast ratio is required for WCAG AA?:::Normal text requires at least 4.5:1 contrast, and large text (18pt+) requires at least 3:1.|||What is WCAG AAA?:::AAA is the stricter accessibility standard requiring 7:1 contrast for normal body text.|||Can I swap foreground and background colors?:::Yes, adjust either color picker or hex input to test both directions instantly.",
-    "related_tools": "Color Contrast Checker,Hex to RGB Converter,RGB to HSL Converter",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.214086",
-    "published_at": "2026-12-22T16:20:13.489046"
-  },
-  {
     "keyword": "text case format converter",
     "tool_name": "Developer Text Case Converter (camelCase, snake_case)",
     "description": "Transform variable names and headings between camelCase, snake_case, kebab-case, PascalCase, and Title Case.",
@@ -22,9 +8,10 @@
     "search_demand": 94,
     "faq_items": "Which naming conventions are supported?:::Supports camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, and Sentence case.|||Can I paste multi-line identifiers?:::Yes, transform identifiers or prose in one click.|||Does it work offline?:::Yes, runs purely in client-side JavaScript.",
     "related_tools": "Case Converter,URL Slug Generator,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 94,
-    "discovered_at": "2026-12-13T11:16:33.215956"
+    "discovered_at": "2026-12-13T11:16:33.215956",
+    "published_at": "2026-12-23T00:53:38.675956"
   },
   {
     "keyword": "duplicate line remover tool",
@@ -116,6 +103,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "wcag color contrast validator",
+    "tool_name": "WCAG AA & AAA Color Contrast Checker",
+    "description": "Check foreground and background hex color pairs against WCAG 2.1 AA and AAA accessibility contrast ratios.",
+    "category": "Design Tools",
+    "tool_type": "color-contrast-checker",
+    "search_demand": 94,
+    "faq_items": "What contrast ratio is required for WCAG AA?:::Normal text requires at least 4.5:1 contrast, and large text (18pt+) requires at least 3:1.|||What is WCAG AAA?:::AAA is the stricter accessibility standard requiring 7:1 contrast for normal body text.|||Can I swap foreground and background colors?:::Yes, adjust either color picker or hex input to test both directions instantly.",
+    "related_tools": "Color Contrast Checker,Hex to RGB Converter,RGB to HSL Converter",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:16:33.214086",
+    "published_at": "2026-12-22T16:20:13.489046"
   },
   {
     "keyword": "ipv4 cidr range calculator",
