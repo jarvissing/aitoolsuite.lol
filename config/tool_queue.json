@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "rag embedding cost estimator",
-    "tool_name": "RAG Document Embedding Cost Estimator",
-    "description": "Calculate vector embedding costs and chunk volume for RAG pipelines across millions of tokens.",
-    "category": "AI Utilities",
-    "tool_type": "embedding-cost",
-    "search_demand": 93,
-    "faq_items": "What is a RAG embedding cost?:::It is the one-time indexing fee for converting document chunks into vector embeddings.|||Does chunk overlap affect cost?:::Yes, higher chunk overlap increases total indexed tokens proportionally.|||Does it work offline?:::Yes, calculations run locally in JavaScript.",
-    "related_tools": "Embedding Cost Calculator,LLM Context Window Calculator,AI Prompt Token Estimator",
-    "status": "published",
-    "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.208630",
-    "published_at": "2026-12-24T01:00:27.654531"
-  },
-  {
     "keyword": "linux chmod permission calculator",
     "tool_name": "Linux Chmod Octal & Symbolic Calculator",
     "description": "Convert read, write, and execute permissions between octal codes (755, 644) and symbolic rwxr-xr-x flags.",
@@ -22,9 +8,10 @@
     "search_demand": 93,
     "faq_items": "What does chmod 755 mean?:::Owner has read/write/execute (7), while Group and Others have read/execute (5).|||When should I use chmod 600?:::Use 600 for private SSH keys and .env files so only the owner can read or write them.|||Does it update both checkboxes and octal numbers?:::Yes, toggling any checkbox updates the octal and command preview live.",
     "related_tools": "Chmod Calculator,Cron Expression Generator,Git Command Helper",
-    "status": "pending",
+    "status": "published",
     "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.212650"
+    "discovered_at": "2026-12-13T11:16:33.212650",
+    "published_at": "2026-12-24T16:00:05.006779"
   },
   {
     "keyword": "tailwind color shade explorer",
@@ -77,6 +64,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "rag embedding cost estimator",
+    "tool_name": "RAG Document Embedding Cost Estimator",
+    "description": "Calculate vector embedding costs and chunk volume for RAG pipelines across millions of tokens.",
+    "category": "AI Utilities",
+    "tool_type": "embedding-cost",
+    "search_demand": 93,
+    "faq_items": "What is a RAG embedding cost?:::It is the one-time indexing fee for converting document chunks into vector embeddings.|||Does chunk overlap affect cost?:::Yes, higher chunk overlap increases total indexed tokens proportionally.|||Does it work offline?:::Yes, calculations run locally in JavaScript.",
+    "related_tools": "Embedding Cost Calculator,LLM Context Window Calculator,AI Prompt Token Estimator",
+    "status": "published",
+    "priority_score": 93,
+    "discovered_at": "2026-12-13T11:16:33.208630",
+    "published_at": "2026-12-24T01:00:27.654531"
   },
   {
     "keyword": "duplicate line remover tool",

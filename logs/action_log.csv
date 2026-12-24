@@ -169,3 +169,4 @@ timestamp,action_type,tool_name,keyword,url,status,details
 2026-12-23T00:53:38.757317,PUBLISH,"Developer Text Case Converter (camelCase, snake_case)",text case format converter,https://aitoolsuite.lol/text-case-format-converter.html,SUCCESS,"Published Developer Text Case Converter (camelCase, snake_case)"
 2026-12-23T16:07:56.574648,PUBLISH,Duplicate Line Remover & Text Cleaner,duplicate line remover tool,https://aitoolsuite.lol/duplicate-line-remover-tool.html,SUCCESS,Published Duplicate Line Remover & Text Cleaner
 2026-12-24T01:00:27.698363,PUBLISH,RAG Document Embedding Cost Estimator,rag embedding cost estimator,https://aitoolsuite.lol/rag-embedding-cost-estimator.html,SUCCESS,Published RAG Document Embedding Cost Estimator
+2026-12-24T16:00:05.052424,PUBLISH,Linux Chmod Octal & Symbolic Calculator,linux chmod permission calculator,https://aitoolsuite.lol/linux-chmod-permission-calculator.html,SUCCESS,Published Linux Chmod Octal & Symbolic Calculator
