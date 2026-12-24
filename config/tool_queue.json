@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "duplicate line remover tool",
-    "tool_name": "Duplicate Line Remover & Text Cleaner",
-    "description": "Remove duplicate lines, sort entries alphabetically or numerically, and strip blank lines cleanly in-browser.",
-    "category": "Text Tools",
-    "tool_type": "text-sorter",
-    "search_demand": 94,
-    "faq_items": "Does deduplication preserve original order?:::Yes, you can remove duplicates while keeping the first occurrence in its original position.|||Can it handle large lists?:::Handles tens of thousands of lines instantaneously in browser memory.|||Is any text uploaded?:::No, processing stays local inside your browser.",
-    "related_tools": "Text Line Sorter,Word Counter,CSV Deduplicator and Cleaner",
-    "status": "published",
-    "priority_score": 94,
-    "discovered_at": "2026-12-13T11:18:14.996210",
-    "published_at": "2026-12-23T16:07:56.490276"
-  },
-  {
     "keyword": "rag embedding cost estimator",
     "tool_name": "RAG Document Embedding Cost Estimator",
     "description": "Calculate vector embedding costs and chunk volume for RAG pipelines across millions of tokens.",
@@ -22,9 +8,10 @@
     "search_demand": 93,
     "faq_items": "What is a RAG embedding cost?:::It is the one-time indexing fee for converting document chunks into vector embeddings.|||Does chunk overlap affect cost?:::Yes, higher chunk overlap increases total indexed tokens proportionally.|||Does it work offline?:::Yes, calculations run locally in JavaScript.",
     "related_tools": "Embedding Cost Calculator,LLM Context Window Calculator,AI Prompt Token Estimator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.208630"
+    "discovered_at": "2026-12-13T11:16:33.208630",
+    "published_at": "2026-12-24T01:00:27.654531"
   },
   {
     "keyword": "linux chmod permission calculator",
@@ -90,6 +77,20 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "duplicate line remover tool",
+    "tool_name": "Duplicate Line Remover & Text Cleaner",
+    "description": "Remove duplicate lines, sort entries alphabetically or numerically, and strip blank lines cleanly in-browser.",
+    "category": "Text Tools",
+    "tool_type": "text-sorter",
+    "search_demand": 94,
+    "faq_items": "Does deduplication preserve original order?:::Yes, you can remove duplicates while keeping the first occurrence in its original position.|||Can it handle large lists?:::Handles tens of thousands of lines instantaneously in browser memory.|||Is any text uploaded?:::No, processing stays local inside your browser.",
+    "related_tools": "Text Line Sorter,Word Counter,CSV Deduplicator and Cleaner",
+    "status": "published",
+    "priority_score": 94,
+    "discovered_at": "2026-12-13T11:18:14.996210",
+    "published_at": "2026-12-23T16:07:56.490276"
   },
   {
     "keyword": "text case format converter",
