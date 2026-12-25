@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "tailwind color shade explorer",
-    "tool_name": "Tailwind CSS Color Palette & Shade Explorer",
-    "description": "Browse and copy Tailwind CSS color palettes and generate custom 50-950 shade tokens from hex inputs.",
-    "category": "Design Tools",
-    "tool_type": "tailwind-palette",
-    "search_demand": 93,
-    "faq_items": "Can I generate custom Tailwind scales from brand colors?:::Yes, enter any brand hex color to generate matching tint and shade steps.|||Are hex and CSS variable formats available?:::Yes, copy individual hex codes with one click.|||Does it work offline?:::Yes, runs 100% locally.",
-    "related_tools": "Tailwind Color Palette Generator,Color Shades Generator,Color Contrast Checker",
-    "status": "published",
-    "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.213625",
-    "published_at": "2026-12-25T00:58:15.839495"
-  },
-  {
     "keyword": "seo url slug optimizer",
     "tool_name": "SEO-Friendly URL Slug Generator",
     "description": "Convert article titles and product names into clean, lowercase, hyphenated URL slugs stripped of stop noise.",
@@ -22,9 +8,10 @@
     "search_demand": 93,
     "faq_items": "Why do lowercase hyphenated slugs rank better?:::Clean hyphens act as word separators for search engines and improve URL readability for users.|||Are special characters and punctuation stripped?:::Yes, symbols and accents are normalized into clean ASCII URL paths.|||Does it support bulk lines?:::Enter titles to generate ready-to-paste URL slugs immediately.",
     "related_tools": "URL Slug Generator,OG Meta Tag Generator,Robots.txt Generator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.215459"
+    "discovered_at": "2026-12-13T11:16:33.215459",
+    "published_at": "2026-12-25T16:07:41.725224"
   },
   {
     "keyword": "llm context budget calculator",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-25T00:58:15.826374"
+  },
+  {
+    "keyword": "webhook diff data",
+    "tool_name": "Realtime Webhook Diff Inspector",
+    "description": "Fast browser-based realtime webhook diff inspector with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "diff-checker",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-25T16:07:41.716537"
+  },
+  {
+    "keyword": "tailwind color shade explorer",
+    "tool_name": "Tailwind CSS Color Palette & Shade Explorer",
+    "description": "Browse and copy Tailwind CSS color palettes and generate custom 50-950 shade tokens from hex inputs.",
+    "category": "Design Tools",
+    "tool_type": "tailwind-palette",
+    "search_demand": 93,
+    "faq_items": "Can I generate custom Tailwind scales from brand colors?:::Yes, enter any brand hex color to generate matching tint and shade steps.|||Are hex and CSS variable formats available?:::Yes, copy individual hex codes with one click.|||Does it work offline?:::Yes, runs 100% locally.",
+    "related_tools": "Tailwind Color Palette Generator,Color Shades Generator,Color Contrast Checker",
+    "status": "published",
+    "priority_score": 93,
+    "discovered_at": "2026-12-13T11:16:33.213625",
+    "published_at": "2026-12-25T00:58:15.839495"
   },
   {
     "keyword": "linux chmod permission calculator",
