@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "linux chmod permission calculator",
-    "tool_name": "Linux Chmod Octal & Symbolic Calculator",
-    "description": "Convert read, write, and execute permissions between octal codes (755, 644) and symbolic rwxr-xr-x flags.",
-    "category": "Developer Tools",
-    "tool_type": "chmod-calculator",
-    "search_demand": 93,
-    "faq_items": "What does chmod 755 mean?:::Owner has read/write/execute (7), while Group and Others have read/execute (5).|||When should I use chmod 600?:::Use 600 for private SSH keys and .env files so only the owner can read or write them.|||Does it update both checkboxes and octal numbers?:::Yes, toggling any checkbox updates the octal and command preview live.",
-    "related_tools": "Chmod Calculator,Cron Expression Generator,Git Command Helper",
-    "status": "published",
-    "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.212650",
-    "published_at": "2026-12-24T16:00:05.006779"
-  },
-  {
     "keyword": "tailwind color shade explorer",
     "tool_name": "Tailwind CSS Color Palette & Shade Explorer",
     "description": "Browse and copy Tailwind CSS color palettes and generate custom 50-950 shade tokens from hex inputs.",
@@ -22,9 +8,10 @@
     "search_demand": 93,
     "faq_items": "Can I generate custom Tailwind scales from brand colors?:::Yes, enter any brand hex color to generate matching tint and shade steps.|||Are hex and CSS variable formats available?:::Yes, copy individual hex codes with one click.|||Does it work offline?:::Yes, runs 100% locally.",
     "related_tools": "Tailwind Color Palette Generator,Color Shades Generator,Color Contrast Checker",
-    "status": "pending",
+    "status": "published",
     "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.213625"
+    "discovered_at": "2026-12-13T11:16:33.213625",
+    "published_at": "2026-12-25T00:58:15.839495"
   },
   {
     "keyword": "seo url slug optimizer",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 92,
     "discovered_at": "2026-12-13T11:16:33.214520"
+  },
+  {
+    "keyword": "webhook base64 encoder",
+    "tool_name": "Base64 Safe Webhook Encoder",
+    "description": "Fast browser-based base64 safe webhook encoder with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "base64-url-safe",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-25T00:58:15.826374"
+  },
+  {
+    "keyword": "linux chmod permission calculator",
+    "tool_name": "Linux Chmod Octal & Symbolic Calculator",
+    "description": "Convert read, write, and execute permissions between octal codes (755, 644) and symbolic rwxr-xr-x flags.",
+    "category": "Developer Tools",
+    "tool_type": "chmod-calculator",
+    "search_demand": 93,
+    "faq_items": "What does chmod 755 mean?:::Owner has read/write/execute (7), while Group and Others have read/execute (5).|||When should I use chmod 600?:::Use 600 for private SSH keys and .env files so only the owner can read or write them.|||Does it update both checkboxes and octal numbers?:::Yes, toggling any checkbox updates the octal and command preview live.",
+    "related_tools": "Chmod Calculator,Cron Expression Generator,Git Command Helper",
+    "status": "published",
+    "priority_score": 93,
+    "discovered_at": "2026-12-13T11:16:33.212650",
+    "published_at": "2026-12-24T16:00:05.006779"
   },
   {
     "keyword": "rag embedding cost estimator",
