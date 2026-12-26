@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-26 00:45:12
+  QA REPORT — 2026-12-26 15:25:14
 ============================================================
 
-Found 125 tool pages to check.
+Found 126 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -29,6 +29,7 @@ Found 125 tool pages to check.
 ✅ css-gradient-generator — 12/12 checks passed
 ✅ css-grid-generator — 12/12 checks passed
 ✅ css-minifier — 12/12 checks passed
+✅ css-px-to-rem-unit-calculator — 12/12 checks passed
 ✅ css-text-shadow-generator — 12/12 checks passed
 ✅ csv-deduplicator-and-cleaner — 12/12 checks passed
 ✅ csv-to-json-converter — 12/12 checks passed
@@ -132,9 +133,9 @@ Found 125 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 125/125 tools listed on homepage
+✅ 126/126 tools listed on homepage
 
 ============================================================
-SUMMARY: 125 passed, 0 failed out of 125 pages
+SUMMARY: 126 passed, 0 failed out of 126 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
