@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "seo url slug optimizer",
-    "tool_name": "SEO-Friendly URL Slug Generator",
-    "description": "Convert article titles and product names into clean, lowercase, hyphenated URL slugs stripped of stop noise.",
-    "category": "SEO Tools",
-    "tool_type": "slug-generator",
-    "search_demand": 93,
-    "faq_items": "Why do lowercase hyphenated slugs rank better?:::Clean hyphens act as word separators for search engines and improve URL readability for users.|||Are special characters and punctuation stripped?:::Yes, symbols and accents are normalized into clean ASCII URL paths.|||Does it support bulk lines?:::Enter titles to generate ready-to-paste URL slugs immediately.",
-    "related_tools": "URL Slug Generator,OG Meta Tag Generator,Robots.txt Generator",
-    "status": "published",
-    "priority_score": 93,
-    "discovered_at": "2026-12-13T11:16:33.215459",
-    "published_at": "2026-12-25T16:07:41.725224"
-  },
-  {
     "keyword": "llm context budget calculator",
     "tool_name": "LLM Context Window Budget Calculator",
     "description": "Plan system prompt, retrieved RAG context, conversation history, and completion output token budgets.",
@@ -22,9 +8,10 @@
     "search_demand": 92,
     "faq_items": "Why budget context windows?:::Leaving room for model output prevents truncated JSON or cut-off answers.|||Which window sizes are supported?:::Supports 8k, 32k, 128k, 200k, and 1M+ token context windows.|||Is any prompt text transmitted?:::No, everything computes locally.",
     "related_tools": "LLM Context Window Calculator,AI Prompt Token Estimator,AI Prompt Cost Calculator",
-    "status": "pending",
+    "status": "published",
     "priority_score": 92,
-    "discovered_at": "2026-12-13T11:16:33.209293"
+    "discovered_at": "2026-12-13T11:16:33.209293",
+    "published_at": "2026-12-26T00:45:12.890412"
   },
   {
     "keyword": "css px to rem unit calculator",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-25T16:07:41.716537"
+  },
+  {
+    "keyword": "webhook text lines",
+    "tool_name": "Online Webhook Line Formatter",
+    "description": "Fast browser-based online webhook line formatter with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Text Tools",
+    "tool_type": "text-sorter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-26T00:45:12.883582"
+  },
+  {
+    "keyword": "seo url slug optimizer",
+    "tool_name": "SEO-Friendly URL Slug Generator",
+    "description": "Convert article titles and product names into clean, lowercase, hyphenated URL slugs stripped of stop noise.",
+    "category": "SEO Tools",
+    "tool_type": "slug-generator",
+    "search_demand": 93,
+    "faq_items": "Why do lowercase hyphenated slugs rank better?:::Clean hyphens act as word separators for search engines and improve URL readability for users.|||Are special characters and punctuation stripped?:::Yes, symbols and accents are normalized into clean ASCII URL paths.|||Does it support bulk lines?:::Enter titles to generate ready-to-paste URL slugs immediately.",
+    "related_tools": "URL Slug Generator,OG Meta Tag Generator,Robots.txt Generator",
+    "status": "published",
+    "priority_score": 93,
+    "discovered_at": "2026-12-13T11:16:33.215459",
+    "published_at": "2026-12-25T16:07:41.725224"
   },
   {
     "keyword": "tailwind color shade explorer",
