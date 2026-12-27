@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-27 00:14:53
+  QA REPORT — 2026-12-27 15:47:49
 ============================================================
 
-Found 127 tool pages to check.
+Found 128 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -127,6 +127,7 @@ Found 127 tool pages to check.
 ✅ voice-recorder-online — 12/12 checks passed
 ✅ wcag-color-contrast-validator — 12/12 checks passed
 ✅ webhook-base64-encoder — 12/12 checks passed
+✅ webhook-diff-data — 12/12 checks passed
 ✅ word-and-character-counter — 12/12 checks passed
 ✅ word-counter — 12/12 checks passed
 ✅ yaml-syntax-validator — 12/12 checks passed
@@ -134,9 +135,9 @@ Found 127 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 127/127 tools listed on homepage
+✅ 128/128 tools listed on homepage
 
 ============================================================
-SUMMARY: 127 passed, 0 failed out of 127 pages
+SUMMARY: 128 passed, 0 failed out of 128 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
