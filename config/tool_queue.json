@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "css px to rem unit calculator",
-    "tool_name": "CSS PX to REM & EM Unit Converter",
-    "description": "Convert pixel dimensions to responsive REM units using customizable root font sizes (default 16px).",
-    "category": "Design Tools",
-    "tool_type": "px-to-rem",
-    "search_demand": 92,
-    "faq_items": "Why use REM instead of PX in CSS?:::REM units scale proportionally when users adjust browser font-size preferences for accessibility.|||Can I change the base font size?:::Yes, set any root font-size (such as 16px or 10px) and convert instantaneously.|||Does it convert REM back to PX?:::Yes, bidirectional input updates both values live.",
-    "related_tools": "PX to REM Converter,Aspect Ratio Calculator,CSS Grid Generator",
-    "status": "published",
-    "priority_score": 92,
-    "discovered_at": "2026-12-13T11:16:33.214520",
-    "published_at": "2026-12-26T15:25:14.193227"
-  },
-  {
     "keyword": "webhook base64 encoder",
     "tool_name": "Base64 Safe Webhook Encoder",
     "description": "Fast browser-based base64 safe webhook encoder with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-25T00:58:15.826374"
+    "discovered_at": "2026-12-25T00:58:15.826374",
+    "published_at": "2026-12-27T00:14:53.221883"
   },
   {
     "keyword": "webhook diff data",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-26T15:25:14.184688"
+  },
+  {
+    "keyword": "webhook color hex",
+    "tool_name": "Hex Webhook Palette Transformer",
+    "description": "Fast browser-based hex webhook palette transformer with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Design Tools",
+    "tool_type": "color-shades",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-27T00:14:53.184361"
+  },
+  {
+    "keyword": "css px to rem unit calculator",
+    "tool_name": "CSS PX to REM & EM Unit Converter",
+    "description": "Convert pixel dimensions to responsive REM units using customizable root font sizes (default 16px).",
+    "category": "Design Tools",
+    "tool_type": "px-to-rem",
+    "search_demand": 92,
+    "faq_items": "Why use REM instead of PX in CSS?:::REM units scale proportionally when users adjust browser font-size preferences for accessibility.|||Can I change the base font size?:::Yes, set any root font-size (such as 16px or 10px) and convert instantaneously.|||Does it convert REM back to PX?:::Yes, bidirectional input updates both values live.",
+    "related_tools": "PX to REM Converter,Aspect Ratio Calculator,CSS Grid Generator",
+    "status": "published",
+    "priority_score": 92,
+    "discovered_at": "2026-12-13T11:16:33.214520",
+    "published_at": "2026-12-26T15:25:14.193227"
   },
   {
     "keyword": "llm context budget calculator",
