@@ -91,6 +91,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/claude-prompt-token-counter.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/color-contrast-checker.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
@@ -116,6 +122,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/cron-expression-generator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/cron-schedule-expression-builder.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -158,6 +170,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/css-minifier.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/css-px-to-rem-unit-calculator.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -212,6 +230,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/diff-checker-and-text-compare.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/duplicate-line-remover-tool.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -331,6 +355,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/ipv4-cidr-range-calculator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/javascript-minifier-online.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
@@ -391,6 +421,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/json-to-typescript-interface.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/json-to-yaml-converter.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
@@ -403,7 +439,25 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/jwt-hs256-signature-verifier.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/jwt-secret-verifier.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/linux-chmod-permission-calculator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/llm-context-budget-calculator.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -446,6 +500,12 @@
     </url>
     <url>
         <loc>https://aitoolsuite.lol/og-meta-tag-generator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/openai-cost-calculator.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -529,6 +589,18 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/rag-embedding-cost-estimator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/regex-cheat-sheet-tester.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/regex-pattern-library.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
@@ -565,7 +637,31 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/seo-meta-tag-analyzer-generator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/seo-tools.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/seo-url-slug-optimizer.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/sha256-hmac-hash-generator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/sql-beautifier-and-formatter.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -619,7 +715,19 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/tailwind-color-shade-explorer.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/terms.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/text-case-format-converter.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -685,7 +793,43 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/wcag-color-contrast-validator.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/webhook-base64-encoder.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/webhook-diff-data.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/webhook-text-lines.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/word-and-character-counter.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/word-counter.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://aitoolsuite.lol/yaml-syntax-validator.html</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
