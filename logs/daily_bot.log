@@ -21477,3 +21477,3430 @@ SUMMARY: 105 passed, 0 failed out of 105 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
 2026-12-16 22:58:15,384 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-16 19:13:13,007 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-16 19:13:13,010 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 21}
+2026-12-16 19:13:13,010 [INFO] 🚀 Publishing tool: 'Claude & LLM Prompt Token Counter' for keyword 'claude prompt token counter'...
+2026-12-16 19:13:13,018 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/claude-prompt-token-counter.html | URL: https://aitoolsuite.lol/claude-prompt-token-counter.html
+2026-12-16 19:13:13,020 [INFO] Updating homepage and generating sitemap...
+2026-12-16 19:13:13,042 [INFO] SUCCESS: Homepage updated with Jinja2 template and 106 tools across 6 categories.
+2026-12-16 19:13:13,043 [INFO] SUCCESS: Generated sitemap.xml (111 URLs) and robots.txt
+2026-12-16 19:13:13,043 [INFO] Running QA verification checks...
+2026-12-16 19:13:13,083 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-16 19:13:13
+============================================================
+
+Found 106 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 106/106 tools listed on homepage
+
+============================================================
+SUMMARY: 106 passed, 0 failed out of 106 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-16 19:13:13,083 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-17 01:39:40,497 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-17 01:39:40,501 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 20}
+2026-12-17 01:39:40,501 [INFO] 🚀 Publishing tool: 'SHA-256 & Cryptographic Hash Generator' for keyword 'sha256 hmac hash generator'...
+2026-12-17 01:39:40,511 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/sha256-hmac-hash-generator.html | URL: https://aitoolsuite.lol/sha256-hmac-hash-generator.html
+2026-12-17 01:39:40,513 [INFO] Updating homepage and generating sitemap...
+2026-12-17 01:39:40,540 [INFO] SUCCESS: Homepage updated with Jinja2 template and 107 tools across 6 categories.
+2026-12-17 01:39:40,541 [INFO] SUCCESS: Generated sitemap.xml (112 URLs) and robots.txt
+2026-12-17 01:39:40,541 [INFO] Running QA verification checks...
+2026-12-17 01:39:40,586 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-17 01:39:40
+============================================================
+
+Found 107 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 107/107 tools listed on homepage
+
+============================================================
+SUMMARY: 107 passed, 0 failed out of 107 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-17 01:39:40,587 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-17 15:30:08,593 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-17 15:30:08,595 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 19}
+2026-12-17 15:30:08,596 [INFO] 🚀 Publishing tool: 'Cron Schedule Expression Builder & Presets' for keyword 'cron schedule expression builder'...
+2026-12-17 15:30:08,602 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/cron-schedule-expression-builder.html | URL: https://aitoolsuite.lol/cron-schedule-expression-builder.html
+2026-12-17 15:30:08,603 [INFO] Updating homepage and generating sitemap...
+2026-12-17 15:30:08,619 [INFO] SUCCESS: Homepage updated with Jinja2 template and 108 tools across 6 categories.
+2026-12-17 15:30:08,619 [INFO] SUCCESS: Generated sitemap.xml (113 URLs) and robots.txt
+2026-12-17 15:30:08,619 [INFO] Running QA verification checks...
+2026-12-17 15:30:08,644 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-17 15:30:08
+============================================================
+
+Found 108 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 108/108 tools listed on homepage
+
+============================================================
+SUMMARY: 108 passed, 0 failed out of 108 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-17 15:30:08,644 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-18 00:02:28,419 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-18 00:02:28,422 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 18}
+2026-12-18 00:02:28,422 [INFO] 🚀 Publishing tool: 'JSON to TypeScript Interface Generator' for keyword 'json to typescript interface'...
+2026-12-18 00:02:28,430 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/json-to-typescript-interface.html | URL: https://aitoolsuite.lol/json-to-typescript-interface.html
+2026-12-18 00:02:28,431 [INFO] Updating homepage and generating sitemap...
+2026-12-18 00:02:28,451 [INFO] SUCCESS: Homepage updated with Jinja2 template and 109 tools across 6 categories.
+2026-12-18 00:02:28,451 [INFO] SUCCESS: Generated sitemap.xml (114 URLs) and robots.txt
+2026-12-18 00:02:28,451 [INFO] Running QA verification checks...
+2026-12-18 00:02:28,488 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-18 00:02:28
+============================================================
+
+Found 109 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 109/109 tools listed on homepage
+
+============================================================
+SUMMARY: 109 passed, 0 failed out of 109 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-18 00:02:28,488 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-18 15:29:53,300 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-18 15:29:53,303 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 17}
+2026-12-18 15:29:53,303 [INFO] 🚀 Publishing tool: 'SEO Meta & Open Graph Tag Generator' for keyword 'seo meta tag analyzer generator'...
+2026-12-18 15:29:53,312 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/seo-meta-tag-analyzer-generator.html | URL: https://aitoolsuite.lol/seo-meta-tag-analyzer-generator.html
+2026-12-18 15:29:53,313 [INFO] Updating homepage and generating sitemap...
+2026-12-18 15:29:53,335 [INFO] SUCCESS: Homepage updated with Jinja2 template and 110 tools across 6 categories.
+2026-12-18 15:29:53,336 [INFO] SUCCESS: Generated sitemap.xml (115 URLs) and robots.txt
+2026-12-18 15:29:53,336 [INFO] Running QA verification checks...
+2026-12-18 15:29:53,373 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-18 15:29:53
+============================================================
+
+Found 110 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 110/110 tools listed on homepage
+
+============================================================
+SUMMARY: 110 passed, 0 failed out of 110 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-18 15:29:53,373 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-18 23:59:57,705 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-18 23:59:57,707 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 16}
+2026-12-18 23:59:57,707 [INFO] 🚀 Publishing tool: 'Word, Character & Reading Time Counter' for keyword 'word and character counter'...
+2026-12-18 23:59:57,713 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/word-and-character-counter.html | URL: https://aitoolsuite.lol/word-and-character-counter.html
+2026-12-18 23:59:57,714 [INFO] Updating homepage and generating sitemap...
+2026-12-18 23:59:57,729 [INFO] SUCCESS: Homepage updated with Jinja2 template and 111 tools across 6 categories.
+2026-12-18 23:59:57,729 [INFO] SUCCESS: Generated sitemap.xml (116 URLs) and robots.txt
+2026-12-18 23:59:57,729 [INFO] Running QA verification checks...
+2026-12-18 23:59:57,753 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-18 23:59:57
+============================================================
+
+Found 111 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 111/111 tools listed on homepage
+
+============================================================
+SUMMARY: 111 passed, 0 failed out of 111 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-18 23:59:57,754 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-19 14:48:46,165 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-19 14:48:46,167 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 15}
+2026-12-19 14:48:46,167 [INFO] 🚀 Publishing tool: 'YAML Validator & JSON Converter' for keyword 'yaml syntax validator'...
+2026-12-19 14:48:46,173 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/yaml-syntax-validator.html | URL: https://aitoolsuite.lol/yaml-syntax-validator.html
+2026-12-19 14:48:46,174 [INFO] Updating homepage and generating sitemap...
+2026-12-19 14:48:46,188 [INFO] SUCCESS: Homepage updated with Jinja2 template and 112 tools across 6 categories.
+2026-12-19 14:48:46,188 [INFO] SUCCESS: Generated sitemap.xml (117 URLs) and robots.txt
+2026-12-19 14:48:46,188 [INFO] Running QA verification checks...
+2026-12-19 14:48:46,213 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-19 14:48:46
+============================================================
+
+Found 112 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 112/112 tools listed on homepage
+
+============================================================
+SUMMARY: 112 passed, 0 failed out of 112 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-19 14:48:46,213 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-19 23:39:11,537 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-19 23:39:11,543 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 14}
+2026-12-19 23:39:11,543 [INFO] 🚀 Publishing tool: 'LLM & OpenAI API Cost Calculator' for keyword 'openai cost calculator'...
+2026-12-19 23:39:11,551 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/openai-cost-calculator.html | URL: https://aitoolsuite.lol/openai-cost-calculator.html
+2026-12-19 23:39:11,561 [INFO] Updating homepage and generating sitemap...
+2026-12-19 23:39:11,583 [INFO] SUCCESS: Homepage updated with Jinja2 template and 113 tools across 6 categories.
+2026-12-19 23:39:11,592 [INFO] SUCCESS: Generated sitemap.xml (118 URLs) and robots.txt
+2026-12-19 23:39:11,592 [INFO] Running QA verification checks...
+2026-12-19 23:39:11,632 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-19 23:39:11
+============================================================
+
+Found 113 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 113/113 tools listed on homepage
+
+============================================================
+SUMMARY: 113 passed, 0 failed out of 113 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-19 23:39:11,633 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-20 14:58:30,834 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-20 14:58:30,836 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 13}
+2026-12-20 14:58:30,837 [INFO] 🚀 Publishing tool: 'JWT HS256 Signature & Claims Verifier' for keyword 'jwt hs256 signature verifier'...
+2026-12-20 14:58:30,843 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/jwt-hs256-signature-verifier.html | URL: https://aitoolsuite.lol/jwt-hs256-signature-verifier.html
+2026-12-20 14:58:30,844 [INFO] Updating homepage and generating sitemap...
+2026-12-20 14:58:30,859 [INFO] SUCCESS: Homepage updated with Jinja2 template and 114 tools across 6 categories.
+2026-12-20 14:58:30,860 [INFO] SUCCESS: Generated sitemap.xml (119 URLs) and robots.txt
+2026-12-20 14:58:30,860 [INFO] Running QA verification checks...
+2026-12-20 14:58:30,886 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-20 14:58:30
+============================================================
+
+Found 114 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 114/114 tools listed on homepage
+
+============================================================
+SUMMARY: 114 passed, 0 failed out of 114 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-20 14:58:30,887 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-21 00:02:49,976 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-21 00:02:49,979 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 12}
+2026-12-21 00:02:49,980 [INFO] 🚀 Publishing tool: 'SQL Query Beautifier & Indentation Formatter' for keyword 'sql beautifier and formatter'...
+2026-12-21 00:02:49,989 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/sql-beautifier-and-formatter.html | URL: https://aitoolsuite.lol/sql-beautifier-and-formatter.html
+2026-12-21 00:02:49,990 [INFO] Updating homepage and generating sitemap...
+2026-12-21 00:02:50,014 [INFO] SUCCESS: Homepage updated with Jinja2 template and 115 tools across 6 categories.
+2026-12-21 00:02:50,015 [INFO] SUCCESS: Generated sitemap.xml (120 URLs) and robots.txt
+2026-12-21 00:02:50,015 [INFO] Running QA verification checks...
+2026-12-21 00:02:50,060 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-21 00:02:50
+============================================================
+
+Found 115 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 115/115 tools listed on homepage
+
+============================================================
+SUMMARY: 115 passed, 0 failed out of 115 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-21 00:02:50,060 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-21 18:25:02,608 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-21 18:25:02,613 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 11}
+2026-12-21 18:25:02,613 [INFO] 🚀 Publishing tool: 'Interactive Regex Tester & Pattern Debugger' for keyword 'regex cheat sheet tester'...
+2026-12-21 18:25:02,623 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/regex-cheat-sheet-tester.html | URL: https://aitoolsuite.lol/regex-cheat-sheet-tester.html
+2026-12-21 18:25:02,625 [INFO] Updating homepage and generating sitemap...
+2026-12-21 18:25:02,655 [INFO] SUCCESS: Homepage updated with Jinja2 template and 116 tools across 6 categories.
+2026-12-21 18:25:02,663 [INFO] SUCCESS: Generated sitemap.xml (121 URLs) and robots.txt
+2026-12-21 18:25:02,663 [INFO] Running QA verification checks...
+2026-12-21 18:25:02,714 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-21 18:25:02
+============================================================
+
+Found 116 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 116/116 tools listed on homepage
+
+============================================================
+SUMMARY: 116 passed, 0 failed out of 116 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-21 18:25:02,714 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-22 02:29:33,739 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-22 02:29:33,742 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 10}
+2026-12-22 02:29:33,742 [INFO] 🚀 Publishing tool: 'IPv4 CIDR Subnet Range & Netmask Calculator' for keyword 'ipv4 cidr range calculator'...
+2026-12-22 02:29:33,749 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/ipv4-cidr-range-calculator.html | URL: https://aitoolsuite.lol/ipv4-cidr-range-calculator.html
+2026-12-22 02:29:33,751 [INFO] Updating homepage and generating sitemap...
+2026-12-22 02:29:33,768 [INFO] SUCCESS: Homepage updated with Jinja2 template and 117 tools across 6 categories.
+2026-12-22 02:29:33,768 [INFO] SUCCESS: Generated sitemap.xml (122 URLs) and robots.txt
+2026-12-22 02:29:33,768 [INFO] Running QA verification checks...
+2026-12-22 02:29:33,801 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-22 02:29:33
+============================================================
+
+Found 117 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 117/117 tools listed on homepage
+
+============================================================
+SUMMARY: 117 passed, 0 failed out of 117 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-22 02:29:33,801 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-22 16:20:13,474 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-22 16:20:13,477 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 9}
+2026-12-22 16:20:13,478 [INFO] 🚀 Publishing tool: 'WCAG AA & AAA Color Contrast Checker' for keyword 'wcag color contrast validator'...
+2026-12-22 16:20:13,488 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/wcag-color-contrast-validator.html | URL: https://aitoolsuite.lol/wcag-color-contrast-validator.html
+2026-12-22 16:20:13,490 [INFO] Updating homepage and generating sitemap...
+2026-12-22 16:20:13,519 [INFO] SUCCESS: Homepage updated with Jinja2 template and 118 tools across 6 categories.
+2026-12-22 16:20:13,520 [INFO] SUCCESS: Generated sitemap.xml (123 URLs) and robots.txt
+2026-12-22 16:20:13,520 [INFO] Running QA verification checks...
+2026-12-22 16:20:13,570 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-22 16:20:13
+============================================================
+
+Found 118 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 118/118 tools listed on homepage
+
+============================================================
+SUMMARY: 118 passed, 0 failed out of 118 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-22 16:20:13,570 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-23 00:53:38,660 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-23 00:53:38,664 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 8}
+2026-12-23 00:53:38,664 [INFO] 🚀 Publishing tool: 'Developer Text Case Converter (camelCase, snake_case)' for keyword 'text case format converter'...
+2026-12-23 00:53:38,675 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/text-case-format-converter.html | URL: https://aitoolsuite.lol/text-case-format-converter.html
+2026-12-23 00:53:38,677 [INFO] Updating homepage and generating sitemap...
+2026-12-23 00:53:38,705 [INFO] SUCCESS: Homepage updated with Jinja2 template and 119 tools across 6 categories.
+2026-12-23 00:53:38,706 [INFO] SUCCESS: Generated sitemap.xml (124 URLs) and robots.txt
+2026-12-23 00:53:38,706 [INFO] Running QA verification checks...
+2026-12-23 00:53:38,757 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-23 00:53:38
+============================================================
+
+Found 119 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 119/119 tools listed on homepage
+
+============================================================
+SUMMARY: 119 passed, 0 failed out of 119 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-23 00:53:38,757 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-23 16:07:56,475 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-23 16:07:56,479 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 7}
+2026-12-23 16:07:56,479 [INFO] 🚀 Publishing tool: 'Duplicate Line Remover & Text Cleaner' for keyword 'duplicate line remover tool'...
+2026-12-23 16:07:56,490 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/duplicate-line-remover-tool.html | URL: https://aitoolsuite.lol/duplicate-line-remover-tool.html
+2026-12-23 16:07:56,491 [INFO] Updating homepage and generating sitemap...
+2026-12-23 16:07:56,520 [INFO] SUCCESS: Homepage updated with Jinja2 template and 120 tools across 6 categories.
+2026-12-23 16:07:56,521 [INFO] SUCCESS: Generated sitemap.xml (125 URLs) and robots.txt
+2026-12-23 16:07:56,521 [INFO] Running QA verification checks...
+2026-12-23 16:07:56,574 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-23 16:07:56
+============================================================
+
+Found 120 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 120/120 tools listed on homepage
+
+============================================================
+SUMMARY: 120 passed, 0 failed out of 120 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-23 16:07:56,574 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-24 01:00:27,645 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-24 01:00:27,648 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 6}
+2026-12-24 01:00:27,648 [INFO] 🚀 Publishing tool: 'RAG Document Embedding Cost Estimator' for keyword 'rag embedding cost estimator'...
+2026-12-24 01:00:27,654 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/rag-embedding-cost-estimator.html | URL: https://aitoolsuite.lol/rag-embedding-cost-estimator.html
+2026-12-24 01:00:27,655 [INFO] Updating homepage and generating sitemap...
+2026-12-24 01:00:27,670 [INFO] SUCCESS: Homepage updated with Jinja2 template and 121 tools across 6 categories.
+2026-12-24 01:00:27,671 [INFO] SUCCESS: Generated sitemap.xml (126 URLs) and robots.txt
+2026-12-24 01:00:27,671 [INFO] Running QA verification checks...
+2026-12-24 01:00:27,698 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-24 01:00:27
+============================================================
+
+Found 121 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 121/121 tools listed on homepage
+
+============================================================
+SUMMARY: 121 passed, 0 failed out of 121 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-24 01:00:27,698 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-24 16:00:04,998 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-24 16:00:05,000 [INFO] Queue Status / Replenishment: {'status': 'sufficient', 'total_pending': 5}
+2026-12-24 16:00:05,000 [INFO] 🚀 Publishing tool: 'Linux Chmod Octal & Symbolic Calculator' for keyword 'linux chmod permission calculator'...
+2026-12-24 16:00:05,006 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/linux-chmod-permission-calculator.html | URL: https://aitoolsuite.lol/linux-chmod-permission-calculator.html
+2026-12-24 16:00:05,007 [INFO] Updating homepage and generating sitemap...
+2026-12-24 16:00:05,023 [INFO] SUCCESS: Homepage updated with Jinja2 template and 122 tools across 6 categories.
+2026-12-24 16:00:05,023 [INFO] SUCCESS: Generated sitemap.xml (127 URLs) and robots.txt
+2026-12-24 16:00:05,023 [INFO] Running QA verification checks...
+2026-12-24 16:00:05,052 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-24 16:00:05
+============================================================
+
+Found 122 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 122/122 tools listed on homepage
+
+============================================================
+SUMMARY: 122 passed, 0 failed out of 122 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-24 16:00:05,052 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-25 00:58:15,822 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-25 00:58:15,825 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-25 00:58:15,827 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-25 00:58:15,828 [INFO] 🚀 Publishing tool: 'Tailwind CSS Color Palette & Shade Explorer' for keyword 'tailwind color shade explorer'...
+2026-12-25 00:58:15,839 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/tailwind-color-shade-explorer.html | URL: https://aitoolsuite.lol/tailwind-color-shade-explorer.html
+2026-12-25 00:58:15,841 [INFO] Updating homepage and generating sitemap...
+2026-12-25 00:58:15,870 [INFO] SUCCESS: Homepage updated with Jinja2 template and 123 tools across 6 categories.
+2026-12-25 00:58:15,871 [INFO] SUCCESS: Generated sitemap.xml (128 URLs) and robots.txt
+2026-12-25 00:58:15,871 [INFO] Running QA verification checks...
+2026-12-25 00:58:15,923 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-25 00:58:15
+============================================================
+
+Found 123 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 123/123 tools listed on homepage
+
+============================================================
+SUMMARY: 123 passed, 0 failed out of 123 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-25 00:58:15,923 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-25 16:07:41,713 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-25 16:07:41,716 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-25 16:07:41,717 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-25 16:07:41,718 [INFO] 🚀 Publishing tool: 'SEO-Friendly URL Slug Generator' for keyword 'seo url slug optimizer'...
+2026-12-25 16:07:41,725 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/seo-url-slug-optimizer.html | URL: https://aitoolsuite.lol/seo-url-slug-optimizer.html
+2026-12-25 16:07:41,726 [INFO] Updating homepage and generating sitemap...
+2026-12-25 16:07:41,743 [INFO] SUCCESS: Homepage updated with Jinja2 template and 124 tools across 6 categories.
+2026-12-25 16:07:41,744 [INFO] SUCCESS: Generated sitemap.xml (129 URLs) and robots.txt
+2026-12-25 16:07:41,744 [INFO] Running QA verification checks...
+2026-12-25 16:07:41,779 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-25 16:07:41
+============================================================
+
+Found 124 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 124/124 tools listed on homepage
+
+============================================================
+SUMMARY: 124 passed, 0 failed out of 124 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-25 16:07:41,779 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-26 00:45:12,881 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-26 00:45:12,883 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-26 00:45:12,884 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-26 00:45:12,885 [INFO] 🚀 Publishing tool: 'LLM Context Window Budget Calculator' for keyword 'llm context budget calculator'...
+2026-12-26 00:45:12,890 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/llm-context-budget-calculator.html | URL: https://aitoolsuite.lol/llm-context-budget-calculator.html
+2026-12-26 00:45:12,891 [INFO] Updating homepage and generating sitemap...
+2026-12-26 00:45:12,905 [INFO] SUCCESS: Homepage updated with Jinja2 template and 125 tools across 6 categories.
+2026-12-26 00:45:12,906 [INFO] SUCCESS: Generated sitemap.xml (130 URLs) and robots.txt
+2026-12-26 00:45:12,906 [INFO] Running QA verification checks...
+2026-12-26 00:45:12,933 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-26 00:45:12
+============================================================
+
+Found 125 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-budget-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 125/125 tools listed on homepage
+
+============================================================
+SUMMARY: 125 passed, 0 failed out of 125 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-26 00:45:12,933 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-26 15:25:14,181 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-26 15:25:14,184 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-26 15:25:14,185 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-26 15:25:14,186 [INFO] 🚀 Publishing tool: 'CSS PX to REM & EM Unit Converter' for keyword 'css px to rem unit calculator'...
+2026-12-26 15:25:14,193 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/css-px-to-rem-unit-calculator.html | URL: https://aitoolsuite.lol/css-px-to-rem-unit-calculator.html
+2026-12-26 15:25:14,194 [INFO] Updating homepage and generating sitemap...
+2026-12-26 15:25:14,211 [INFO] SUCCESS: Homepage updated with Jinja2 template and 126 tools across 6 categories.
+2026-12-26 15:25:14,212 [INFO] SUCCESS: Generated sitemap.xml (131 URLs) and robots.txt
+2026-12-26 15:25:14,212 [INFO] Running QA verification checks...
+2026-12-26 15:25:14,247 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-26 15:25:14
+============================================================
+
+Found 126 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-px-to-rem-unit-calculator — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-budget-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 126/126 tools listed on homepage
+
+============================================================
+SUMMARY: 126 passed, 0 failed out of 126 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-26 15:25:14,247 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-27 00:14:53,180 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-27 00:14:53,183 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-27 00:14:53,212 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-27 00:14:53,213 [INFO] 🚀 Publishing tool: 'Base64 Safe Webhook Encoder' for keyword 'webhook base64 encoder'...
+2026-12-27 00:14:53,221 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/webhook-base64-encoder.html | URL: https://aitoolsuite.lol/webhook-base64-encoder.html
+2026-12-27 00:14:53,223 [INFO] Updating homepage and generating sitemap...
+2026-12-27 00:14:53,252 [INFO] SUCCESS: Homepage updated with Jinja2 template and 127 tools across 6 categories.
+2026-12-27 00:14:53,253 [INFO] SUCCESS: Generated sitemap.xml (132 URLs) and robots.txt
+2026-12-27 00:14:53,254 [INFO] Running QA verification checks...
+2026-12-27 00:14:53,299 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-27 00:14:53
+============================================================
+
+Found 127 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-px-to-rem-unit-calculator — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-budget-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ webhook-base64-encoder — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 127/127 tools listed on homepage
+
+============================================================
+SUMMARY: 127 passed, 0 failed out of 127 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-27 00:14:53,299 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-27 15:47:49,914 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-27 15:47:49,916 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-27 15:47:49,918 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-27 15:47:49,918 [INFO] 🚀 Publishing tool: 'Realtime Webhook Diff Inspector' for keyword 'webhook diff data'...
+2026-12-27 15:47:49,925 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/webhook-diff-data.html | URL: https://aitoolsuite.lol/webhook-diff-data.html
+2026-12-27 15:47:49,927 [INFO] Updating homepage and generating sitemap...
+2026-12-27 15:47:49,944 [INFO] SUCCESS: Homepage updated with Jinja2 template and 128 tools across 6 categories.
+2026-12-27 15:47:49,945 [INFO] SUCCESS: Generated sitemap.xml (133 URLs) and robots.txt
+2026-12-27 15:47:49,945 [INFO] Running QA verification checks...
+2026-12-27 15:47:49,981 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-27 15:47:49
+============================================================
+
+Found 128 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-px-to-rem-unit-calculator — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-budget-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ webhook-base64-encoder — 12/12 checks passed
+✅ webhook-diff-data — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 128/128 tools listed on homepage
+
+============================================================
+SUMMARY: 128 passed, 0 failed out of 128 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-27 15:47:49,981 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
+2026-12-28 00:26:20,271 [INFO] Running Market Feedback Analyzer & Autonomous Replenisher...
+2026-12-28 00:26:20,275 [INFO] Pending queue low (4 items). Generating 1 new tools...
+2026-12-28 00:26:20,277 [INFO] Queue Status / Replenishment: {'status': 'replenished', 'added': 1, 'total_pending': 5}
+2026-12-28 00:26:20,278 [INFO] 🚀 Publishing tool: 'Online Webhook Line Formatter' for keyword 'webhook text lines'...
+2026-12-28 00:26:20,287 [INFO] SUCCESS: Page created at /home/runner/work/aitoolsuite.lol/aitoolsuite.lol/webhook-text-lines.html | URL: https://aitoolsuite.lol/webhook-text-lines.html
+2026-12-28 00:26:20,289 [INFO] Updating homepage and generating sitemap...
+2026-12-28 00:26:20,314 [INFO] SUCCESS: Homepage updated with Jinja2 template and 129 tools across 6 categories.
+2026-12-28 00:26:20,315 [INFO] SUCCESS: Generated sitemap.xml (134 URLs) and robots.txt
+2026-12-28 00:26:20,315 [INFO] Running QA verification checks...
+2026-12-28 00:26:20,366 [INFO] QA Result:
+============================================================
+  QA REPORT — 2026-12-28 00:26:20
+============================================================
+
+Found 129 tool pages to check.
+
+✅ ai-prompt-cost-calculator — 12/12 checks passed
+✅ ai-prompt-token-estimator — 12/12 checks passed
+✅ ascii-binary-converter — 12/12 checks passed
+✅ aspect-ratio-calculator — 12/12 checks passed
+✅ base64-encoder — 12/12 checks passed
+✅ base64-image-encoder — 12/12 checks passed
+✅ base64-url-safe-encoder — 12/12 checks passed
+✅ binary-to-hex-converter — 12/12 checks passed
+✅ bulk-uuid-generator — 12/12 checks passed
+✅ case-converter — 12/12 checks passed
+✅ chmod-calculator — 12/12 checks passed
+✅ cidr-subnet-calculator — 12/12 checks passed
+✅ claude-prompt-token-counter — 12/12 checks passed
+✅ color-contrast-checker — 12/12 checks passed
+✅ color-picker — 12/12 checks passed
+✅ color-shades-generator — 12/12 checks passed
+✅ cron-expression-generator — 12/12 checks passed
+✅ cron-schedule-expression-builder — 12/12 checks passed
+✅ css-border-radius-generator — 12/12 checks passed
+✅ css-box-shadow-generator — 12/12 checks passed
+✅ css-flexbox-playground — 12/12 checks passed
+✅ css-glassmorphism-generator — 12/12 checks passed
+✅ css-gradient-generator — 12/12 checks passed
+✅ css-grid-generator — 12/12 checks passed
+✅ css-minifier — 12/12 checks passed
+✅ css-px-to-rem-unit-calculator — 12/12 checks passed
+✅ css-text-shadow-generator — 12/12 checks passed
+✅ csv-deduplicator-and-cleaner — 12/12 checks passed
+✅ csv-to-json-converter — 12/12 checks passed
+✅ csv-to-markdown-table-converter — 12/12 checks passed
+✅ curl-to-fetch-converter — 12/12 checks passed
+✅ curl-to-python-converter — 12/12 checks passed
+✅ diff-checker-and-text-compare — 12/12 checks passed
+✅ duplicate-line-remover-tool — 12/12 checks passed
+✅ embedding-cost-calculator — 12/12 checks passed
+✅ env-to-json-converter — 12/12 checks passed
+✅ exif-privacy-stripper — 12/12 checks passed
+✅ favicon-generator — 12/12 checks passed
+✅ git-command-helper — 12/12 checks passed
+✅ hash-generator — 12/12 checks passed
+✅ hex-to-rgb-converter — 12/12 checks passed
+✅ html-entity-encoder — 12/12 checks passed
+✅ html-minifier — 12/12 checks passed
+✅ html-table-generator — 12/12 checks passed
+✅ html-to-jsx-converter — 12/12 checks passed
+✅ html-to-plain-text — 12/12 checks passed
+✅ http-status-code-lookup — 12/12 checks passed
+✅ image-compressor-online — 12/12 checks passed
+✅ image-filter-and-blur-editor — 12/12 checks passed
+✅ image-format-converter — 12/12 checks passed
+✅ image-palette-extractor — 12/12 checks passed
+✅ image-resizer-online — 12/12 checks passed
+✅ image-to-pdf-converter — 12/12 checks passed
+✅ ipv4-cidr-range-calculator — 12/12 checks passed
+✅ javascript-minifier-online — 12/12 checks passed
+✅ json-diff-comparator — 12/12 checks passed
+✅ json-flattener-tool — 12/12 checks passed
+✅ json-formatter — 12/12 checks passed
+✅ json-minifier — 12/12 checks passed
+✅ json-to-csv-converter — 12/12 checks passed
+✅ json-to-env-converter — 12/12 checks passed
+✅ json-to-go-struct — 12/12 checks passed
+✅ json-to-rust-struct — 12/12 checks passed
+✅ json-to-typescript-generator — 12/12 checks passed
+✅ json-to-typescript-interface — 12/12 checks passed
+✅ json-to-yaml-converter — 12/12 checks passed
+✅ jwt-decoder-and-debugger — 12/12 checks passed
+✅ jwt-hs256-signature-verifier — 12/12 checks passed
+✅ jwt-secret-verifier — 12/12 checks passed
+✅ linux-chmod-permission-calculator — 12/12 checks passed
+✅ llm-context-budget-calculator — 12/12 checks passed
+✅ llm-context-window-calculator — 12/12 checks passed
+✅ lorem-image-placeholder-generator — 12/12 checks passed
+✅ lorem-ipsum-generator — 12/12 checks passed
+✅ markdown-previewer — 12/12 checks passed
+✅ markdown-table-to-json — 12/12 checks passed
+✅ markdown-to-html-converter — 12/12 checks passed
+✅ og-meta-tag-generator — 12/12 checks passed
+✅ openai-cost-calculator — 12/12 checks passed
+✅ openai-json-schema-generator — 12/12 checks passed
+✅ pdf-merger-online — 12/12 checks passed
+✅ pdf-metadata-editor — 12/12 checks passed
+✅ pdf-page-organizer — 12/12 checks passed
+✅ pdf-signer-online — 12/12 checks passed
+✅ pdf-splitter-online — 12/12 checks passed
+✅ pdf-to-image-converter — 12/12 checks passed
+✅ pdf-watermark-and-page-numbers — 12/12 checks passed
+✅ px-to-rem-converter — 12/12 checks passed
+✅ qr-code-generator — 12/12 checks passed
+✅ query-string-to-json-converter — 12/12 checks passed
+✅ rag-embedding-cost-estimator — 12/12 checks passed
+✅ regex-cheat-sheet-tester — 12/12 checks passed
+✅ regex-pattern-library — 12/12 checks passed
+✅ regex-tester-and-cheat-sheet — 12/12 checks passed
+✅ rgb-to-hsl-converter — 12/12 checks passed
+✅ robots-txt-generator — 12/12 checks passed
+✅ rot13-cipher-encoder — 12/12 checks passed
+✅ screen-recorder-online — 12/12 checks passed
+✅ seo-meta-tag-analyzer-generator — 12/12 checks passed
+✅ seo-url-slug-optimizer — 12/12 checks passed
+✅ sha256-hmac-hash-generator — 12/12 checks passed
+✅ sql-beautifier-and-formatter — 12/12 checks passed
+✅ sql-formatter-and-beautifier — 12/12 checks passed
+✅ sql-to-json-converter — 12/12 checks passed
+✅ string-repeater-tool — 12/12 checks passed
+✅ strong-password-generator — 12/12 checks passed
+✅ subdomain-finder-and-dns-lookup — 12/12 checks passed
+✅ svg-optimizer-and-viewer — 12/12 checks passed
+✅ svg-to-png-converter — 12/12 checks passed
+✅ tailwind-color-palette-generator — 12/12 checks passed
+✅ tailwind-color-shade-explorer — 12/12 checks passed
+✅ text-case-format-converter — 12/12 checks passed
+✅ text-line-sorter — 12/12 checks passed
+✅ timestamp-converter — 12/12 checks passed
+✅ unix-time-difference-calculator — 12/12 checks passed
+✅ url-encoder — 12/12 checks passed
+✅ url-parser-and-query-params — 12/12 checks passed
+✅ url-query-parameter-cleaner — 12/12 checks passed
+✅ url-slug-generator — 12/12 checks passed
+✅ uuid-generator — 12/12 checks passed
+✅ voice-recorder-online — 12/12 checks passed
+✅ wcag-color-contrast-validator — 12/12 checks passed
+✅ webhook-base64-encoder — 12/12 checks passed
+✅ webhook-diff-data — 12/12 checks passed
+✅ webhook-text-lines — 12/12 checks passed
+✅ word-and-character-counter — 12/12 checks passed
+✅ word-counter — 12/12 checks passed
+✅ yaml-syntax-validator — 12/12 checks passed
+✅ yaml-to-json-converter — 12/12 checks passed
+
+————————————————————————————————————————
+HOMEPAGE CHECK:
+✅ 129/129 tools listed on homepage
+
+============================================================
+SUMMARY: 129 passed, 0 failed out of 129 pages
+🎉 ALL PAGES PASS QA!
+============================================================
+2026-12-28 00:26:20,366 [INFO] Running in GitHub Actions — commit and push will be finalized by workflow runner.
