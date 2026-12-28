@@ -3,20 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ site_name }} — Interactive Developer &amp; AI Utilities Workbench</title>
-    <meta name="description" content="Lightning-fast online workbench for developers, designers, and AI creators. Test-drive utilities in our in-browser QuickLab sandbox, format JSON, debug JWTs, and explore {{ total_tools }}+ free tools.">
+    <title>{{ site_name }} — Practical Developer &amp; AI Browser Utilities</title>
+    <meta name="description" content="Fast, private browser utilities for developers, designers, and AI builders. Format JSON, merge PDFs, strip EXIF, calculate LLM tokens, and test regex across {{ total_tools }} free tools.">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="{{ site_name }} — Interactive Developer &amp; AI Utilities Workbench">
-    <meta property="og:description" content="High-performance, private developer utilities with zero ads, interactive QuickLab sandbox, and instant client-side execution.">
+    <meta property="og:title" content="{{ site_name }} — Practical Developer &amp; AI Browser Utilities">
+    <meta property="og:description" content="{{ total_tools }} fast client-side utilities with zero ads, instant QuickLab sandbox, and local-only execution.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ site_url }}/">
     <link rel="canonical" href="{{ site_url }}/">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23141418'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23e2a53a' stroke='%23e2a53a' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234361ee'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23ffdd00' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E">
     <link rel="alternate icon" href="/favicon.svg">
     <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#e2a53a">
-    
-    <!-- JSON-LD: WebSite & Sitelinks Searchbox Schema -->
+    <meta name="theme-color" content="#4361ee">
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -24,7 +23,7 @@
         "name": "{{ site_name }}",
         "alternateName": "aitoolsuite",
         "url": "{{ site_url }}/",
-        "description": "High-performance, private developer and AI utilities workbench with zero ads and instant client-side execution.",
+        "description": "Fast client-side developer, PDF, image, and AI utilities executing locally in browser memory.",
         "potentialAction": {
             "@type": "SearchAction",
             "target": {
@@ -35,1273 +34,1168 @@
         }
     }
     </script>
-    
-    <!-- Typography: Space Grotesk (Headings/Brand) + IBM Plex Sans (Body) + IBM Plex Mono (Code/HUD) -->
+
+    <script>
+        (function(){
+            try {
+                if (localStorage.getItem('aitoolsuite_theme') === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch(e){}
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
     <style>
         :root {
-            --void:           #08080a;    /* deep dark page background */
-            --surface:        #111116;    /* elevated card surface */
-            --surface-hover:  #17171e;    /* card hover state */
-            --surface-accent: #1e1e28;    /* highlight container */
-            --rule:           #22222a;    /* crisp borders & dividers */
-            --rule-bright:    #32323e;    /* active border */
-            --text-primary:   #f0f0f4;    /* headings, primary text */
-            --text-secondary: #8c8c9a;    /* descriptions, meta */
-            --text-tertiary:  #525260;    /* footer, fine print */
-            --signal:         #e2a53a;    /* warm amber accent */
-            --signal-glow:    rgba(226, 165, 58, 0.25);
-            --signal-dim:     rgba(226, 165, 58, 0.12);
-            --signal-border:  rgba(226, 165, 58, 0.4);
-            --cyan-accent:    #38bdf8;
-            --emerald-accent: #34d399;
-            --violet-accent:  #a78bfa;
+            --paper: #f4f6f9;
+            --sidebar: #ebeff5;
+            --surface: #ffffff;
+            --surface-2: #f1f5f9;
+            --ink: #0f172a;
+            --ink-2: #475569;
+            --ink-3: #64748b;
+            --line: rgba(15, 23, 42, 0.10);
+            --line-strong: rgba(15, 23, 42, 0.22);
+            --brand: #2563eb;
+            --brand-soft: rgba(37, 99, 235, 0.09);
+            --local: #15803d;
+            --local-soft: rgba(21, 128, 61, 0.10);
+            --warm: #b45309;
+            --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.07);
+            --shadow-lift: 0 14px 32px rgba(15, 23, 42, 0.09), 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+        html.dark {
+            --paper: #0e1116;
+            --sidebar: #141820;
+            --surface: #1a1f28;
+            --surface-2: #222834;
+            --ink: #f1f5f9;
+            --ink-2: #94a3b8;
+            --ink-3: #64748b;
+            --line: rgba(255, 255, 255, 0.09);
+            --line-strong: rgba(255, 255, 255, 0.20);
+            --brand: #60a5fa;
+            --brand-soft: rgba(96, 165, 250, 0.12);
+            --local: #4ade80;
+            --local-soft: rgba(74, 222, 128, 0.12);
+            --warm: #fbbf24;
+            --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+            --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.35);
+            --shadow-lift: 0 16px 36px rgba(0, 0, 0, 0.50);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body {
             font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.6;
-            color: var(--text-primary);
-            background-color: var(--void);
-            background-image: 
-                radial-gradient(circle at 50% -10%, rgba(226, 165, 58, 0.14) 0%, transparent 65%),
-                radial-gradient(circle at 80% 30%, rgba(56, 189, 248, 0.05) 0%, transparent 40%),
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
             min-height: 100vh;
-            overflow-x: hidden;
         }
+        a { color: inherit; text-decoration: none; }
+        button, input, textarea { font-family: inherit; }
+        .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
 
-        /* Slim Angular Tech Navbar */
-        .nav-wrapper {
+        /* App Shell Layout */
+        .app-shell { display: flex; min-height: 100vh; }
+
+        /* Left Sidebar */
+        .sidebar {
+            width: 256px;
+            flex-shrink: 0;
+            background: var(--sidebar);
+            border-right: 1px solid var(--line);
+            display: flex;
+            flex-direction: column;
             position: sticky;
-            top: 14px;
-            z-index: 100;
+            top: 0;
+            height: 100vh;
+            z-index: 40;
+        }
+        .sidebar-head {
+            height: 56px;
             padding: 0 16px;
-            width: 100%;
-        }
-        .site-nav {
-            max-width: 1040px;
-            margin: 0 auto;
-            background: rgba(17, 17, 22, 0.92);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 10px 22px;
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+            border-bottom: 1px solid var(--line);
         }
-        .nav-brand-wrap {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-        .nav-logo-badge {
-            width: 24px;
-            height: 24px;
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            border-radius: 4px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--signal);
-            font-family: 'IBM Plex Mono', monospace;
-            font-weight: 700;
-            font-size: 12px;
-        }
-        .nav-brand {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-        .nav-links {
-            display: flex;
-            gap: 18px;
-            align-items: center;
-            overflow-x: auto;
-            scrollbar-width: none;
-        }
-        .nav-links::-webkit-scrollbar { display: none; }
-        .nav-link {
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            text-decoration: none;
-            padding: 6px 0;
-            position: relative;
-            white-space: nowrap;
-            transition: color 0.2s ease;
-        }
-        .nav-link:hover {
-            color: var(--text-primary);
-        }
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: var(--signal);
-            transform: scaleX(0);
-            transition: transform 0.2s ease;
-        }
-        .nav-link:hover::after {
-            transform: scaleX(1);
-        }
-        .nav-cta-btn {
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            color: var(--signal);
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 6px 12px;
-            border-radius: 4px;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            white-space: nowrap;
-        }
-        .nav-cta-btn:hover {
-            background: var(--signal);
-            color: #000;
-            border-color: var(--signal);
-        }
-
-        .container {
-            max-width: 1040px;
-            margin: 0 auto;
-            padding: 24px 16px 80px;
-        }
-
-        /* Hero Section */
-        header {
-            text-align: center;
-            padding: clamp(32px, 6vw, 56px) 12px clamp(24px, 4vw, 36px);
-        }
-        .lab-status-badge {
+        .brand-lockup {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            background: rgba(226, 165, 58, 0.08);
-            border: 1px solid var(--signal-border);
-            padding: 4px 12px;
-            border-radius: 100px;
+            gap: 10px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 0.96rem;
+            letter-spacing: -0.02em;
+        }
+        .brand-bolt {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: #4361ee;
+            padding: 4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 6px rgba(67, 97, 238, 0.28);
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .brand-lockup:hover .brand-bolt { transform: rotate(-6deg) scale(1.06); }
+        .count-pill {
             font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.75rem;
-            color: var(--signal);
-            margin-bottom: 20px;
-        }
-        .pulse-dot {
-            width: 7px;
-            height: 7px;
-            background-color: var(--emerald-accent);
-            border-radius: 50%;
-            display: inline-block;
-            box-shadow: 0 0 8px var(--emerald-accent);
-            animation: pulse-glow 2s infinite;
-        }
-        @keyframes pulse-glow {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.4; transform: scale(0.85); }
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 2px 7px;
+            border-radius: 6px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            color: var(--ink-2);
         }
 
-        header h1 {
+        .sidebar-search-wrap { padding: 12px; }
+        .sidebar-search-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 8px 10px;
+            border-radius: 9px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            color: var(--ink-3);
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: border-color 0.15s;
+        }
+        .sidebar-search-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+        .kbd {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.68rem;
+            padding: 1px 5px;
+            border-radius: 4px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface-2);
+            color: var(--ink-2);
+        }
+
+        .sidebar-nav { padding: 0 12px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 10px;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--ink-2);
+            transition: background 0.14s, color 0.14s;
+        }
+        .nav-item:hover { background: rgba(128,128,128,0.08); color: var(--ink); }
+        .nav-item.active {
+            background: var(--ink);
+            color: var(--surface);
+            font-weight: 600;
+        }
+
+        .sidebar-section-label {
+            padding: 16px 16px 6px;
+            font-size: 0.69rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--ink-3);
+        }
+        .sidebar-cats { flex: 1; overflow-y: auto; padding: 0 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+        .sb-cat-row {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 7px 8px;
+            border-radius: 8px;
+            background: transparent;
+            border: none;
+            color: var(--ink);
+            font-size: 0.82rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-align: left;
+        }
+        .sb-cat-row:hover { background: rgba(128,128,128,0.08); }
+        .sb-cat-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+        .cat-tile {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: #0f172a;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+        .cat-tile-lg { width: 32px; height: 32px; border-radius: 8px; font-size: 0.72rem; }
+        .tint-pdf { background: #fee2e2; }
+        .tint-ai { background: #dcfce7; }
+        .tint-dev { background: #dbeafe; }
+        .tint-design { background: #fce7f3; }
+        .tint-text { background: #fef3c7; }
+        .tint-seo { background: #e0e7ff; }
+
+        .sb-cat-sub { padding: 2px 6px 6px 34px; display: none; flex-direction: column; gap: 1px; }
+        .sb-cat-sub.open { display: flex; }
+        .sb-tool-link {
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-size: 0.77rem;
+            color: var(--ink-2);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .sb-tool-link:hover { background: var(--surface); color: var(--ink); }
+
+        .sidebar-footer {
+            padding: 12px 16px;
+            border-top: 1px solid var(--line);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.74rem;
+            color: var(--ink-3);
+        }
+        .sidebar-footer a:hover { color: var(--ink); text-decoration: underline; }
+
+        /* Main Workspace Column */
+        .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+        .top-bar {
+            height: 56px;
+            padding: 0 28px;
+            border-bottom: 1px solid var(--line);
+            background: color-mix(in srgb, var(--paper) 90%, transparent);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .top-bar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        .mobile-menu-btn {
+            display: none;
+            padding: 6px 10px;
+            border-radius: 7px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .top-status {
+            font-size: 0.78rem;
+            color: var(--ink-2);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .top-bar-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+        .local-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 99px;
+            background: var(--local-soft);
+            color: var(--local);
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        .local-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--local); }
+        .theme-btn {
+            padding: 6px 11px;
+            border-radius: 8px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.76rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .theme-btn:hover { border-color: var(--line-strong); }
+
+        /* Page Container */
+        .page-wrap { max-width: 1140px; width: 100%; margin: 0 auto; padding: 28px 28px 64px; }
+
+        /* Hero Grid */
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 28px;
+            align-items: start;
+            margin-bottom: 36px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 4px 10px;
+            border-radius: 99px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--ink-2);
+            margin-bottom: 14px;
+        }
+        h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(2.3rem, 5vw, 3.6rem);
+            font-size: clamp(1.95rem, 3.6vw, 2.75rem);
             font-weight: 700;
             line-height: 1.12;
             letter-spacing: -0.03em;
-            color: var(--text-primary);
-            margin-bottom: 14px;
+            margin-bottom: 12px;
         }
-        header p.hero-subhead {
-            font-size: clamp(1rem, 2vw, 1.15rem);
-            color: var(--text-secondary);
-            max-width: 620px;
-            margin: 0 auto 32px;
-            line-height: 1.55;
+        .hero-accent { color: var(--brand); }
+        .hero-sub {
+            font-size: 0.98rem;
+            color: var(--ink-2);
+            max-width: 52ch;
+            margin-bottom: 20px;
+        }
+        .hero-cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+        .btn-primary {
+            padding: 10px 16px;
+            border-radius: 9px;
+            background: var(--ink);
+            color: var(--surface);
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-primary:hover { opacity: 0.92; }
+        .btn-secondary {
+            padding: 10px 15px;
+            border-radius: 9px;
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid var(--line-strong);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-secondary:hover { background: var(--surface-2); }
+
+        /* Universal Drop Card */
+        .drop-card {
+            background: var(--surface);
+            border: 1.5px dashed var(--line-strong);
+            border-radius: 14px;
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-xs);
+            transition: border-color 0.16s, background 0.16s, box-shadow 0.16s;
+        }
+        .drop-card.dragover {
+            border-color: var(--brand);
+            background: var(--brand-soft);
+            box-shadow: var(--shadow-sm);
+        }
+        .drop-icon-tile {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: var(--surface-2);
+            border: 1px solid var(--line);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            transform: rotate(-4deg);
+        }
+        .drop-card h2 { font-size: 0.98rem; font-weight: 700; margin-bottom: 4px; }
+        .drop-card p { font-size: 0.78rem; color: var(--ink-3); margin-bottom: 14px; }
+        .drop-actions { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+        .drop-suggestions { margin-top: 14px; display: none; flex-wrap: wrap; justify-content: center; gap: 6px; }
+        .drop-suggestions.visible { display: flex; }
+        .drop-pill {
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 7px;
+            background: var(--brand-soft);
+            color: var(--brand);
+            border: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
         }
 
-        /* LIVE QUICKLAB SANDBOX */
-        .quicklab-container {
-            max-width: 860px;
-            margin: 0 auto 40px;
+        /* QuickLab Inline Workbench */
+        .quicklab-box {
             background: var(--surface);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: var(--shadow-sm);
             overflow: hidden;
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 30px rgba(226, 165, 58, 0.05);
-            text-align: left;
-            transition: border-color 0.25s ease;
+            margin-bottom: 36px;
         }
-        .quicklab-container:hover {
-            border-color: var(--rule-bright);
-        }
-        .quicklab-header {
-            background: #0d0d12;
-            border-bottom: 1px solid var(--rule);
+        .quicklab-top {
             padding: 10px 16px;
+            background: var(--surface-2);
+            border-bottom: 1px solid var(--line);
             display: flex;
-            justify-content: space-between;
-            align-items: center;
             flex-wrap: wrap;
-            gap: 12px;
-        }
-        .quicklab-controls {
-            display: flex;
             align-items: center;
-            gap: 8px;
+            justify-content: space-between;
+            gap: 10px;
         }
-        .dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            display: inline-block;
-        }
-        .dot.red { background: #ef4444; }
-        .dot.yellow { background: #f59e0b; }
-        .dot.green { background: #10b981; }
-        .quicklab-title {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.78rem;
-            color: var(--text-secondary);
-            margin-left: 6px;
-        }
-        .quicklab-tabs {
-            display: flex;
-            gap: 4px;
-            background: #14141a;
-            padding: 3px;
-            border-radius: 6px;
-            border: 1px solid var(--rule);
-        }
+        .quicklab-title { font-family: 'IBM Plex Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--ink-2); }
+        .quicklab-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
         .quicklab-tab {
+            padding: 5px 10px;
+            border-radius: 7px;
+            border: 1px solid transparent;
             background: transparent;
-            border: none;
-            color: var(--text-secondary);
-            font-family: 'IBM Plex Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            padding: 5px 12px;
-            border-radius: 4px;
+            color: var(--ink-2);
+            font-size: 0.76rem;
+            font-weight: 600;
             cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .quicklab-tab:hover {
-            color: var(--text-primary);
         }
         .quicklab-tab.active {
-            background: var(--surface-accent);
-            color: var(--signal);
-            font-weight: 600;
-            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
-        }
-
-        .quicklab-body {
-            padding: 16px;
+            background: var(--surface);
+            border-color: var(--line);
+            color: var(--ink);
+            box-shadow: var(--shadow-xs);
         }
         .quicklab-io {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 14px;
-            margin-bottom: 14px;
+            border-bottom: 1px solid var(--line);
         }
-        @media (max-width: 720px) {
-            .quicklab-io { grid-template-columns: 1fr; }
-        }
-        .quicklab-pane {
+        .quicklab-pane { padding: 14px 16px; display: flex; flex-direction: column; min-height: 175px; }
+        .quicklab-pane:first-child { border-right: 1px solid var(--line); }
+        .pane-bar {
             display: flex;
-            flex-direction: column;
-            background: var(--void);
-            border: 1px solid var(--rule);
-            border-radius: 6px;
-            overflow: hidden;
-        }
-        .quicklab-pane-header {
-            background: #0d0d12;
-            padding: 6px 12px;
-            display: flex;
-            justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid var(--rule);
+            justify-content: space-between;
+            margin-bottom: 8px;
             font-family: 'IBM Plex Mono', monospace;
             font-size: 0.7rem;
-            color: var(--text-secondary);
-            letter-spacing: 0.05em;
+            font-weight: 600;
+            color: var(--ink-3);
         }
-        .quicklab-btn-sm {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid var(--rule);
-            color: var(--text-secondary);
-            font-family: 'IBM Plex Sans', sans-serif;
+        .pane-btn {
+            padding: 2px 7px;
+            border-radius: 5px;
+            border: 1px solid var(--line);
+            background: var(--surface-2);
+            color: var(--ink-2);
             font-size: 0.7rem;
-            padding: 2px 8px;
-            border-radius: 3px;
             cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .quicklab-btn-sm:hover {
-            color: var(--text-primary);
-            border-color: var(--rule-bright);
         }
         .quicklab-pane textarea {
+            flex: 1;
             width: 100%;
-            height: 140px;
-            background: transparent;
             border: none;
-            color: var(--text-primary);
+            background: transparent;
+            color: var(--ink);
             font-family: 'IBM Plex Mono', monospace;
             font-size: 0.8rem;
-            line-height: 1.5;
-            padding: 12px;
             resize: none;
             outline: none;
+            line-height: 1.5;
         }
         .quicklab-code-output {
-            width: 100%;
-            height: 140px;
-            background: transparent;
-            color: #38bdf8;
+            flex: 1;
             font-family: 'IBM Plex Mono', monospace;
             font-size: 0.8rem;
-            line-height: 1.5;
-            padding: 12px;
-            overflow: auto;
+            color: var(--ink);
             white-space: pre-wrap;
-            word-break: break-all;
+            overflow: auto;
+            max-height: 165px;
+            line-height: 1.5;
         }
-
-        .quicklab-footer {
+        .quicklab-bottom {
+            padding: 10px 16px;
             display: flex;
-            justify-content: space-between;
+            flex-wrap: wrap;
             align-items: center;
-            flex-wrap: wrap;
-            gap: 12px;
-            padding-top: 6px;
+            justify-content: space-between;
+            gap: 10px;
+            background: var(--surface);
         }
-        .quicklab-actions {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
+        .quicklab-actions { display: flex; gap: 6px; flex-wrap: wrap; }
         .quicklab-action-btn {
-            background: var(--surface-accent);
-            border: 1px solid var(--rule-bright);
-            color: var(--text-primary);
-            font-family: 'IBM Plex Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            padding: 6px 14px;
-            border-radius: 4px;
+            padding: 6px 12px;
+            border-radius: 7px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.76rem;
+            font-weight: 600;
             cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .quicklab-action-btn:hover {
-            background: var(--signal-dim);
-            border-color: var(--signal-border);
-            color: var(--signal);
         }
         .quicklab-action-btn.primary {
-            background: var(--signal);
-            color: #000;
-            font-weight: 600;
-            border-color: var(--signal);
+            background: var(--brand);
+            border-color: var(--brand);
+            color: #fff;
         }
-        .quicklab-action-btn.primary:hover {
-            background: #f0be63;
-        }
-        .quicklab-status-wrap {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 0.78rem;
-        }
-        .quicklab-perf {
-            font-family: 'IBM Plex Mono', monospace;
-            color: var(--emerald-accent);
-            font-size: 0.74rem;
-        }
-        .quicklab-link {
-            color: var(--signal);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.2s ease;
-        }
-        .quicklab-link:hover {
-            color: #f0be63;
-            text-decoration: underline;
-        }
+        .quicklab-meta { display: flex; align-items: center; gap: 12px; font-size: 0.76rem; color: var(--ink-3); }
+        .quicklab-link { color: var(--brand); font-weight: 600; }
+        .quicklab-link:hover { text-decoration: underline; }
 
-        /* COMMAND SEARCH BAR */
-        .search-box-wrapper {
-            max-width: 680px;
-            margin: 0 auto 20px;
-            width: 100%;
-        }
-        .search-box {
-            position: relative;
+        /* Section Headings */
+        .sec-head {
             display: flex;
-            align-items: center;
-            background: var(--surface);
-            border: 1px solid var(--rule-bright);
-            border-radius: 8px;
-            padding: 10px 18px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-            transition: border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-        .search-box:focus-within {
-            border-color: var(--signal);
-            box-shadow: 0 0 0 1px var(--signal), 0 8px 30px var(--signal-glow);
-        }
-        .search-icon {
-            margin-right: 14px;
-            color: var(--signal);
-            flex-shrink: 0;
-        }
-        .search-box input {
-            flex: 1;
-            background: transparent;
-            border: none;
-            outline: none;
-            color: var(--text-primary);
-            font-family: 'IBM Plex Sans', sans-serif;
-            font-size: 1rem;
-            padding: 4px 0;
-        }
-        .search-box input::placeholder {
-            color: var(--text-secondary);
-            font-size: 0.92rem;
-        }
-        .search-shortcut {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--rule);
-            color: var(--text-secondary);
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            font-family: 'IBM Plex Mono', monospace;
-        }
-        .search-results-bar {
-            display: flex;
+            align-items: baseline;
             justify-content: space-between;
-            align-items: center;
-            max-width: 680px;
-            margin: 10px auto 0;
-            padding: 6px 14px;
-            background: rgba(226, 165, 58, 0.08);
-            border: 1px solid var(--signal-border);
-            border-radius: 6px;
-            font-size: 0.8rem;
-            color: var(--signal);
-        }
-        .clear-search-btn {
-            background: transparent;
-            border: none;
-            color: var(--text-primary);
-            cursor: pointer;
-            text-decoration: underline;
-            font-size: 0.78rem;
-        }
-
-        /* CATEGORY FILTER PILLS */
-        .category-pills-bar {
-            display: flex;
-            justify-content: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin: 20px auto 40px;
-            max-width: 860px;
-        }
-        .cat-pill {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            color: var(--text-secondary);
-            font-family: 'IBM Plex Sans', sans-serif;
-            font-size: 0.82rem;
-            font-weight: 500;
-            padding: 6px 14px;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .cat-pill:hover {
-            color: var(--text-primary);
-            border-color: var(--rule-bright);
-            background: var(--surface-hover);
-        }
-        .cat-pill.active {
-            background: var(--signal-dim);
-            border-color: var(--signal);
-            color: var(--signal);
-            font-weight: 600;
-        }
-        .pill-cnt {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.7rem;
-            opacity: 0.75;
-        }
-
-        /* ESSENTIAL SPOTLIGHT SHELF */
-        .spotlight-section {
-            margin-bottom: 48px;
-            text-align: left;
-        }
-        .spotlight-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            gap: 10px;
             margin-bottom: 14px;
+            flex-wrap: wrap;
         }
-        .spotlight-heading {
+        .sec-title {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 700;
-            color: var(--text-primary);
-            letter-spacing: -0.01em;
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            letter-spacing: -0.015em;
         }
-        .spotlight-heading::before {
-            content: '⚡';
-            font-size: 0.95rem;
-        }
-        .spotlight-hint {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.75rem;
-            color: var(--text-secondary);
-        }
-        .spotlight-grid {
+        .sec-note { font-size: 0.78rem; color: var(--ink-3); }
+
+        /* Chained Pipelines Row (Unique Differentiator vs Jellykit) */
+        .pipelines-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 14px;
+            gap: 12px;
+            margin-bottom: 36px;
         }
-        .spotlight-card {
+        .pipe-card {
             background: var(--surface);
-            border: 1px solid var(--rule);
-            border-top: 2px solid var(--signal);
-            border-radius: 8px;
-            padding: 18px;
-            text-decoration: none;
-            color: inherit;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: all 0.25s ease;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+            gap: 10px;
         }
-        .spotlight-card:hover {
+        .pipe-card:hover {
             transform: translateY(-2px);
-            background: var(--surface-hover);
-            border-color: var(--signal-border);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 15px rgba(226, 165, 58, 0.1);
+            border-color: var(--line-strong);
+            box-shadow: var(--shadow-lift);
         }
-        .spotlight-title-row {
+        .pipe-steps {
             display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 6px;
-        }
-        .spotlight-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.98rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-        .spotlight-desc {
-            font-size: 0.82rem;
-            color: var(--text-secondary);
-            line-height: 1.45;
-            margin-bottom: 12px;
-        }
-        .spotlight-footer {
-            display: flex;
-            justify-content: space-between;
             align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
             font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.72rem;
-            color: var(--signal);
+            font-size: 0.71rem;
+            color: var(--brand);
+            font-weight: 600;
         }
+        .pipe-title { font-size: 0.9rem; font-weight: 700; }
+        .pipe-desc { font-size: 0.78rem; color: var(--ink-2); }
 
-        /* Empty Search Results Notice */
-        #noResults {
-            display: none;
-            text-align: center;
-            padding: 60px 20px;
-            color: var(--text-secondary);
+        /* Category Summary Grid (Links to Real Category Hub Pages!) */
+        .cat-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+            gap: 12px;
+            margin-bottom: 36px;
         }
-        #noResults h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.25rem;
-            color: var(--text-primary);
-            margin-bottom: 8px;
-        }
-
-        /* CATEGORY SECTIONS */
-        .category-section {
-            margin-top: 48px;
-            text-align: left;
-        }
-        .category-header {
+        .cat-hub-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px;
             display: flex;
+            flex-direction: column;
             justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 16px;
-            border-bottom: 1px solid var(--rule);
-            padding-bottom: 8px;
+            gap: 14px;
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
         }
-        .category-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(1.2rem, 3vw, 1.35rem);
-            font-weight: 700;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
+        .cat-hub-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--line-strong);
+            box-shadow: var(--shadow-lift);
         }
-        .category-count {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--text-secondary);
+        .cat-hub-top { display: flex; align-items: center; justify-content: space-between; }
+        .cat-hub-count { font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; font-weight: 700; color: var(--ink-2); }
+        .cat-hub-name { font-size: 0.88rem; font-weight: 700; }
+        .cat-hub-sub { font-size: 0.74rem; color: var(--ink-3); }
+
+        /* Search & Filter Toolbar */
+        .directory-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+        .search-inline {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: 9px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            width: 310px;
+            max-width: 100%;
+        }
+        .search-inline input {
+            border: none;
+            background: transparent;
+            color: var(--ink);
+            font-size: 0.84rem;
+            width: 100%;
+            outline: none;
+        }
+        .cat-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+        .cat-pill {
+            padding: 6px 12px;
+            border-radius: 99px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: var(--ink-2);
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.14s;
+        }
+        .cat-pill:hover { border-color: var(--line-strong); color: var(--ink); }
+        .cat-pill.active {
+            background: var(--ink);
+            color: var(--surface);
+            border-color: var(--ink);
         }
 
-        /* TOOL CARDS GRID */
+        /* Pinned / Recent Strip */
+        .your-tools-bar {
+            display: none;
+            margin-bottom: 24px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+        }
+        .your-tools-bar.visible { display: block; }
+        .your-tools-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+        .your-tool-chip {
+            padding: 4px 10px;
+            border-radius: 7px;
+            background: var(--surface-2);
+            border: 1px solid var(--line);
+            font-size: 0.78rem;
+            font-weight: 500;
+        }
+        .your-tool-chip:hover { border-color: var(--brand); color: var(--brand); }
+
+        /* Tool Cards Grid */
+        .category-section { margin-bottom: 36px; }
         .tools-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-            gap: 14px;
+            grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+            gap: 12px;
         }
         .tool-card {
             background: var(--surface);
-            border: 1px solid var(--rule);
-            border-left: 2px solid transparent;
-            border-radius: 8px;
-            padding: 18px 20px;
-            text-decoration: none;
-            color: inherit;
-            transition: all 0.2s ease;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 16px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            position: relative;
+            gap: 8px;
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
         }
         .tool-card:hover {
-            border-left-color: var(--signal);
-            border-color: var(--rule-bright);
-            background: var(--surface-hover);
-            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+            transform: translateY(-2px);
+            border-color: var(--line-strong);
+            box-shadow: var(--shadow-lift);
         }
-        .tool-card-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 6px;
-        }
-        .tool-cat-tag {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.65rem;
-            color: var(--text-secondary);
-            letter-spacing: 0.05em;
-        }
-        .tool-card:hover .tool-cat-tag {
-            color: var(--signal);
-        }
-        .tool-card h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.02rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 6px;
-            letter-spacing: -0.01em;
-        }
-        .tool-card p {
-            font-size: 0.84rem;
-            color: var(--text-secondary);
-            line-height: 1.48;
-            margin-bottom: 12px;
-        }
-        .tool-card-bottom {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 8px;
-            border-top: 1px solid rgba(255, 255, 255, 0.03);
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.7rem;
-            color: var(--text-tertiary);
-        }
-        .tool-card:hover .tool-card-bottom {
-            color: var(--signal);
-        }
-
-        /* RECOMMENDED DEVELOPER STACK */
-        .affiliate-section {
-            margin-top: 64px;
-            margin-bottom: 24px;
-            text-align: left;
-        }
-        .affiliate-header {
-            margin-bottom: 14px;
-        }
-        .affiliate-heading {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            letter-spacing: -0.01em;
-        }
-        .affiliate-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 14px;
-        }
-        .affiliate-card {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 18px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: all 0.2s ease;
-            text-decoration: none;
-            position: relative;
-        }
-        .affiliate-card:hover {
-            border-color: var(--signal-border);
-            background: var(--surface-hover);
-        }
-        .affiliate-card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-        }
-        .affiliate-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-        .affiliate-badge {
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            color: var(--signal);
-            font-size: 0.72rem;
-            font-weight: 600;
-            padding: 2px 8px;
-            border-radius: 4px;
-            letter-spacing: 0;
-        }
-        .affiliate-desc {
-            color: var(--text-secondary);
-            font-size: 0.84rem;
-            line-height: 1.5;
-            margin-bottom: 14px;
-        }
-        .affiliate-cta {
-            display: inline-flex;
-            align-items: center;
-            color: var(--signal);
-            font-size: 0.85rem;
-            font-weight: 600;
-            transition: color 0.2s ease;
-        }
-        .affiliate-card:hover .affiliate-cta {
-            color: #f0be63;
-        }
-        .affiliate-disclosure {
-            font-size: 0.72rem;
-            color: var(--text-tertiary);
-            margin-top: 10px;
-            line-height: 1.4;
-        }
-
-        /* Footer */
-        footer {
-            margin-top: 72px;
-            padding: 40px 0;
-            border-top: 1px solid var(--rule);
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-        }
-        .footer-brand {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 6px;
-        }
-        footer a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-        footer a:hover {
-            color: var(--signal);
-            text-decoration: none;
-        }
-
-        @media (max-width: 640px) {
-            .site-nav { padding: 8px 14px; }
-            .nav-links { gap: 12px; }
-            .nav-cta-btn { display: none; }
-            .container { padding: 16px 12px 60px; }
-            .tool-card { padding: 16px; }
-            .search-shortcut { display: none; }
-            .quicklab-header { flex-direction: column; align-items: flex-start; }
-            .quicklab-tabs { width: 100%; justify-content: space-between; }
-            .quicklab-tab { padding: 5px 8px; font-size: 0.74rem; }
-        }
-
-        /* Universal Quick File Drop Box */
-        .universal-drop {
-            max-width: 860px;
-            margin: 0 auto 28px;
-            background: rgba(17, 17, 22, 0.85);
-            border: 1.5px dashed var(--rule-bright);
-            border-radius: 8px;
-            padding: 16px 20px;
-            text-align: center;
-            cursor: pointer;
-            transition: border-color 0.2s ease, background 0.2s ease;
-        }
-        .universal-drop:hover, .universal-drop.dragover {
-            border-color: var(--signal);
-            background: rgba(226, 165, 58, 0.06);
-        }
-        .universal-drop-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 4px;
-        }
-        .universal-drop-sub {
-            font-size: 0.78rem;
-            color: var(--text-secondary);
-        }
-        .drop-suggestions {
-            display: none;
-            margin-top: 12px;
-            padding-top: 12px;
-            border-top: 1px solid var(--rule);
-            justify-content: center;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-        .drop-suggestions.visible { display: flex; }
-        .drop-file-badge {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.74rem;
-            color: var(--emerald-accent);
-            margin-right: 4px;
-        }
-        .drop-tool-pill {
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            color: var(--signal);
-            padding: 5px 12px;
-            border-radius: 4px;
-            font-size: 0.78rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.15s ease;
-        }
-        .drop-tool-pill:hover {
-            background: var(--signal);
-            color: #08080a;
-        }
-
-        /* Common Tasks Quick Bar */
-        .common-tasks-bar {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            max-width: 860px;
-            margin: 0 auto 22px;
-        }
-        .common-tasks-label {
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.72rem;
-            color: var(--text-tertiary);
-            margin-right: 4px;
-        }
-        .task-chip {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--rule);
-            color: var(--text-secondary);
-            font-size: 0.75rem;
-            padding: 4px 10px;
-            border-radius: 4px;
-            cursor: pointer;
-            transition: all 0.15s ease;
-        }
-        .task-chip:hover {
-            border-color: var(--signal-border);
-            color: var(--signal);
-            background: var(--signal-dim);
-        }
-
-        /* Your Tools (Pinned & Recent Shelf) */
-        .your-tools-section {
-            display: none;
-            margin-bottom: 40px;
-            text-align: left;
-            background: rgba(17, 17, 22, 0.7);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 18px 20px;
-        }
-        .your-tools-section.visible { display: block; }
-        .your-tools-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-        }
-        .your-tools-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-        .your-tools-clear {
-            background: transparent;
-            border: none;
-            color: var(--text-tertiary);
-            font-size: 0.75rem;
-            cursor: pointer;
-        }
-        .your-tools-clear:hover { color: var(--signal); }
-        .your-tools-list {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        .your-tool-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--surface);
-            border: 1px solid var(--rule-bright);
-            border-radius: 6px;
-            padding: 7px 12px;
-            color: var(--text-primary);
-            text-decoration: none;
-            font-size: 0.82rem;
-            font-weight: 500;
-            transition: border-color 0.2s;
-        }
-        .your-tool-chip:hover {
-            border-color: var(--signal);
-            color: var(--signal);
-        }
-        .your-tool-chip.pinned { border-left: 2px solid var(--signal); }
-
-        /* Pin Toggle inside Tool Cards */
+        .tool-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+        .tool-cat-tag { font-size: 0.7rem; font-weight: 600; color: var(--ink-3); }
         .pin-btn {
-            background: transparent;
+            background: none;
             border: none;
-            color: var(--text-tertiary);
+            color: var(--ink-3);
             cursor: pointer;
             font-size: 0.9rem;
-            line-height: 1;
-            padding: 2px 4px;
-            border-radius: 4px;
-            transition: color 0.15s;
+            padding: 2px;
         }
-        .pin-btn:hover, .pin-btn.pinned { color: var(--signal); }
+        .pin-btn.pinned, .pin-btn:hover { color: var(--warm); }
+        .tool-card h3 { font-size: 0.92rem; font-weight: 700; line-height: 1.3; }
+        .tool-card p { font-size: 0.8rem; color: var(--ink-2); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+        /* Recommended Stack (Clean Cards) */
+        .affiliate-section { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); }
+        .affiliate-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+        .affiliate-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 11px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .affiliate-card:hover { border-color: var(--line-strong); }
+        .affiliate-card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .affiliate-title { font-size: 0.88rem; font-weight: 700; }
+        .affiliate-badge { font-size: 0.7rem; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand); }
+        .affiliate-desc { font-size: 0.78rem; color: var(--ink-2); }
+        .affiliate-cta { font-size: 0.76rem; font-weight: 600; color: var(--brand); margin-top: auto; }
+        .affiliate-disclosure { font-size: 0.72rem; color: var(--ink-3); margin-top: 10px; }
+
+        /* Ctrl+K Command Palette Modal */
+        .cmd-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(4px);
+            z-index: 90;
+            display: none;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 12vh 16px 16px;
+        }
+        .cmd-overlay.open { display: flex; }
+        .cmd-box {
+            width: 100%;
+            max-width: 560px;
+            background: var(--surface);
+            border: 1px solid var(--line-strong);
+            border-radius: 14px;
+            box-shadow: var(--shadow-lift);
+            overflow: hidden;
+        }
+        .cmd-input-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--line);
+        }
+        .cmd-input-row input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            color: var(--ink);
+            font-size: 0.92rem;
+            outline: none;
+        }
+        .cmd-results { max-height: 360px; overflow-y: auto; padding: 6px; }
+        .cmd-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 12px;
+            border-radius: 8px;
+            font-size: 0.84rem;
+            cursor: pointer;
+        }
+        .cmd-item:hover, .cmd-item.selected { background: var(--surface-2); }
+        .cmd-item-cat { font-size: 0.72rem; color: var(--ink-3); font-family: 'IBM Plex Mono', monospace; }
+
+        #noResults {
+            display: none;
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            color: var(--ink-2);
+        }
+
+        @media (max-width: 960px) {
+            .sidebar {
+                position: fixed;
+                left: 0; top: 0; bottom: 0;
+                transform: translateX(-100%);
+                transition: transform 0.2s ease;
+            }
+            .sidebar.open { transform: translateX(0); box-shadow: var(--shadow-lift); }
+            .mobile-menu-btn { display: inline-flex; }
+            .hero-grid { grid-template-columns: 1fr; }
+            .quicklab-io { grid-template-columns: 1fr; }
+            .quicklab-pane:first-child { border-right: none; border-bottom: 1px solid var(--line); }
+        }
+        @media (max-width: 640px) {
+            .top-bar { padding: 0 14px; }
+            .page-wrap { padding: 18px 14px 48px; }
+            .local-pill { display: none; }
+        }
     </style>
 </head>
 <body>
-
-    <!-- Slim Angular Tech Navbar -->
-    <div class="nav-wrapper">
-        <nav class="site-nav">
-            <a href="/" class="nav-brand-wrap">
-                <span class="nav-logo-badge">⚡</span>
-                <span class="nav-brand">{{ site_name|lower }}</span>
-            </a>
-            <div class="nav-links">
-                <a href="#pdf-tools" class="nav-link">PDF</a>
-                <a href="#ai-utilities" class="nav-link">AI</a>
-                <a href="#developer-tools" class="nav-link">Developer</a>
-                <a href="#design-tools" class="nav-link">Design</a>
-                <a href="#text-tools" class="nav-link">Text</a>
-                <a href="#seo-tools" class="nav-link">SEO</a>
+    <div class="app-shell">
+        <!-- Collapsible Left Sidebar -->
+        <aside id="appSidebar" class="sidebar">
+            <div class="sidebar-head">
+                <a href="/" class="brand-lockup">
+                    <span class="brand-bolt">
+                        <svg viewBox="0 0 100 100" width="18" height="18"><path d="M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z" fill="#ffdd00" stroke="#f59e0b" stroke-width="2"/></svg>
+                    </span>
+                    <span>{{ site_name|lower }}</span>
+                </a>
+                <span class="count-pill">{{ total_tools }}</span>
             </div>
-            <a href="#quicklab" class="nav-cta-btn">QuickLab Sandbox</a>
-        </nav>
-    </div>
 
-    <div class="container">
-        <header>
-            <div class="lab-status-badge">
-                <span class="pulse-dot"></span>
-                <span>{{ total_tools }} In-Browser Utilities Active &bull; Zero Server Latency</span>
+            <div class="sidebar-search-wrap">
+                <button type="button" class="sidebar-search-btn" onclick="openCmdPalette()">
+                    <span>Search {{ total_tools }} tools...</span>
+                    <span class="kbd">Ctrl K</span>
+                </button>
             </div>
-            <h1>Everything You Need. Right in Your Browser.</h1>
-            <p class="hero-subhead">Fast PDF, image, developer, and AI utilities running 100% locally in browser memory. Zero uploads, zero logins, zero watermarks.</p>
-            
-            <!-- LIVE QUICKLAB SANDBOX -->
-            <section id="quicklab" class="quicklab-container">
-                <div class="quicklab-header">
-                    <div class="quicklab-controls">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                        <span class="quicklab-title" id="quickLabModeTitle">aitoolsuite://sandbox &bull; JSON Beautifier</span>
-                    </div>
-                    <div class="quicklab-tabs">
-                        <button class="quicklab-tab active" id="tab-json" onclick="setLabTab('json')">JSON</button>
-                        <button class="quicklab-tab" id="tab-base64" onclick="setLabTab('base64')">Base64</button>
-                        <button class="quicklab-tab" id="tab-hash" onclick="setLabTab('hash')">SHA-256</button>
-                        <button class="quicklab-tab" id="tab-case" onclick="setLabTab('case')">Case Shift</button>
+
+            <nav class="sidebar-nav">
+                <a href="/" class="nav-item active">
+                    <span>Home</span>
+                    <span class="mono" style="font-size:0.7rem; opacity:0.8;">Overview</span>
+                </a>
+                <a href="#quicklab" class="nav-item">
+                    <span>QuickLab Sandbox</span>
+                    <span class="mono" style="font-size:0.7rem;">Live</span>
+                </a>
+                <a href="#pipelines" class="nav-item">
+                    <span>Chained Workflows</span>
+                    <span class="mono" style="font-size:0.7rem;">Multi</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-section-label">Categories</div>
+            <div class="sidebar-cats">
+                {% for category in categories %}
+                <div>
+                    <button type="button" class="sb-cat-row" onclick="toggleSidebarCat('{{ category.slug }}')">
+                        <span class="sb-cat-left">
+                            <span class="cat-tile {% if 'pdf' in category.slug %}tint-pdf{% elif 'ai' in category.slug %}tint-ai{% elif 'developer' in category.slug %}tint-dev{% elif 'design' in category.slug %}tint-design{% elif 'text' in category.slug %}tint-text{% else %}tint-seo{% endif %}">
+                                {{ category.icon }}
+                            </span>
+                            <span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">{{ category.name }}</span>
+                        </span>
+                        <span class="mono" style="font-size:0.72rem; color:var(--ink-3);">{{ category.tools|length }}</span>
+                    </button>
+                    <div id="sb-sub-{{ category.slug }}" class="sb-cat-sub">
+                        {% for tool in category.tools[:6] %}
+                        <a href="/{{ tool.slug }}.html" class="sb-tool-link">{{ tool.name }}</a>
+                        {% endfor %}
+                        <a href="/{{ category.slug }}.html" class="sb-tool-link" style="color:var(--brand); font-weight:600;">All {{ category.tools|length }} &rarr;</a>
                     </div>
                 </div>
-                <div class="quicklab-body">
+                {% endfor %}
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="/about.html">About</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <div class="main-col">
+            <div class="top-bar">
+                <div class="top-bar-left">
+                    <button type="button" class="mobile-menu-btn" onclick="document.getElementById('appSidebar').classList.toggle('open')">Menu</button>
+                    <div class="top-status">
+                        <strong>Workspace</strong> &middot; {{ total_tools }} browser-native utilities
+                    </div>
+                </div>
+                <div class="top-bar-right">
+                    <span class="local-pill"><span class="local-dot"></span> Local &middot; No uploads</span>
+                    <button type="button" id="themeToggleBtn" class="theme-btn" onclick="toggleSiteTheme()">Dark mode</button>
+                </div>
+            </div>
+
+            <div class="page-wrap">
+                <!-- Asymmetric Hero + Universal File Drop -->
+                <section class="hero-grid">
+                    <div>
+                        <div class="hero-badge">
+                            <span class="local-dot"></span>
+                            <span>{{ total_tools }} tools executing locally in browser memory</span>
+                        </div>
+                        <h1>Developer &amp; AI tools built for <span class="hero-accent">real speed.</span></h1>
+                        <p class="hero-sub">Format JSON, merge PDFs, strip image EXIF metadata, estimate LLM token costs, and chain tools in split-screen mode. Zero accounts, zero ads, and nothing ever leaves your device.</p>
+                        <div class="hero-cta-row">
+                            <a href="#directory" class="btn-primary">Browse {{ total_tools }} tools</a>
+                            <a href="#quicklab" class="btn-secondary">Open QuickLab</a>
+                            <a href="/json-formatter.html?split=1" class="btn-secondary">Split-Screen Mode</a>
+                        </div>
+                    </div>
+
+                    <div id="universalDrop" class="drop-card" onclick="document.getElementById('universalFileIn').click()">
+                        <input type="file" id="universalFileIn" style="display:none;" onchange="handleUniversalFile(this.files[0])">
+                        <div class="drop-icon-tile">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </div>
+                        <h2>Drop any file or paste text</h2>
+                        <p>PDF, PNG, JPG, SVG, JSON, CSV, or Markdown &mdash; auto-routes locally.</p>
+                        <div class="drop-actions" onclick="event.stopPropagation()">
+                            <button type="button" class="btn-primary" style="padding:7px 13px; font-size:0.78rem;" onclick="document.getElementById('universalFileIn').click()">Choose file</button>
+                            <button type="button" class="btn-secondary" style="padding:7px 13px; font-size:0.78rem;" onclick="openCmdPalette()">Search <span class="kbd">Ctrl K</span></button>
+                        </div>
+                        <div id="dropSuggestions" class="drop-suggestions" onclick="event.stopPropagation()"></div>
+                    </div>
+                </section>
+
+                <!-- QuickLab Instant Sandbox -->
+                <section id="quicklab" class="quicklab-box">
+                    <div class="quicklab-top">
+                        <span class="quicklab-title" id="quickLabModeTitle">aitoolsuite://sandbox &bull; JSON Beautifier</span>
+                        <div class="quicklab-tabs">
+                            <button type="button" class="quicklab-tab active" id="tab-json" onclick="setLabTab('json')">JSON</button>
+                            <button type="button" class="quicklab-tab" id="tab-base64" onclick="setLabTab('base64')">Base64</button>
+                            <button type="button" class="quicklab-tab" id="tab-hash" onclick="setLabTab('hash')">SHA-256</button>
+                            <button type="button" class="quicklab-tab" id="tab-case" onclick="setLabTab('case')">Case Shift</button>
+                        </div>
+                    </div>
                     <div class="quicklab-io">
                         <div class="quicklab-pane">
-                            <div class="quicklab-pane-header">
-                                <span id="quickLabInLabel">INPUT (EDITABLE)</span>
-                                <div>
-                                    <button class="quicklab-btn-sm" onclick="loadLabSample()">Sample</button>
-                                    <button class="quicklab-btn-sm" onclick="clearLabInput()">Clear</button>
+                            <div class="pane-bar">
+                                <span>INPUT (EDITABLE)</span>
+                                <div style="display:flex; gap:4px;">
+                                    <button type="button" class="pane-btn" onclick="loadLabSample()">Sample</button>
+                                    <button type="button" class="pane-btn" onclick="clearLabInput()">Clear</button>
                                 </div>
                             </div>
                             <textarea id="quickLabInput" spellcheck="false" placeholder="Type or paste input here..."></textarea>
                         </div>
                         <div class="quicklab-pane">
-                            <div class="quicklab-pane-header">
-                                <span id="quickLabOutLabel">OUTPUT (LIVE)</span>
-                                <button class="quicklab-btn-sm" id="quickLabCopyBtn" onclick="copyLabOutput()">Copy Output</button>
+                            <div class="pane-bar">
+                                <span>OUTPUT (LIVE)</span>
+                                <button type="button" class="pane-btn" id="quickLabCopyBtn" onclick="copyLabOutput()">Copy</button>
                             </div>
                             <pre id="quickLabOutput" class="quicklab-code-output"></pre>
                         </div>
                     </div>
-                    <div class="quicklab-footer">
-                        <div class="quicklab-actions" id="quickLabActions">
-                            <!-- Populated dynamically via JS -->
-                        </div>
-                        <div class="quicklab-status-wrap">
-                            <span id="quickLabStatus" class="quicklab-perf">⚡ 0.1ms client-side</span>
+                    <div class="quicklab-bottom">
+                        <div class="quicklab-actions" id="quickLabActions"></div>
+                        <div class="quicklab-meta">
+                            <span id="quickLabStatus" class="mono">0.1ms client-side</span>
                             <a id="quickLabFullLink" href="/json-formatter.html" class="quicklab-link">Open Full Tool &rarr;</a>
                         </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <!-- Universal Quick File Drop Box -->
-            <div id="universalDrop" class="universal-drop" onclick="document.getElementById('universalFileIn').click()">
-                <input type="file" id="universalFileIn" style="display:none;" onchange="handleUniversalFile(this.files[0])">
-                <div class="universal-drop-title">Drop any file here (PDF, PNG/JPG, JSON, CSV, Markdown)</div>
-                <div class="universal-drop-sub">Instant client-side detection &mdash; suggests matching tools without uploading anything</div>
-                <div id="dropSuggestions" class="drop-suggestions" onclick="event.stopPropagation()"></div>
-            </div>
+                <!-- Multi-Step Developer Workflows (Differentiator) -->
+                <section id="pipelines">
+                    <div class="sec-head">
+                        <h2 class="sec-title">Split-Screen &amp; Chained Workflows</h2>
+                        <span class="sec-note">Run two tools side-by-side in one tab</span>
+                    </div>
+                    <div class="pipelines-grid">
+                        <a href="/json-formatter.html?split=json-to-typescript-generator" class="pipe-card">
+                            <div class="pipe-steps"><span>JSON</span> &rarr; <span>TypeScript</span></div>
+                            <div>
+                                <div class="pipe-title">API Payload to TS Types</div>
+                                <div class="pipe-desc">Format API JSON on the left and generate TypeScript interfaces on the right.</div>
+                            </div>
+                        </a>
+                        <a href="/image-compressor-online.html?split=exif-privacy-stripper" class="pipe-card">
+                            <div class="pipe-steps"><span>Compress</span> &rarr; <span>Strip EXIF</span></div>
+                            <div>
+                                <div class="pipe-title">Production Image Prep</div>
+                                <div class="pipe-desc">Shrink PNG/WebP weight while scrubbing GPS &amp; camera serial metadata.</div>
+                            </div>
+                        </a>
+                        <a href="/ai-prompt-token-estimator.html?split=ai-prompt-cost-calculator" class="pipe-card">
+                            <div class="pipe-steps"><span>Tokens</span> &rarr; <span>Model Cost</span></div>
+                            <div>
+                                <div class="pipe-title">LLM Context &amp; Pricing Check</div>
+                                <div class="pipe-desc">Measure token count alongside GPT, Claude &amp; Gemini API cost projections.</div>
+                            </div>
+                        </a>
+                        <a href="/pdf-merger-online.html?split=pdf-watermark-and-page-numbers" class="pipe-card">
+                            <div class="pipe-steps"><span>Merge PDF</span> &rarr; <span>Watermark</span></div>
+                            <div>
+                                <div class="pipe-title">Document Packaging</div>
+                                <div class="pipe-desc">Combine documents and stamp page numbers or watermarks locally.</div>
+                            </div>
+                        </a>
+                    </div>
+                </section>
 
-            <!-- Command Search Bar -->
-            <div class="search-box-wrapper">
-                <div class="search-box">
-                    <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="11" cy="11" r="8"></circle>
-                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    </svg>
-                    <input type="text" id="toolSearch" placeholder="Search {{ total_tools }} tools or tasks (e.g. 'shrink pdf', 'jwt', 'compress')..." autocomplete="off" oninput="filterTools()">
-                    <span class="search-shortcut">/</span>
-                </div>
-                <div id="searchResultsBar" class="search-results-bar" style="display:none;">
-                    <span id="resultsCountText">Showing tools</span>
-                    <button onclick="clearSearch()" class="clear-search-btn">Reset filter</button>
-                </div>
-            </div>
+                <!-- Category Hubs Overview (Exact Quantities + Static Hub Links) -->
+                <section>
+                    <div class="sec-head">
+                        <h2 class="sec-title">Browse {{ total_tools }} Tools by Category</h2>
+                        <span class="sec-note">Click any category for its dedicated directory</span>
+                    </div>
+                    <div class="cat-summary-grid">
+                        {% for category in categories %}
+                        <a href="/{{ category.slug }}.html" class="cat-hub-card">
+                            <div class="cat-hub-top">
+                                <span class="cat-tile cat-tile-lg {% if 'pdf' in category.slug %}tint-pdf{% elif 'ai' in category.slug %}tint-ai{% elif 'developer' in category.slug %}tint-dev{% elif 'design' in category.slug %}tint-design{% elif 'text' in category.slug %}tint-text{% else %}tint-seo{% endif %}">
+                                    {{ category.icon }}
+                                </span>
+                                <span class="cat-hub-count">{{ category.tools|length }}</span>
+                            </div>
+                            <div>
+                                <div class="cat-hub-name">{{ category.name }}</div>
+                                <div class="cat-hub-sub">{{ category.tools|length }} browser tools</div>
+                            </div>
+                        </a>
+                        {% endfor %}
+                    </div>
+                </section>
 
-            <!-- Common Tasks Plain-English Shortcuts -->
-            <div class="common-tasks-bar">
-                <span class="common-tasks-label">Common tasks:</span>
-                <button class="task-chip" onclick="quickTaskSearch('compress image')">Shrink an image</button>
-                <button class="task-chip" onclick="quickTaskSearch('merge pdf')">Merge PDFs</button>
-                <button class="task-chip" onclick="quickTaskSearch('split pdf')">Extract PDF pages</button>
-                <button class="task-chip" onclick="quickTaskSearch('json')">Format JSON</button>
-                <button class="task-chip" onclick="quickTaskSearch('jwt')">Decode JWT</button>
-                <button class="task-chip" onclick="quickTaskSearch('token')">Count AI tokens</button>
-                <button class="task-chip" onclick="quickTaskSearch('robots')">Block AI bots</button>
-            </div>
+                <!-- Pinned & Recent Tools -->
+                <section id="yourToolsSection" class="your-tools-bar">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="font-size:0.82rem;">Pinned &amp; Recent Tools</strong>
+                        <button type="button" onclick="clearRecentTools()" style="background:none;border:none;color:var(--ink-3);font-size:0.74rem;cursor:pointer;">Clear recent</button>
+                    </div>
+                    <div id="yourToolsList" class="your-tools-list"></div>
+                </section>
 
-            <!-- Category Filter Pills -->
-            <div class="category-pills-bar">
-                <button class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All <span class="pill-cnt">{{ total_tools }}</span></button>
-                {% for category in categories %}
-                <button class="cat-pill" id="pill-{{ category.slug }}" onclick="filterByCategory('{{ category.slug }}')">{{ category.name }} <span class="pill-cnt">{{ category.tools|length }}</span></button>
-                {% endfor %}
-            </div>
-        </header>
+                <!-- Full Searchable Directory -->
+                <section id="directory">
+                    <div class="directory-toolbar">
+                        <div class="search-inline">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--ink-3);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                            <input type="text" id="toolSearch" placeholder="Filter {{ total_tools }} tools..." autocomplete="off" oninput="filterTools()">
+                        </div>
+                        <div class="cat-pills">
+                            <button type="button" class="cat-pill active" id="pill-all" onclick="filterByCategory('all')">All ({{ total_tools }})</button>
+                            {% for category in categories %}
+                            <button type="button" class="cat-pill" id="pill-{{ category.slug }}" onclick="filterByCategory('{{ category.slug }}')">{{ category.name }} ({{ category.tools|length }})</button>
+                            {% endfor %}
+                        </div>
+                    </div>
 
-        <!-- YOUR TOOLS: PINNED & RECENT SHELF (localStorage) -->
-        <section id="yourToolsSection" class="your-tools-section">
-            <div class="your-tools-header">
-                <h2 class="your-tools-title">Your Tools (Pinned &amp; Recent)</h2>
-                <button class="your-tools-clear" onclick="clearRecentTools()">Clear recent</button>
-            </div>
-            <div id="yourToolsList" class="your-tools-list"></div>
-        </section>
+                    <div id="searchResultsBar" style="display:none; justify-content:space-between; align-items:center; margin-bottom:14px; font-size:0.82rem; color:var(--ink-2);">
+                        <span id="resultsCountText"></span>
+                        <button type="button" onclick="clearSearch()" style="background:none;border:none;color:var(--brand);font-weight:600;cursor:pointer;">Reset filter</button>
+                    </div>
 
-        <!-- ESSENTIAL SPOTLIGHT SHELF -->
-        <section class="spotlight-section">
-            <div class="spotlight-header">
-                <h2 class="spotlight-heading">Most Used Utilities</h2>
-                <span class="spotlight-hint">100% Client-Side</span>
-            </div>
-            <div class="spotlight-grid">
-                <a href="/pdf-merger-online.html" class="spotlight-card" onclick="recordToolVisit('pdf-merger-online','Merge PDF Files Online','PDF Tools')">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">Merge PDF Files Online</span>
+                    <div id="noResults">
+                        <h3>No matching utilities found</h3>
+                        <p style="font-size:0.85rem; margin-top:4px;">Try searching for <i>pdf, compress image, json, base64, markdown, token, or regex</i>.</p>
                     </div>
-                    <p class="spotlight-desc">Combine and reorder multiple PDF documents locally in your browser with zero uploads.</p>
-                    <div class="spotlight-footer">
-                        <span>📄 PDF ENGINE</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-                <a href="/image-compressor-online.html" class="spotlight-card" onclick="recordToolVisit('image-compressor-online','Image Compressor & Size Reducer','Design Tools')">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">Image Compressor &amp; Reducer</span>
-                    </div>
-                    <p class="spotlight-desc">Shrink PNG, JPG, and WebP file sizes privately in browser memory using HTML5 Canvas.</p>
-                    <div class="spotlight-footer">
-                        <span>🖼️ ZERO UPLOAD</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-                <a href="/json-formatter.html" class="spotlight-card" onclick="recordToolVisit('json-formatter','JSON Formatter & Validator','Developer Tools')">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">JSON Formatter &amp; Validator</span>
-                    </div>
-                    <p class="spotlight-desc">Format, minify, and inspect JSON payloads with real-time error pinpoints.</p>
-                    <div class="spotlight-footer">
-                        <span>⚡ INSTANT V8</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-                <a href="/ai-prompt-token-estimator.html" class="spotlight-card" onclick="recordToolVisit('ai-prompt-token-estimator','AI Prompt Token Estimator','AI Utilities')">
-                    <div class="spotlight-title-row">
-                        <span class="spotlight-title">AI Prompt Token Estimator</span>
-                    </div>
-                    <p class="spotlight-desc">Calculate tokens and cost projections across GPT-4o, Claude 3.5, and Gemini.</p>
-                    <div class="spotlight-footer">
-                        <span>🤖 LLM TOOLS</span>
-                        <span>RUN TOOL &rarr;</span>
-                    </div>
-                </a>
-            </div>
-        </section>
 
-        <!-- No Results Fallback -->
-        <div id="noResults">
-            <h3>No matching utilities found</h3>
-            <p>Try searching for terms like <i>pdf, compress image, json, base64, markdown, token, or regex</i>.</p>
+                    {% for category in categories %}
+                    <section id="{{ category.slug }}" class="category-section">
+                        <div class="sec-head">
+                            <h2 class="sec-title">{{ category.name }}</h2>
+                            <a href="/{{ category.slug }}.html" class="sec-note" style="color:var(--brand); font-weight:600;">{{ category.tools|length }} tools &rarr;</a>
+                        </div>
+                        <div class="tools-grid">
+                            {% for tool in category.tools %}
+                            <a href="/{{ tool.slug }}.html" class="tool-card" data-category="{{ category.name|lower }}" data-slug="{{ category.slug }}" data-tool-slug="{{ tool.slug }}" data-tags="{{ tool.tags }}" onclick="recordToolVisit('{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">
+                                <div class="tool-card-top">
+                                    <span class="tool-cat-tag">{{ category.name }}</span>
+                                    <button type="button" class="pin-btn" title="Pin tool" onclick="togglePinTool(event, '{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">&#9734;</button>
+                                </div>
+                                <h3>{{ tool.name }}</h3>
+                                <p>{{ tool.description }}</p>
+                            </a>
+                            {% endfor %}
+                        </div>
+                    </section>
+                    {% endfor %}
+                </section>
+
+                <!-- Recommended Developer Infrastructure -->
+                <section class="affiliate-section">
+                    <div class="sec-head">
+                        <h2 class="sec-title">Recommended developer infrastructure</h2>
+                    </div>
+                    <div class="affiliate-grid">
+                        <a href="https://m.do.co/c/aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                            <div class="affiliate-card-header">
+                                <span class="affiliate-title">DigitalOcean Cloud</span>
+                                <span class="affiliate-badge">$200 free credit</span>
+                            </div>
+                            <p class="affiliate-desc">SSD droplets, managed Postgres, and Kubernetes clusters deployed in seconds.</p>
+                            <span class="affiliate-cta">Claim $200 credit &rarr;</span>
+                        </a>
+                        <a href="https://supabase.com/?ref=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                            <div class="affiliate-card-header">
+                                <span class="affiliate-title">Supabase Postgres</span>
+                                <span class="affiliate-badge">Free tier</span>
+                            </div>
+                            <p class="affiliate-desc">Dedicated Postgres DB, Auth, Storage, and instant REST/GraphQL APIs.</p>
+                            <span class="affiliate-cta">Start free project &rarr;</span>
+                        </a>
+                        <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                            <div class="affiliate-card-header">
+                                <span class="affiliate-title">NordVPN Security</span>
+                                <span class="affiliate-badge">74% off</span>
+                            </div>
+                            <p class="affiliate-desc">Protect developer workstations, remote SSH access, and DNS traffic.</p>
+                            <span class="affiliate-cta">Get 74% off deal &rarr;</span>
+                        </a>
+                    </div>
+                    <p class="affiliate-disclosure">Affiliate Disclosure: Partner links may earn a commission at zero cost to you to fund free hosting.</p>
+                </section>
+            </div>
         </div>
-
-        {% for category in categories %}
-        <section id="{{ category.slug }}" class="category-section">
-            <div class="category-header">
-                <h2 class="category-title">{{ category.name }}</h2>
-                <span class="category-count">{{ category.tools|length }} tools</span>
-            </div>
-            <div class="tools-grid">
-                {% for tool in category.tools %}
-                <a href="/{{ tool.slug }}.html" class="tool-card" data-category="{{ category.name|lower }}" data-slug="{{ category.slug }}" data-tool-slug="{{ tool.slug }}" data-tags="{{ tool.tags }}" onclick="recordToolVisit('{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">
-                    <div class="tool-card-top">
-                        <span class="tool-cat-tag">{{ category.name|upper }}</span>
-                        <button type="button" class="pin-btn" title="Pin to Your Tools" onclick="togglePinTool(event, '{{ tool.slug }}', '{{ tool.name|e }}', '{{ category.name|e }}')">&#9734;</button>
-                    </div>
-                    <h3>{{ tool.name }}</h3>
-                    <p>{{ tool.description }}</p>
-                    <div class="tool-card-bottom">
-                        <span>Client-side</span>
-                        <span>Use Tool &rarr;</span>
-                    </div>
-                </a>
-                {% endfor %}
-            </div>
-        </section>
-        {% endfor %}
-
-        <!-- Recommended Developer Stack & Free Credits -->
-        <section class="affiliate-section">
-            <div class="affiliate-header">
-                <h2 class="affiliate-heading">Recommended developer infrastructure</h2>
-            </div>
-            <div class="affiliate-grid">
-                <a href="https://m.do.co/c/aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">DigitalOcean Cloud</span>
-                        <span class="affiliate-badge">$200 free credit</span>
-                    </div>
-                    <p class="affiliate-desc">Reliable SSD droplets, managed databases, and Kubernetes clusters deployed in seconds.</p>
-                    <span class="affiliate-cta">Claim $200 free credit</span>
-                </a>
-                <a href="https://supabase.com/?ref=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">Supabase Postgres</span>
-                        <span class="affiliate-badge">Free tier</span>
-                    </div>
-                    <p class="affiliate-desc">The open source Firebase alternative. Dedicated Postgres DB, instant Auth, and REST/GraphQL APIs.</p>
-                    <span class="affiliate-cta">Start free project</span>
-                </a>
-                <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">NordVPN Security</span>
-                        <span class="affiliate-badge">74% off deal</span>
-                    </div>
-                    <p class="affiliate-desc">Protect your developer workstations, APIs, and DNS queries with fast, encrypted tunnels.</p>
-                    <span class="affiliate-cta">Get 74% off deal</span>
-                </a>
-            </div>
-            <p class="affiliate-disclosure">Affiliate Disclosure: We may earn a commission from partner signups at zero cost to you, which funds our free tools and ad-free hosting.</p>
-        </section>
-
-        <footer>
-            <div class="footer-brand">{{ site_name|lower }}</div>
-            <p>Free. Private. Open Source.</p>
-            <p style="margin-top: 6px; color: var(--text-tertiary);">All computations execute locally inside your browser sandbox.</p>
-            <div style="margin-top: 14px; display: flex; justify-content: center; gap: 20px; font-size: 0.85rem;">
-                <a href="/about.html">About</a>
-                <a href="/contact.html">Contact</a>
-                <a href="/privacy.html">Privacy Policy</a>
-                <a href="/terms.html">Terms of Service</a>
-            </div>
-        </footer>
     </div>
 
-    <!-- QUICKLAB SANDBOX SCRIPT -->
+    <!-- Global Ctrl+K Command Palette -->
+    <div id="cmdOverlay" class="cmd-overlay" onclick="if(event.target === this) closeCmdPalette()">
+        <div class="cmd-box">
+            <div class="cmd-input-row">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--ink-3);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="cmdInput" type="text" placeholder="Jump to any tool across {{ total_tools }} utilities..." autocomplete="off" />
+                <button type="button" onclick="closeCmdPalette()" class="kbd" style="cursor:pointer;">Esc</button>
+            </div>
+            <div id="cmdResults" class="cmd-results"></div>
+        </div>
+    </div>
+
     <script>
+        function toggleSiteTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('aitoolsuite_theme', isDark ? 'dark' : 'light'); } catch(e){}
+            updateThemeBtn();
+        }
+        function updateThemeBtn() {
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = document.documentElement.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+        }
+        updateThemeBtn();
+
+        function toggleSidebarCat(slug) {
+            const el = document.getElementById('sb-sub-' + slug);
+            if (el) el.classList.toggle('open');
+        }
+
         const LAB_CONFIGS = {
             json: {
                 title: "aitoolsuite://sandbox • JSON Beautifier",
-                sample: '{\n  "site": "aitoolsuite.lol",\n  "engine": "v8-browser-sandbox",\n  "execution": "client-side",\n  "tools": {{ total_tools }},\n  "offline_ready": true,\n  "speed": "0ms latency"\n}',
+                sample: '{\n  "site": "aitoolsuite.lol",\n  "execution": "client-side",\n  "tools": {{ total_tools }},\n  "offline_ready": true\n}',
                 fullUrl: "/json-formatter.html",
                 actions: [
                     { label: "Format (2 Spaces)", primary: true, fn: () => runJsonFormat(2) },
@@ -1342,132 +1236,90 @@
         };
 
         let currentLabTab = 'json';
-
         function setLabTab(tabKey) {
             currentLabTab = tabKey;
             document.querySelectorAll('.quicklab-tab').forEach(b => b.classList.remove('active'));
             const tabBtn = document.getElementById('tab-' + tabKey);
             if (tabBtn) tabBtn.classList.add('active');
-
             const conf = LAB_CONFIGS[tabKey];
             document.getElementById('quickLabModeTitle').textContent = conf.title;
             document.getElementById('quickLabFullLink').href = conf.fullUrl;
-            
-            // Build action buttons
             const actionContainer = document.getElementById('quickLabActions');
             actionContainer.innerHTML = '';
             conf.actions.forEach(act => {
                 const btn = document.createElement('button');
+                btn.type = 'button';
                 btn.className = 'quicklab-action-btn' + (act.primary ? ' primary' : '');
                 btn.textContent = act.label;
                 btn.onclick = act.fn;
                 actionContainer.appendChild(btn);
             });
-
             loadLabSample();
         }
-
         function loadLabSample() {
             const conf = LAB_CONFIGS[currentLabTab];
             document.getElementById('quickLabInput').value = conf.sample;
-            if (conf.actions.length > 0) {
-                conf.actions[0].fn();
-            }
+            if (conf.actions.length > 0) conf.actions[0].fn();
         }
-
         function clearLabInput() {
             document.getElementById('quickLabInput').value = '';
             document.getElementById('quickLabOutput').textContent = '';
             document.getElementById('quickLabStatus').textContent = 'Ready';
         }
-
         function updateLabOutput(text, timeMs) {
             document.getElementById('quickLabOutput').textContent = text;
-            if (timeMs !== undefined) {
-                document.getElementById('quickLabStatus').textContent = `⚡ ${timeMs.toFixed(2)}ms client-side`;
-            }
+            if (timeMs !== undefined) document.getElementById('quickLabStatus').textContent = `${timeMs.toFixed(2)}ms client-side`;
         }
-
         function runJsonFormat(spaces) {
             const t0 = performance.now();
             try {
-                const raw = document.getElementById('quickLabInput').value;
-                const parsed = JSON.parse(raw);
-                const formatted = JSON.stringify(parsed, null, spaces);
-                updateLabOutput(formatted, performance.now() - t0);
+                const parsed = JSON.parse(document.getElementById('quickLabInput').value);
+                updateLabOutput(JSON.stringify(parsed, null, spaces), performance.now() - t0);
             } catch (err) {
                 updateLabOutput('SyntaxError: ' + err.message);
-                document.getElementById('quickLabStatus').textContent = '❌ Invalid JSON';
+                document.getElementById('quickLabStatus').textContent = 'Invalid JSON';
             }
         }
-
         function runJsonMinify() {
             const t0 = performance.now();
             try {
-                const raw = document.getElementById('quickLabInput').value;
-                const parsed = JSON.parse(raw);
+                const parsed = JSON.parse(document.getElementById('quickLabInput').value);
                 updateLabOutput(JSON.stringify(parsed), performance.now() - t0);
             } catch (err) {
                 updateLabOutput('SyntaxError: ' + err.message);
-                document.getElementById('quickLabStatus').textContent = '❌ Invalid JSON';
+                document.getElementById('quickLabStatus').textContent = 'Invalid JSON';
             }
         }
-
         function runBase64Encode() {
             const t0 = performance.now();
             try {
-                const raw = document.getElementById('quickLabInput').value;
-                const encoded = btoa(unescape(encodeURIComponent(raw)));
-                updateLabOutput(encoded, performance.now() - t0);
-            } catch (err) {
-                updateLabOutput('Encoding error: ' + err.message);
-            }
+                updateLabOutput(btoa(unescape(encodeURIComponent(document.getElementById('quickLabInput').value))), performance.now() - t0);
+            } catch (err) { updateLabOutput('Encoding error: ' + err.message); }
         }
-
         function runBase64Decode() {
             const t0 = performance.now();
             try {
-                const raw = document.getElementById('quickLabInput').value.trim();
-                const decoded = decodeURIComponent(escape(atob(raw)));
-                updateLabOutput(decoded, performance.now() - t0);
-            } catch (err) {
-                updateLabOutput('Invalid Base64 input');
-                document.getElementById('quickLabStatus').textContent = '❌ Decode error';
-            }
+                updateLabOutput(decodeURIComponent(escape(atob(document.getElementById('quickLabInput').value.trim()))), performance.now() - t0);
+            } catch (err) { updateLabOutput('Invalid Base64 input'); }
         }
-
         async function runCryptoHash(algo) {
             const t0 = performance.now();
-            try {
-                const raw = document.getElementById('quickLabInput').value;
-                const msgBuffer = new TextEncoder().encode(raw);
-                const hashBuffer = await crypto.subtle.digest(algo, msgBuffer);
-                const hashArray = Array.from(new Uint8Array(hashBuffer));
-                const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
-                updateLabOutput(hashHex, performance.now() - t0);
-            } catch (err) {
-                updateLabOutput('Crypto error: ' + err.message);
-            }
+            const raw = document.getElementById('quickLabInput').value;
+            const buf = await crypto.subtle.digest(algo, new TextEncoder().encode(raw));
+            const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+            updateLabOutput(hex, performance.now() - t0);
         }
-
         function runCaseShift(mode) {
             const t0 = performance.now();
             const raw = document.getElementById('quickLabInput').value;
-            let result = '';
             const words = raw.match(/[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+/g) || [];
-            
-            if (mode === 'camel') {
-                result = words.map((w, i) => i === 0 ? w.toLowerCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join('');
-            } else if (mode === 'kebab') {
-                result = words.map(w => w.toLowerCase()).join('-');
-            } else if (mode === 'upper') {
-                result = raw.toUpperCase();
-            } else if (mode === 'title') {
-                result = words.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
-            }
-            updateLabOutput(result || raw, performance.now() - t0);
+            let result = raw;
+            if (mode === 'camel') result = words.map((w, i) => i === 0 ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1).toLowerCase()).join('');
+            else if (mode === 'kebab') result = words.map(w => w.toLowerCase()).join('-');
+            else if (mode === 'upper') result = raw.toUpperCase();
+            else if (mode === 'title') result = words.map(w => w[0].toUpperCase() + w.slice(1).toLowerCase()).join(' ');
+            updateLabOutput(result, performance.now() - t0);
         }
-
         function copyLabOutput() {
             const out = document.getElementById('quickLabOutput').textContent;
             if (!out) return;
@@ -1475,37 +1327,23 @@
                 const btn = document.getElementById('quickLabCopyBtn');
                 const orig = btn.textContent;
                 btn.textContent = 'Copied!';
-                btn.style.color = 'var(--emerald-accent)';
-                setTimeout(() => {
-                    btn.textContent = orig;
-                    btn.style.color = '';
-                }, 1500);
+                setTimeout(() => btn.textContent = orig, 1400);
             });
         }
-
-        // Live input typing binding for real-time reactivity
         document.getElementById('quickLabInput').addEventListener('input', () => {
-            if (currentLabTab === 'hash') {
-                runCryptoHash('SHA-256');
-            }
+            if (currentLabTab === 'json') runJsonFormat(2);
+            else if (currentLabTab === 'hash') runCryptoHash('SHA-256');
         });
-
-        // Initialize QuickLab on JSON tab
         setLabTab('json');
-    </script>
 
-    <!-- SEARCH & CATEGORY FILTERING SCRIPT -->
-    <script>
         let activeCategoryFilter = 'all';
-
         function filterByCategory(slug) {
             activeCategoryFilter = slug;
             document.querySelectorAll('.cat-pill').forEach(p => p.classList.remove('active'));
-            const targetPill = document.getElementById('pill-' + slug);
-            if (targetPill) targetPill.classList.add('active');
+            const t = document.getElementById('pill-' + slug);
+            if (t) t.classList.add('active');
             filterTools();
         }
-
         function filterTools() {
             const q = document.getElementById('toolSearch').value.toLowerCase().trim();
             const qTokens = q ? q.split(/\s+/).filter(Boolean) : [];
@@ -1518,62 +1356,42 @@
                 const desc = (card.querySelector('p')?.textContent || '').toLowerCase();
                 const tags = (card.getAttribute('data-tags') || '').toLowerCase();
                 const cardCat = (card.getAttribute('data-slug') || '').toLowerCase();
-                const haystack = `${title} ${desc} ${tags} ${cardCat}`;
-
-                const matchesSearch = !qTokens.length || qTokens.every(tok => haystack.includes(tok));
-                const matchesCategory = (activeCategoryFilter === 'all') || (cardCat === activeCategoryFilter);
-                
-                const show = matchesSearch && matchesCategory;
+                const hay = `${title} ${desc} ${tags} ${cardCat}`;
+                const show = (!qTokens.length || qTokens.every(tok => hay.includes(tok))) && (activeCategoryFilter === 'all' || cardCat === activeCategoryFilter);
                 card.style.display = show ? 'flex' : 'none';
                 if (show) visibleTotal++;
             });
 
             sections.forEach(sec => {
-                const secSlug = sec.id;
-                const matchesCategory = (activeCategoryFilter === 'all') || (secSlug === activeCategoryFilter);
-                const visibleCards = sec.querySelectorAll('.tool-card:not([style*="display: none"])');
-                sec.style.display = (matchesCategory && visibleCards.length > 0) ? 'block' : 'none';
+                const match = (activeCategoryFilter === 'all') || (sec.id === activeCategoryFilter);
+                const vis = sec.querySelectorAll('.tool-card:not([style*="display: none"])');
+                sec.style.display = (match && vis.length > 0) ? 'block' : 'none';
             });
 
-            const resultsBar = document.getElementById('searchResultsBar');
-            const resultsText = document.getElementById('resultsCountText');
+            const bar = document.getElementById('searchResultsBar');
+            const txt = document.getElementById('resultsCountText');
             if (q || activeCategoryFilter !== 'all') {
-                resultsBar.style.display = 'flex';
-                resultsText.textContent = `Showing ${visibleTotal} tools` + (q ? ` matching "${q}"` : '') + (activeCategoryFilter !== 'all' ? ` in selected category` : '');
+                bar.style.display = 'flex';
+                txt.textContent = `Showing ${visibleTotal} tools` + (q ? ` matching "${q}"` : '');
             } else {
-                resultsBar.style.display = 'none';
+                bar.style.display = 'none';
             }
-
-            const emptyState = document.getElementById('noResults');
-            if (emptyState) {
-                emptyState.style.display = (visibleTotal === 0) ? 'block' : 'none';
-            }
+            document.getElementById('noResults').style.display = (visibleTotal === 0) ? 'block' : 'none';
         }
-
-        function quickTaskSearch(query) {
-            const input = document.getElementById('toolSearch');
-            input.value = query;
-            filterByCategory('all');
-            input.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-
         function clearSearch() {
             document.getElementById('toolSearch').value = '';
             filterByCategory('all');
         }
 
-        // Universal File Drop Detection
         const uDrop = document.getElementById('universalDrop');
         if (uDrop) {
             uDrop.addEventListener('dragover', e => { e.preventDefault(); uDrop.classList.add('dragover'); });
             uDrop.addEventListener('dragleave', () => uDrop.classList.remove('dragover'));
             uDrop.addEventListener('drop', e => {
-                e.preventDefault();
-                uDrop.classList.remove('dragover');
+                e.preventDefault(); uDrop.classList.remove('dragover');
                 if (e.dataTransfer.files[0]) handleUniversalFile(e.dataTransfer.files[0]);
             });
         }
-
         function handleUniversalFile(file) {
             if (!file) return;
             const ext = (file.name.split('.').pop() || '').toLowerCase();
@@ -1581,169 +1399,129 @@
             if (ext === 'pdf') {
                 suggestions = [
                     { name: 'Merge PDFs', url: '/pdf-merger-online.html' },
-                    { name: 'Split / Extract PDF', url: '/pdf-splitter-online.html' },
-                    { name: 'PDF to PNG/JPG', url: '/pdf-to-image-converter.html' },
-                    { name: 'Sign PDF', url: '/pdf-signer-online.html' },
-                    { name: 'Watermark / Numbers', url: '/pdf-watermark-and-page-numbers.html' },
-                    { name: 'Rotate / Delete Pages', url: '/pdf-page-organizer.html' }
+                    { name: 'Split PDF', url: '/pdf-splitter-online.html' },
+                    { name: 'PDF to Image', url: '/pdf-to-image-converter.html' },
+                    { name: 'Sign PDF', url: '/pdf-signer-online.html' }
                 ];
-            } else if (['png', 'jpg', 'jpeg', 'webp', 'bmp'].includes(ext)) {
+            } else if (['png','jpg','jpeg','webp','bmp'].includes(ext)) {
                 suggestions = [
                     { name: 'Compress Image', url: '/image-compressor-online.html' },
-                    { name: 'Strip EXIF / GPS', url: '/exif-privacy-stripper.html' },
-                    { name: 'Blur / Rotate / Filters', url: '/image-filter-and-blur-editor.html' },
-                    { name: 'Convert PNG/JPG/WebP', url: '/image-format-converter.html' },
-                    { name: 'Extract Color Palette', url: '/image-palette-extractor.html' },
-                    { name: 'Convert to PDF', url: '/image-to-pdf-converter.html' }
+                    { name: 'Strip EXIF', url: '/exif-privacy-stripper.html' },
+                    { name: 'Convert Format', url: '/image-format-converter.html' },
+                    { name: 'Image to PDF', url: '/image-to-pdf-converter.html' }
                 ];
             } else if (ext === 'svg') {
                 suggestions = [
                     { name: 'Optimize SVG', url: '/svg-optimizer-and-viewer.html' },
-                    { name: 'Convert SVG to PNG', url: '/svg-to-png-converter.html' },
-                    { name: 'Generate Favicon', url: '/favicon-generator.html' }
+                    { name: 'SVG to PNG', url: '/svg-to-png-converter.html' }
                 ];
             } else if (ext === 'json') {
                 suggestions = [
                     { name: 'JSON Formatter', url: '/json-formatter.html' },
                     { name: 'JSON to TypeScript', url: '/json-to-typescript-generator.html' },
-                    { name: 'JSON to CSV', url: '/json-to-csv-converter.html' },
-                    { name: 'JSON to YAML', url: '/json-to-yaml-converter.html' }
-                ];
-            } else if (ext === 'csv') {
-                suggestions = [
-                    { name: 'CSV to JSON', url: '/csv-to-json-converter.html' },
-                    { name: 'CSV to Markdown', url: '/csv-to-markdown-table-converter.html' },
-                    { name: 'CSV Cleaner', url: '/csv-deduplicator-and-cleaner.html' }
+                    { name: 'JSON to CSV', url: '/json-to-csv-converter.html' }
                 ];
             } else {
                 suggestions = [
                     { name: 'Markdown to HTML', url: '/markdown-to-html-converter.html' },
                     { name: 'Word Counter', url: '/word-counter.html' },
-                    { name: 'Diff Checker', url: '/diff-checker-and-text-compare.html' },
-                    { name: 'Text Line Sorter', url: '/text-line-sorter.html' }
+                    { name: 'Diff Checker', url: '/diff-checker-and-text-compare.html' }
                 ];
             }
             const box = document.getElementById('dropSuggestions');
-            box.innerHTML = `<span class="drop-file-badge">Detected .${ext || 'file'} (${file.name}):</span>` +
-                suggestions.map(s => `<a href="${s.url}" class="drop-tool-pill">${s.name} &rarr;</a>`).join('');
+            box.innerHTML = suggestions.map(s => `<a href="${s.url}" class="drop-pill">${s.name} &rarr;</a>`).join('');
             box.classList.add('visible');
         }
 
-        // Pinned & Recent Tools (localStorage)
+        // Command Palette (Ctrl+K / '/')
+        const cmdOverlay = document.getElementById('cmdOverlay');
+        const cmdInput = document.getElementById('cmdInput');
+        const cmdResults = document.getElementById('cmdResults');
+        const ALL_TOOL_INDEX = [
+            {% for category in categories %}{% for tool in category.tools %}
+            { name: {{ tool.name|tojson }}, slug: {{ tool.slug|tojson }}, cat: {{ category.name|tojson }}, tags: {{ tool.tags|tojson }} },
+            {% endfor %}{% endfor %}
+        ];
+        function openCmdPalette() {
+            cmdOverlay.classList.add('open');
+            cmdInput.value = '';
+            renderCmdResults('');
+            setTimeout(() => cmdInput.focus(), 20);
+        }
+        function closeCmdPalette() { cmdOverlay.classList.remove('open'); }
+        function renderCmdResults(q) {
+            const term = q.toLowerCase().trim();
+            const hits = ALL_TOOL_INDEX.filter(t => !term || (t.name + ' ' + t.cat + ' ' + t.tags).toLowerCase().includes(term)).slice(0, 14);
+            cmdResults.innerHTML = '';
+            if (!hits.length) {
+                cmdResults.innerHTML = '<div style="padding:20px; text-align:center; font-size:0.82rem; color:var(--ink-3);">No matching tools</div>';
+                return;
+            }
+            hits.forEach(t => {
+                const a = document.createElement('a');
+                a.className = 'cmd-item';
+                a.setAttribute('href', '/' + t.slug + '.html');
+                const s1 = document.createElement('span');
+                s1.textContent = t.name;
+                const s2 = document.createElement('span');
+                s2.className = 'cmd-item-cat';
+                s2.textContent = t.cat;
+                a.appendChild(s1);
+                a.appendChild(s2);
+                cmdResults.appendChild(a);
+            });
+        }
+        cmdInput.addEventListener('input', e => renderCmdResults(e.target.value));
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCmdPalette(); }
+            else if (e.key === 'Escape') closeCmdPalette();
+            else if (e.key === '/' && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) { e.preventDefault(); openCmdPalette(); }
+        });
+
+        // Pinned & Recent (localStorage)
         const PIN_KEY = 'aitoolsuite_pinned';
         const RECENT_KEY = 'aitoolsuite_recent';
-
-        function getStoredList(key) {
-            try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch { return []; }
-        }
+        function getStoredList(key) { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch { return []; } }
         function recordToolVisit(slug, name, category) {
             const list = getStoredList(RECENT_KEY).filter(x => x.slug !== slug);
             list.unshift({ slug, name, category });
             localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 6)));
         }
         function togglePinTool(e, slug, name, category) {
-            e.preventDefault();
-            e.stopPropagation();
+            e.preventDefault(); e.stopPropagation();
             let pinned = getStoredList(PIN_KEY);
-            if (pinned.some(x => x.slug === slug)) {
-                pinned = pinned.filter(x => x.slug !== slug);
-            } else {
-                pinned.unshift({ slug, name, category });
-            }
+            pinned = pinned.some(x => x.slug === slug) ? pinned.filter(x => x.slug !== slug) : [{ slug, name, category }, ...pinned];
             localStorage.setItem(PIN_KEY, JSON.stringify(pinned.slice(0, 10)));
             renderYourTools();
         }
-        function clearRecentTools() {
-            localStorage.removeItem(RECENT_KEY);
-            renderYourTools();
-        }
+        function clearRecentTools() { localStorage.removeItem(RECENT_KEY); renderYourTools(); }
         function renderYourTools() {
             const pinned = getStoredList(PIN_KEY);
             const recent = getStoredList(RECENT_KEY).filter(r => !pinned.some(p => p.slug === r.slug));
             const pinnedSlugs = new Set(pinned.map(p => p.slug));
-
             document.querySelectorAll('.tool-card').forEach(card => {
-                const s = card.getAttribute('data-tool-slug');
                 const btn = card.querySelector('.pin-btn');
                 if (btn) {
-                    const isPinned = pinnedSlugs.has(s);
+                    const isPinned = pinnedSlugs.has(card.getAttribute('data-tool-slug'));
                     btn.innerHTML = isPinned ? '&#9733;' : '&#9734;';
                     btn.classList.toggle('pinned', isPinned);
                 }
             });
-
             const sec = document.getElementById('yourToolsSection');
             const listEl = document.getElementById('yourToolsList');
-            const combined = [
-                ...pinned.map(x => ({ ...x, isPinned: true })),
-                ...recent.map(x => ({ ...x, isPinned: false }))
-            ].slice(0, 8);
-
-            if (!combined.length) {
-                sec.classList.remove('visible');
-                return;
-            }
-            listEl.innerHTML = combined.map(item =>
-                `<a href="/${item.slug}.html" class="your-tool-chip ${item.isPinned ? 'pinned' : ''}">` +
-                `${item.isPinned ? '★ ' : ''}${item.name}</a>`
-            ).join('');
+            const combined = [...pinned.map(x => ({ ...x, isPinned: true })), ...recent].slice(0, 8);
+            if (!combined.length) { sec.classList.remove('visible'); return; }
+            listEl.innerHTML = combined.map(item => `<a href="/${item.slug}.html" class="your-tool-chip">${item.isPinned ? '★ ' : ''}${item.name}</a>`).join('');
             sec.classList.add('visible');
         }
         renderYourTools();
-
-        // Shortcut: Press '/' to focus search bar
-        document.addEventListener('keydown', e => {
-            if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
-                e.preventDefault();
-                const searchBox = document.getElementById('toolSearch');
-                searchBox.focus();
-                searchBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
-        });
-
-        // Animated Search Placeholder Prompts
-        const SEARCH_PROMPTS = [
-            "Search {{ total_tools }} tools (e.g. 'merge pdf', 'shrink image', 'jwt')...",
-            "Try 'compress png', 'split pdf', 'json formatter', 'cron'...",
-            "Try 'png to webp', 'token estimator', 'robots.txt', 'regex'...",
-            "Try 'images to pdf', 'diff checker', 'subnet', 'sql formatter'..."
-        ];
-        let promptIdx = 0;
-        let charIdx = 0;
-        let isDeleting = false;
-        function typeSearchPlaceholder() {
-            const input = document.getElementById('toolSearch');
-            if (!input || document.activeElement === input || input.value.length > 0) {
-                setTimeout(typeSearchPlaceholder, 1000);
-                return;
-            }
-            const current = SEARCH_PROMPTS[promptIdx];
-            if (isDeleting) {
-                input.setAttribute('placeholder', current.substring(0, charIdx--));
-                if (charIdx < 0) {
-                    isDeleting = false;
-                    promptIdx = (promptIdx + 1) % SEARCH_PROMPTS.length;
-                    setTimeout(typeSearchPlaceholder, 400);
-                    return;
-                }
-            } else {
-                input.setAttribute('placeholder', current.substring(0, charIdx++));
-                if (charIdx > current.length) {
-                    isDeleting = true;
-                    setTimeout(typeSearchPlaceholder, 2000);
-                    return;
-                }
-            }
-            setTimeout(typeSearchPlaceholder, isDeleting ? 25 : 55);
-        }
-        setTimeout(typeSearchPlaceholder, 1000);
     </script>
 
-    <!-- GoatCounter Analytics & Admin Ignore Filter -->
+    <!-- GoatCounter Analytics -->
     <script>
         if (window.location.search.includes('admin=true') || window.location.search.includes('ignore=true')) {
             localStorage.setItem('skip_analytics', 'true');
-            alert('✅ Admin Mode Activated: Your browser is now permanently excluded from GoatCounter analytics.');
+            alert('Admin Mode Activated: Excluded from GoatCounter analytics.');
         }
         if (localStorage.getItem('skip_analytics') === 'true' || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
             window.goatcounter = { no_onload: true };

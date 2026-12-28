@@ -124,7 +124,7 @@ def build_tool_page(keyword: str, tool_name: str, description: str, category: st
 
     existing_slugs = {
         f.stem for f in PAGES_DIR.glob("*.html")
-        if f.stem not in ("index", "404", "privacy", "terms", "about", "contact", "admin-ignore")
+        if f.stem not in ("index", "404", "privacy", "terms", "about", "contact", "admin-ignore", "pdf-tools", "ai-utilities", "developer-tools", "design-tools", "text-tools", "seo-tools")
     }
     related_tool_list = []
     seen_related = set()

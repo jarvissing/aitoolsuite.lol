@@ -136,6 +136,11 @@ def check_single_page(filepath: Path) -> dict:
     }
 
 
+NON_TOOL_PAGES = {
+    "index", "404", "privacy", "terms", "about", "contact", "admin-ignore",
+    "pdf-tools", "ai-utilities", "developer-tools", "design-tools", "text-tools", "seo-tools",
+}
+
 def check_homepage_lists_all_tools() -> dict:
     """Check that index.html links to all tool pages."""
     index_path = PAGES_DIR / "index.html"
@@ -145,10 +150,10 @@ def check_homepage_lists_all_tools() -> dict:
     
     index_content = index_path.read_text(encoding="utf-8")
     
-    # Get all tool pages (exclude index.html, CNAME, .gitkeep)
+    # Get all tool pages (exclude index.html, CNAME, category hubs)
     tool_pages = [
         f.stem for f in PAGES_DIR.glob("*.html")
-        if f.stem not in ("index", "404", "privacy", "terms", "about", "contact", "admin-ignore")
+        if f.stem not in NON_TOOL_PAGES
     ]
     
     # Check which tools are linked from homepage
@@ -185,7 +190,7 @@ def run_full_qa() -> str:
     
     html_files = sorted([
         f for f in PAGES_DIR.glob("*.html")
-        if f.stem not in ("index", "404", "privacy", "terms", "about", "contact", "admin-ignore")
+        if f.stem not in NON_TOOL_PAGES
     ])
     
     if not html_files:

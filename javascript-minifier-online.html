@@ -7,18 +7,16 @@
     <meta name="description" content="Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://aitoolsuite.lol/javascript-minifier-online.html">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23141418'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23e2a53a' stroke='%23e2a53a' stroke-width='2'/%3E%3C/svg%3E">
-        <link rel="alternate icon" href="/favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234361ee'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23ffdd00' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="alternate icon" href="/favicon.svg">
     <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#e2a53a">
-    
-    <!-- Open Graph -->
+    <meta name="theme-color" content="#4361ee">
+
     <meta property="og:title" content="JavaScript Minifier & Compressor – Free Online Tool | AI Tool Suite">
     <meta property="og:description" content="Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://aitoolsuite.lol/javascript-minifier-online.html">
-    
-    <!-- JSON-LD: WebApplication -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -28,15 +26,10 @@
         "url": "https://aitoolsuite.lol/javascript-minifier-online.html",
         "applicationCategory": "UtilityApplication",
         "operatingSystem": "Any",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-        }
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
     }
     </script>
-    
-    <!-- JSON-LD: FAQPage -->
+
     
     <script type="application/ld+json">
     {
@@ -47,658 +40,595 @@
             {
                 "@type": "Question",
                 "name": "Does it preserve string literals and template strings?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed."
-                }
+                "acceptedAnswer": {"@type": "Answer", "text": "Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed."}
             },
             
             {
                 "@type": "Question",
                 "name": "Are my scripts uploaded anywhere?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No, minification executes 100% client-side in browser memory."
-                }
+                "acceptedAnswer": {"@type": "Answer", "text": "No, minification executes 100% client-side in browser memory."}
             },
             
             {
                 "@type": "Question",
                 "name": "How much size can I save?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The savings badge displays exact percentage and byte reductions immediately."
-                }
+                "acceptedAnswer": {"@type": "Answer", "text": "The savings badge displays exact percentage and byte reductions immediately."}
             }
             
         ]
     }
     </script>
     
-    
-    <!-- JSON-LD: BreadcrumbList -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://aitoolsuite.lol"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Developer Tools",
-                "item": "https://aitoolsuite.lol/#developer-tools"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "JavaScript Minifier & Compressor"
-            }
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aitoolsuite.lol/"},
+            {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://aitoolsuite.lol/developer-tools.html"},
+            {"@type": "ListItem", "position": 3, "name": "JavaScript Minifier & Compressor"}
         ]
     }
     </script>
-    
-    <!-- Typography: Space Grotesk (Headings) + IBM Plex Sans (Body) + IBM Plex Mono (Mono) -->
+
+    <script>
+        (function(){
+            try {
+                if (localStorage.getItem('aitoolsuite_theme') === 'dark') document.documentElement.classList.add('dark');
+                var p = new URLSearchParams(window.location.search);
+                if (p.get('embed') === '1') document.documentElement.classList.add('is-embed');
+            } catch(e){}
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --void:           #08080a;    /* deep dark page background */
-            --surface:        #111116;    /* card/elevated surfaces */
-            --surface-hover:  #17171e;    /* card hover state */
-            --surface-accent: #1e1e28;    /* highlight container */
-            --rule:           #22222a;    /* borders, dividers */
-            --rule-bright:    #32323e;    /* active border */
-            --text-primary:   #f0f0f4;    /* headings, primary text */
-            --text-secondary: #8c8c9a;    /* descriptions, meta */
-            --text-tertiary:  #525260;    /* footer, fine print */
-            --signal:         #e2a53a;    /* warm amber accent */
-            --signal-glow:    rgba(226, 165, 58, 0.25);
-            --signal-dim:     rgba(226, 165, 58, 0.12);
-            --signal-border:  rgba(226, 165, 58, 0.4);
-            --emerald-accent: #34d399;
-            --cyan-accent:    #38bdf8;
+            --paper: #f4f6f9;
+            --sidebar: #ebeff5;
+            --surface: #ffffff;
+            --surface-2: #f1f5f9;
+            --surface-hover: #f8fafc;
+            --ink: #0f172a;
+            --ink-2: #475569;
+            --ink-3: #64748b;
+            --line: rgba(15, 23, 42, 0.10);
+            --line-strong: rgba(15, 23, 42, 0.22);
+            --brand: #2563eb;
+            --brand-soft: rgba(37, 99, 235, 0.09);
+            --local: #15803d;
+            --local-soft: rgba(21, 128, 61, 0.10);
+            /* Compatibility aliases for older widget CSS */
+            --void: #f1f5f9;
+            --rule: rgba(15, 23, 42, 0.14);
+            --rule-bright: rgba(15, 23, 42, 0.25);
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-tertiary: #64748b;
+            --signal: #2563eb;
+            --signal-dim: rgba(37, 99, 235, 0.09);
+            --signal-border: rgba(37, 99, 235, 0.35);
+            --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.07);
+            --shadow-lift: 0 14px 32px rgba(15, 23, 42, 0.09);
+        }
+        html.dark {
+            --paper: #0e1116;
+            --sidebar: #141820;
+            --surface: #1a1f28;
+            --surface-2: #222834;
+            --surface-hover: #272e3d;
+            --ink: #f1f5f9;
+            --ink-2: #94a3b8;
+            --ink-3: #64748b;
+            --line: rgba(255, 255, 255, 0.09);
+            --line-strong: rgba(255, 255, 255, 0.20);
+            --brand: #60a5fa;
+            --brand-soft: rgba(96, 165, 250, 0.12);
+            --local: #4ade80;
+            --local-soft: rgba(74, 222, 128, 0.12);
+            --void: #0e1116;
+            --rule: rgba(255, 255, 255, 0.12);
+            --rule-bright: rgba(255, 255, 255, 0.24);
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-tertiary: #64748b;
+            --signal: #60a5fa;
+            --signal-dim: rgba(96, 165, 250, 0.12);
+            --signal-border: rgba(96, 165, 250, 0.35);
+            --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+            --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.35);
+            --shadow-lift: 0 16px 36px rgba(0, 0, 0, 0.50);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
         body {
             font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.6;
-            color: var(--text-primary);
-            background-color: var(--void);
-            background-image: 
-                radial-gradient(circle at 50% -10%, rgba(226, 165, 58, 0.14) 0%, transparent 65%),
-                radial-gradient(circle at 80% 30%, rgba(56, 189, 248, 0.05) 0%, transparent 40%),
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.58;
+            -webkit-font-smoothing: antialiased;
             min-height: 100vh;
-            overflow-x: hidden;
         }
+        a { color: inherit; text-decoration: none; }
+        .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
 
-        /* Slim Angular Navbar */
-        .nav-wrapper {
-            position: sticky;
-            top: 14px;
-            z-index: 100;
-            padding: 0 16px;
-            width: 100%;
-        }
-        .site-nav {
-            max-width: 900px;
-            margin: 0 auto;
-            background: rgba(17, 17, 22, 0.92);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 10px 22px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
-        }
-        .nav-brand-wrap {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-        .nav-logo-badge {
-            width: 24px;
-            height: 24px;
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            border-radius: 4px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--signal);
-            font-family: 'IBM Plex Mono', monospace;
-            font-weight: 700;
-            font-size: 12px;
-        }
-        .nav-brand {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            text-decoration: none;
-            letter-spacing: -0.02em;
+        .app-shell { display: flex; min-height: 100vh; }
+
+        /* Left Sidebar */
+        .sidebar {
+            width: 256px;
             flex-shrink: 0;
-        }
-        .nav-brand:hover {
-            color: #ffffff;
-        }
-        .nav-links {
-            display: flex;
-            gap: 18px;
-            align-items: center;
-            overflow-x: auto;
-            scrollbar-width: none;
-            -ms-overflow-style: none;
-        }
-        .nav-links::-webkit-scrollbar { display: none; }
-        .nav-link {
-            font-family: 'IBM Plex Sans', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            text-decoration: none;
-            padding: 6px 0;
-            position: relative;
-            white-space: nowrap;
-            transition: color 0.2s ease;
-        }
-        .nav-link:hover {
-            color: var(--text-primary);
-        }
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: var(--signal);
-            transform: scaleX(0);
-            transition: transform 0.2s ease;
-        }
-        .nav-link:hover::after {
-            transform: scaleX(1);
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 24px 16px 80px;
-        }
-        
-        /* Breadcrumb */
-        .breadcrumb {
-            font-size: 0.82rem;
-            color: var(--text-tertiary);
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-weight: 500;
-            flex-wrap: wrap;
-        }
-        .breadcrumb a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-        .breadcrumb a:hover {
-            color: var(--signal);
-        }
-        .breadcrumb-sep {
-            color: var(--text-tertiary);
-        }
-        .breadcrumb-current {
-            color: var(--text-primary);
-        }
-
-        /* Header */
-        header { margin-bottom: 24px; }
-        .tool-badge {
-            display: inline-flex;
-            align-items: center;
-            background: var(--surface);
-            color: var(--text-secondary);
-            border: 1px solid var(--rule);
-            padding: 3px 10px;
-            border-radius: 4px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            margin-bottom: 12px;
-            letter-spacing: 0;
-        }
-        header h1 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(1.8rem, 5vw, 2.5rem);
-            font-weight: 700;
-            line-height: 1.15;
-            letter-spacing: -0.03em;
-            color: var(--text-primary);
-            margin-bottom: 10px;
-        }
-        .description {
-            font-size: clamp(0.95rem, 2vw, 1.05rem);
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        /* Tool Action Bar */
-        .tool-action-bar {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin: 16px 0 24px 0;
-            flex-wrap: wrap;
-        }
-        .btn-action-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            color: var(--text-secondary);
-            padding: 6px 12px;
-            border-radius: 4px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            cursor: pointer;
-            transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
-            text-decoration: none;
-            user-select: none;
-        }
-        .btn-action-pill:hover {
-            background: var(--surface-hover);
-            border-color: var(--signal);
-            color: var(--signal);
-        }
-        .btn-action-pill.copied {
-            background: rgba(34, 197, 94, 0.12);
-            border-color: rgba(34, 197, 94, 0.35);
-            color: #4ade80;
-        }
-
-        /* Embed Modal */
-        .embed-modal-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.8);
-            backdrop-filter: blur(4px);
-            z-index: 9999;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-        }
-        .embed-modal-box {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            max-width: 540px;
-            width: 100%;
-            padding: 24px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
-        }
-        .embed-modal-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-        }
-        .embed-modal-header h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.15rem;
-            color: var(--text-primary);
-            margin: 0;
-        }
-        .embed-close-btn {
-            background: transparent;
-            border: none;
-            color: var(--text-secondary);
-            font-size: 1.4rem;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-        .embed-code-textarea {
-            width: 100%;
-            height: 110px;
-            background: var(--void);
-            color: var(--signal);
-            border: 1px solid var(--rule);
-            border-radius: 4px;
-            padding: 10px;
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 12px;
-            resize: none;
-            box-sizing: border-box;
-            margin-bottom: 14px;
-        }
-
-        /* Workbench HUD Bar & Tool Interactive Surface */
-        .workbench-hud-bar {
-            background: #0d0d12;
-            border: 1px solid var(--rule);
-            border-bottom: 1px solid var(--rule);
-            border-radius: 8px 8px 0 0;
-            padding: 10px 16px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.76rem;
-            color: var(--text-secondary);
-        }
-        .workbench-hud-dots {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            display: inline-block;
-        }
-        .dot.red { background: #ef4444; }
-        .dot.yellow { background: #f59e0b; }
-        .dot.green { background: #10b981; }
-        .workbench-hud-title {
-            color: var(--text-secondary);
-            margin-left: 6px;
-        }
-        .workbench-hud-status {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--emerald-accent);
-            font-size: 0.72rem;
-        }
-        .pulse-dot {
-            width: 7px;
-            height: 7px;
-            background-color: var(--emerald-accent);
-            border-radius: 50%;
-            display: inline-block;
-            box-shadow: 0 0 8px var(--emerald-accent);
-            animation: pulse-glow 2s infinite;
-        }
-        @keyframes pulse-glow {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.4; transform: scale(0.85); }
-        }
-        .tool-surface {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            border-top: none;
-            border-radius: 0 0 8px 8px;
-            padding: clamp(16px, 4vw, 24px);
-            margin-bottom: 40px;
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(226, 165, 58, 0.04);
-        }
-
-        /* Sections */
-        .section-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(1.15rem, 3vw, 1.35rem);
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 16px;
-            letter-spacing: -0.02em;
-        }
-
-        /* Recommended Developer Stack / Affiliates */
-        .affiliate-section { margin-bottom: 40px; }
-        .affiliate-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 14px;
-            margin-top: 14px;
-        }
-        .affiliate-card {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 18px;
+            background: var(--sidebar);
+            border-right: 1px solid var(--line);
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
-            transition: border-color 0.2s ease, background 0.2s ease;
-            text-decoration: none;
-            position: relative;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            z-index: 40;
         }
-        .affiliate-card:hover {
-            border-color: var(--signal-border);
-            background: var(--surface-hover);
-        }
-        .affiliate-card-header {
+        .sidebar-head {
+            height: 56px;
+            padding: 0 16px;
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 8px;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--line);
         }
-        .affiliate-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-        .affiliate-badge {
-            background: var(--signal-dim);
-            border: 1px solid var(--signal-border);
-            color: var(--signal);
-            font-size: 0.72rem;
-            font-weight: 600;
-            padding: 2px 8px;
-            border-radius: 4px;
-            letter-spacing: 0;
-        }
-        .affiliate-desc {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            line-height: 1.5;
-            margin-bottom: 14px;
-        }
-        .affiliate-cta {
+        .brand-lockup {
             display: inline-flex;
             align-items: center;
-            color: var(--signal);
-            font-size: 0.85rem;
-            font-weight: 600;
-            transition: color 0.2s ease;
+            gap: 10px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 0.96rem;
         }
-        .affiliate-card:hover .affiliate-cta {
-            color: #f0be63;
+        .brand-bolt {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: #4361ee;
+            padding: 4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
-        .affiliate-disclosure {
+        .count-pill {
+            font-family: 'IBM Plex Mono', monospace;
             font-size: 0.72rem;
-            color: var(--text-tertiary);
-            margin-top: 10px;
-            line-height: 1.4;
+            font-weight: 600;
+            padding: 2px 7px;
+            border-radius: 6px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            color: var(--ink-2);
+        }
+        .sidebar-search-wrap { padding: 12px; }
+        .sidebar-search-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 10px;
+            border-radius: 9px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            color: var(--ink-3);
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+        .sidebar-search-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+        .kbd {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.68rem;
+            padding: 1px 5px;
+            border-radius: 4px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface-2);
+            color: var(--ink-2);
+        }
+        .sidebar-cats { flex: 1; overflow-y: auto; padding: 6px 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+        .sb-cat-row {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 7px 8px;
+            border-radius: 8px;
+            background: transparent;
+            border: none;
+            color: var(--ink);
+            font-size: 0.82rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-align: left;
+        }
+        .sb-cat-row:hover { background: rgba(128,128,128,0.08); }
+        .sb-cat-sub { padding: 2px 4px 6px 14px; display: none; flex-direction: column; gap: 1px; }
+        .sb-cat-sub.open { display: flex; }
+        .sb-tool-link {
+            padding: 5px 8px;
+            border-radius: 6px;
+            font-size: 0.77rem;
+            color: var(--ink-2);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .sb-tool-link:hover { background: var(--surface); color: var(--ink); }
+        .sb-tool-link.active { background: var(--ink); color: var(--surface); font-weight: 600; }
+        .sidebar-footer { padding: 12px 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.74rem; color: var(--ink-3); }
+
+        /* Main Workspace Column */
+        .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+        .top-bar {
+            height: 56px;
+            padding: 0 24px;
+            border-bottom: 1px solid var(--line);
+            background: color-mix(in srgb, var(--paper) 90%, transparent);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .top-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        .mobile-menu-btn {
+            display: none;
+            padding: 5px 10px;
+            border-radius: 7px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .breadcrumb { display: flex; align-items: center; gap: 6px; font-size: 0.79rem; color: var(--ink-3); min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .breadcrumb a:hover { color: var(--ink); text-decoration: underline; }
+        .breadcrumb-current { color: var(--ink); font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+        .top-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+        .util-btn {
+            padding: 5px 10px;
+            border-radius: 7px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .util-btn:hover { border-color: var(--line-strong); background: var(--surface-2); }
+        .util-btn.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+        .local-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 9px;
+            border-radius: 99px;
+            background: var(--local-soft);
+            color: var(--local);
+            font-size: 0.73rem;
+            font-weight: 600;
+        }
+        .local-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--local); }
+
+        /* Split-Screen Layout Grid */
+        .workspace-split {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 1080px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 24px 24px 64px;
+        }
+        .workspace-split.split-on {
+            max-width: 100%;
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
         }
 
-        /* FAQ Accordion Section */
-        .faq-section { margin-bottom: 40px; }
-        .faq-list { display: flex; flex-direction: column; gap: 10px; }
-        .faq-item {
-            background: var(--surface);
-            border: 1px solid var(--rule);
-            border-radius: 8px;
-            padding: 18px 20px;
-            transition: border-color 0.2s ease;
+        .tool-header { margin-bottom: 18px; }
+        .tool-meta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+        .tool-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 6px;
+            background: var(--brand-soft);
+            color: var(--brand);
+            font-size: 0.74rem;
+            font-weight: 600;
         }
-        .faq-item:hover { border-color: var(--signal-border); }
-        .faq-question {
+        h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1rem;
+            font-size: clamp(1.45rem, 2.8vw, 2rem);
             font-weight: 700;
-            color: var(--text-primary);
+            letter-spacing: -0.025em;
+            line-height: 1.18;
             margin-bottom: 6px;
         }
-        .faq-answer {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            line-height: 1.6;
+        .description { font-size: 0.92rem; color: var(--ink-2); max-width: 64ch; }
+
+        .tool-action-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; }
+        .btn-action-pill {
+            padding: 5px 11px;
+            border-radius: 7px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: var(--ink-2);
+            font-size: 0.76rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .btn-action-pill:hover { border-color: var(--line-strong); color: var(--ink); }
+        .btn-action-pill.copied { border-color: var(--local); color: var(--local); }
+
+        /* Focused Tool Surface Card */
+        .tool-surface-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            margin-bottom: 32px;
+        }
+        .workbench-hud-bar {
+            padding: 8px 16px;
+            background: var(--surface-2);
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--ink-3);
+        }
+        .tool-surface { padding: 20px; }
+
+        /* Split Pane Companion Panel */
+        .split-panel {
+            display: none;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            position: sticky;
+            top: 76px;
+            height: calc(100vh - 100px);
+            flex-direction: column;
+        }
+        .workspace-split.split-on .split-panel { display: flex; }
+        .split-bar {
+            padding: 10px 14px;
+            background: var(--surface-2);
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .split-select {
+            flex: 1;
+            padding: 6px 10px;
+            border-radius: 7px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--ink);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .split-frame { width: 100%; flex: 1; border: none; background: var(--paper); }
+
+        /* Harmonize older widget inline CSS so all 105 widgets adapt seamlessly to Light & Dark mode */
+        .tool-surface .tool-container {
+            background: transparent !important;
+            color: var(--ink) !important;
+            max-width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-family: inherit !important;
+            border: none !important;
+            box-shadow: none !important;
+        }
+        .tool-surface .tool-container h2,
+        .tool-surface .tool-container h3,
+        .tool-surface .tool-container label,
+        .tool-surface .tool-container p,
+        .tool-surface .tool-container span { color: var(--ink); }
+        .tool-surface .tool-container textarea,
+        .tool-surface .tool-container input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+        .tool-surface .tool-container select {
+            background: var(--surface-2) !important;
+            color: var(--ink) !important;
+            border: 1px solid var(--line-strong) !important;
+            border-radius: 8px !important;
+        }
+        .tool-surface .tool-container button {
+            background: var(--brand) !important;
+            color: #ffffff !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+        }
+        .tool-surface .tool-container pre,
+        .tool-surface .tool-container code {
+            background: var(--surface-2) !important;
+            color: var(--ink) !important;
+            border-color: var(--line) !important;
         }
 
-        /* Related Tools Grid */
-        .related-section { margin-bottom: 40px; }
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
-            gap: 12px;
-        }
+        /* Below-the-Fold Sections */
+        .section-title { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 12px; }
+        .faq-section { margin-bottom: 32px; }
+        .faq-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+        .faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 15px; }
+        .faq-question { font-size: 0.88rem; font-weight: 700; margin-bottom: 4px; }
+        .faq-answer { font-size: 0.82rem; color: var(--ink-2); }
+
+        .related-section { margin-bottom: 32px; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
         .related-card {
             background: var(--surface);
-            border: 1px solid var(--rule);
-            border-left: 2px solid transparent;
-            border-radius: 8px;
-            padding: 14px 18px;
-            text-decoration: none;
-            color: var(--text-primary);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            transition: border-color 0.2s ease, background 0.2s ease;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 12px 14px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            transition: border-color 0.15s, transform 0.15s;
         }
-        .related-card:hover {
-            border-left-color: var(--signal);
-            background: var(--surface-hover);
-        }
-        .related-card span { font-weight: 500; font-size: 0.9rem; }
+        .related-card:hover { border-color: var(--brand); transform: translateY(-1px); color: var(--brand); }
 
-        /* Footer */
-        footer {
-            margin-top: 56px;
-            padding: 32px 0 20px;
-            border-top: 1px solid var(--rule);
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-        }
-        .footer-brand {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 6px;
-        }
-        footer a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-        footer a:hover {
-            color: var(--signal);
-            text-decoration: none;
-        }
+        .affiliate-section { padding-top: 24px; border-top: 1px solid var(--line); margin-bottom: 28px; }
+        .affiliate-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+        .affiliate-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+        .affiliate-card:hover { border-color: var(--line-strong); }
+        .affiliate-card-header { display: flex; justify-content: space-between; align-items: center; }
+        .affiliate-title { font-size: 0.86rem; font-weight: 700; }
+        .affiliate-badge { font-size: 0.68rem; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand); }
+        .affiliate-desc { font-size: 0.77rem; color: var(--ink-2); }
+        .affiliate-cta { font-size: 0.75rem; font-weight: 600; color: var(--brand); }
+        .affiliate-disclosure { font-size: 0.71rem; color: var(--ink-3); margin-top: 8px; }
 
+        footer { padding-top: 20px; border-top: 1px solid var(--line); font-size: 0.78rem; color: var(--ink-3); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+        footer a:hover { color: var(--ink); text-decoration: underline; }
+
+        /* Embed Modal + Ctrl+K Modal */
+        .embed-modal-overlay, .cmd-overlay {
+            position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); backdrop-filter: blur(4px);
+            z-index: 90; display: none; align-items: center; justify-content: center; padding: 16px;
+        }
+        .cmd-overlay.open { display: flex; align-items: flex-start; padding-top: 12vh; }
+        .embed-modal-box, .cmd-box {
+            width: 100%; max-width: 540px; background: var(--surface); border: 1px solid var(--line-strong);
+            border-radius: 14px; padding: 18px; box-shadow: var(--shadow-lift);
+        }
+        .cmd-box { padding: 0; overflow: hidden; }
+        .cmd-input-row { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+        .cmd-input-row input { flex: 1; border: none; background: transparent; color: var(--ink); font-size: 0.9rem; outline: none; }
+        .cmd-results { max-height: 340px; overflow-y: auto; padding: 6px; }
+        .cmd-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-radius: 8px; font-size: 0.82rem; }
+        .cmd-item:hover { background: var(--surface-2); }
+        .embed-modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .embed-close-btn { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--ink-2); }
+        .embed-code-textarea { width: 100%; min-height: 90px; padding: 10px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; margin-bottom: 12px; }
+
+        /* Embed / Split-Pane Chrome Stripping (?embed=1) */
+        html.is-embed .sidebar,
+        html.is-embed .top-bar,
+        html.is-embed .tool-action-bar,
+        html.is-embed .affiliate-section,
+        html.is-embed .faq-section,
+        html.is-embed .related-section,
+        html.is-embed footer { display: none !important; }
+        html.is-embed .workspace-split { padding: 14px !important; }
+
+        @media (max-width: 960px) {
+            .sidebar { position: fixed; left: 0; top: 0; bottom: 0; transform: translateX(-100%); transition: transform 0.2s; }
+            .sidebar.open { transform: translateX(0); box-shadow: var(--shadow-lift); }
+            .mobile-menu-btn { display: inline-flex; }
+            .workspace-split.split-on { grid-template-columns: 1fr; }
+            .split-panel { position: static; height: 520px; }
+        }
         @media (max-width: 640px) {
-            .site-nav {
-                padding: 8px 14px;
-                border-radius: 8px;
-            }
-            .nav-links {
-                gap: 12px;
-            }
-            .nav-link {
-                font-size: 0.8rem;
-            }
-            .container {
-                padding: 16px 12px 60px;
-            }
-            .tool-surface {
-                padding: 14px;
-            }
+            .top-bar { padding: 0 14px; }
+            .workspace-split { padding: 16px 14px 48px; }
+            .local-pill { display: none; }
+            .tool-surface { padding: 14px; }
         }
     </style>
 </head>
 <body>
-
-    <!-- Slim Angular Navbar -->
-    <div class="nav-wrapper">
-        <nav class="site-nav">
-            <a href="/" class="nav-brand-wrap">
-                <span class="nav-logo-badge">⚡</span>
-                <span class="nav-brand">ai tool suite</span>
-            </a>
-            <div class="nav-links">
-                <a href="/#pdf-tools" class="nav-link">PDF</a>
-                <a href="/#ai-utilities" class="nav-link">AI</a>
-                <a href="/#developer-tools" class="nav-link">Developer</a>
-                <a href="/#text-tools" class="nav-link">Text</a>
-                <a href="/#design-tools" class="nav-link">Design</a>
-                <a href="/#seo-tools" class="nav-link">SEO</a>
+    <div class="app-shell">
+        <!-- Sidebar (Populated live from /tools-index.json) -->
+        <aside id="appSidebar" class="sidebar">
+            <div class="sidebar-head">
+                <a href="/" class="brand-lockup">
+                    <span class="brand-bolt"><svg viewBox="0 0 100 100" width="18" height="18"><path d="M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z" fill="#ffdd00" stroke="#f59e0b" stroke-width="2"/></svg></span>
+                    <span>ai tool suite</span>
+                </a>
+                <span id="sbTotalBadge" class="count-pill">105</span>
             </div>
-            <a href="/#quicklab" class="nav-cta-btn" style="background:var(--signal-dim);border:1px solid var(--signal-border);color:var(--signal);font-family:'IBM Plex Mono',monospace;font-size:0.75rem;font-weight:600;padding:6px 12px;border-radius:4px;text-decoration:none;transition:all 0.2s ease;">QuickLab</a>
-        </nav>
-    </div>
 
-    <div class="container">
-        <!-- Breadcrumb -->
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a>
-            <span class="breadcrumb-sep">/</span>
-            <a href="/#developer-tools">Developer Tools</a>
-            <span class="breadcrumb-sep">/</span>
-            <span class="breadcrumb-current">JavaScript Minifier & Compressor</span>
-        </nav>
-
-        <!-- Header -->
-        <header>
-            <div class="tool-badge">Developer Tools</div>
-            <h1>JavaScript Minifier & Compressor</h1>
-            <p class="description">Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.</p>
-        </header>
-
-        <!-- Tool Action Bar -->
-        <div class="tool-action-bar">
-            <button class="btn-action-pill" onclick="copyToolShareUrl(this)">
-                <span>Link</span> Copy Link
-            </button>
-            <a href="https://twitter.com/intent/tweet" class="btn-action-pill share-twitter-btn" target="_blank" rel="noopener">
-                <span>𝕏</span> Share
-            </a>
-            <a href="https://www.linkedin.com/sharing/share-offsite/" class="btn-action-pill share-linkedin-btn" target="_blank" rel="noopener">
-                <span>in</span> LinkedIn
-            </a>
-            <button class="btn-action-pill" onclick="openEmbedModal()">
-                <span>&lt;/&gt;</span> Embed Tool
-            </button>
-        </div>
-
-        <!-- Workbench HUD Status Bar -->
-        <div class="workbench-hud-bar">
-            <div class="workbench-hud-dots">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-                <span class="workbench-hud-title">aitoolsuite://sandbox &bull; JavaScript Minifier & Compressor</span>
+            <div class="sidebar-search-wrap">
+                <button type="button" class="sidebar-search-btn" onclick="openCmdPalette()">
+                    <span>Search all tools...</span>
+                    <span class="kbd">Ctrl K</span>
+                </button>
             </div>
-            <div class="workbench-hud-status">
-                <span class="pulse-dot"></span>
-                <span>In-Browser Sandbox &bull; Zero Latency</span>
-            </div>
-        </div>
 
-        <!-- Tool Widget Surface -->
-        <div class="tool-surface">
-            <style>
+            <div id="sidebarCats" class="sidebar-cats">
+                <a href="/" class="sb-tool-link">&larr; All Tools Overview</a>
+                <a href="/developer-tools.html" class="sb-tool-link active">Developer Tools</a>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="/about.html">About</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/privacy.html">Privacy</a>
+            </div>
+        </aside>
+
+        <div class="main-col">
+            <!-- Top Utility Bar -->
+            <div class="top-bar">
+                <div class="top-left">
+                    <button type="button" class="mobile-menu-btn" onclick="document.getElementById('appSidebar').classList.toggle('open')">Menu</button>
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <a href="/">Home</a>
+                        <span>/</span>
+                        <a href="/developer-tools.html">Developer Tools</a>
+                        <span>/</span>
+                        <span class="breadcrumb-current">JavaScript Minifier & Compressor</span>
+                    </nav>
+                </div>
+
+                <div class="top-right">
+                    <a id="prevToolBtn" href="/" class="util-btn" title="Previous tool in category">&larr; Prev</a>
+                    <a id="nextToolBtn" href="/" class="util-btn" title="Next tool in category">Next &rarr;</a>
+                    <button type="button" id="splitToggleBtn" class="util-btn" onclick="toggleSplitMode()">Split Screen</button>
+                    <span class="local-pill"><span class="local-dot"></span> Local</span>
+                    <button type="button" id="themeToggleBtn" class="util-btn" onclick="toggleSiteTheme()">Dark</button>
+                </div>
+            </div>
+
+            <!-- Workspace Grid (Supports Side-by-Side Split View) -->
+            <div id="workspaceSplit" class="workspace-split">
+                <div>
+                    <header class="tool-header">
+                        <div class="tool-meta-row">
+                            <a href="/developer-tools.html" class="tool-badge">Developer Tools</a>
+                        </div>
+                        <h1>JavaScript Minifier & Compressor</h1>
+                        <p class="description">Strip comments and unnecessary whitespace from JavaScript code safely in your browser with byte savings stats.</p>
+                    </header>
+
+                    <div class="tool-action-bar">
+                        <button type="button" class="btn-action-pill" onclick="copyShareStateUrl(this)">Copy State Link</button>
+                        <a href="https://twitter.com/intent/tweet" class="btn-action-pill share-twitter-btn" target="_blank" rel="noopener">Share X</a>
+                        <a href="https://www.linkedin.com/sharing/share-offsite/" class="btn-action-pill share-linkedin-btn" target="_blank" rel="noopener">LinkedIn</a>
+                        <button type="button" class="btn-action-pill" onclick="openEmbedModal()">&lt;/&gt; Embed</button>
+                    </div>
+
+                    <div class="tool-surface-card">
+                        <div class="workbench-hud-bar">
+                            <span>aitoolsuite://javascript-minifier-online</span>
+                            <span>Client-Side &middot; 0 ms</span>
+                        </div>
+                        <div class="tool-surface">
+                            <style>
 .tool-container { font-family: 'IBM Plex Sans', system-ui, sans-serif; background: #111116; padding: 20px; border-radius: 8px; box-sizing: border-box; max-width: 860px; margin: 0 auto; color: #f0f0f4; }
 .tool-container textarea { width: 100%; background: #08080a; color: #f0f0f4; border: 1px solid #22222a; border-radius: 6px; padding: 12px; box-sizing: border-box; font-family: 'IBM Plex Mono', monospace; font-size: 13px; margin-bottom: 12px; min-height: 160px; resize: vertical; }
 .tool-container textarea:focus { outline: none; border-color: #e2a53a; }
@@ -783,220 +713,341 @@ function copyJS(btn) {
     });
 }
 </script>
+                        </div>
+                    </div>
 
+                    
+                    <section class="faq-section">
+                        <h2 class="section-title">Frequently Asked Questions</h2>
+                        <div class="faq-list">
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">Does it preserve string literals and template strings?</h3>
+                                <p class="faq-answer">Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">Are my scripts uploaded anywhere?</h3>
+                                <p class="faq-answer">No, minification executes 100% client-side in browser memory.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">How much size can I save?</h3>
+                                <p class="faq-answer">The savings badge displays exact percentage and byte reductions immediately.</p>
+                            </div>
+                            
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section class="related-section">
+                        <h2 class="section-title">Related Tools</h2>
+                        <div class="related-grid">
+                            
+                            <a href="/css-minifier.html" class="related-card">CSS Minifier &rarr;</a>
+                            
+                            <a href="/html-minifier.html" class="related-card">HTML Minifier &rarr;</a>
+                            
+                            <a href="/json-minifier.html" class="related-card">JSON Minifier &rarr;</a>
+                            
+                        </div>
+                    </section>
+                    
+
+                    <section class="affiliate-section">
+                        <h2 class="section-title">Recommended developer infrastructure</h2>
+                        <div class="affiliate-grid">
+                            <a href="https://m.do.co/c/aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                                <div class="affiliate-card-header"><span class="affiliate-title">DigitalOcean Cloud</span><span class="affiliate-badge">$200 credit</span></div>
+                                <p class="affiliate-desc">SSD droplets, managed Postgres, and Kubernetes clusters deployed in seconds.</p>
+                                <span class="affiliate-cta">Claim $200 free credit &rarr;</span>
+                            </a>
+                            <a href="https://supabase.com/?ref=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                                <div class="affiliate-card-header"><span class="affiliate-title">Supabase Postgres</span><span class="affiliate-badge">Free tier</span></div>
+                                <p class="affiliate-desc">Dedicated Postgres DB, Auth, and instant REST/GraphQL APIs.</p>
+                                <span class="affiliate-cta">Start free project &rarr;</span>
+                            </a>
+                            <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
+                                <div class="affiliate-card-header"><span class="affiliate-title">NordVPN Security</span><span class="affiliate-badge">74% off</span></div>
+                                <p class="affiliate-desc">Protect your developer workstations, APIs, and DNS queries.</p>
+                                <span class="affiliate-cta">Get 74% off deal &rarr;</span>
+                            </a>
+                        </div>
+                        <p class="affiliate-disclosure">Affiliate Disclosure: Partner links may earn a commission at zero cost to you to fund free hosting.</p>
+                    </section>
+
+                    <footer>
+                        <span><strong>ai tool suite</strong> &middot; Zero uploads, runs locally.</span>
+                        <div style="display:flex; gap:14px;">
+                            <a href="/">All Tools</a>
+                            <a href="/about.html">About</a>
+                            <a href="/contact.html">Contact</a>
+                            <a href="/privacy.html">Privacy</a>
+                            <a href="/terms.html">Terms</a>
+                        </div>
+                    </footer>
+                </div>
+
+                <!-- Side-by-Side Split-Screen 2nd Tool Pane -->
+                <aside class="split-panel">
+                    <div class="split-bar">
+                        <select id="splitSelect" class="split-select" onchange="loadSplitTool(this.value)"></select>
+                        <button type="button" class="util-btn" onclick="toggleSplitMode()">Close</button>
+                    </div>
+                    <iframe id="splitFrame" class="split-frame" title="Split Workspace Companion Tool"></iframe>
+                </aside>
+            </div>
         </div>
-
-        <!-- Recommended Developer Stack & Free Credits -->
-        <section class="affiliate-section">
-            <h2 class="section-title">Recommended developer stack</h2>
-            <div class="affiliate-grid">
-                <a href="https://m.do.co/c/aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">DigitalOcean Cloud</span>
-                        <span class="affiliate-badge">$200 free credit</span>
-                    </div>
-                    <p class="affiliate-desc">Reliable SSD droplets, managed databases, and Kubernetes clusters deployed in seconds.</p>
-                    <span class="affiliate-cta">Claim $200 free credit</span>
-                </a>
-                <a href="https://supabase.com/?ref=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">Supabase Postgres</span>
-                        <span class="affiliate-badge">Free tier</span>
-                    </div>
-                    <p class="affiliate-desc">The open source Firebase alternative. Dedicated Postgres DB, instant Auth, and REST/GraphQL APIs.</p>
-                    <span class="affiliate-cta">Start free project</span>
-                </a>
-                <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=aitoolsuite" target="_blank" rel="noopener sponsored" class="affiliate-card">
-                    <div class="affiliate-card-header">
-                        <span class="affiliate-title">NordVPN Security</span>
-                        <span class="affiliate-badge">74% off deal</span>
-                    </div>
-                    <p class="affiliate-desc">Protect your developer workstations, APIs, and DNS queries with fast, encrypted tunnels.</p>
-                    <span class="affiliate-cta">Get 74% off deal</span>
-                </a>
-            </div>
-            <p class="affiliate-disclosure">Affiliate Disclosure: We may earn a commission from partner signups at zero cost to you, which funds our free tools and ad-free hosting.</p>
-        </section>
-
-        <!-- FAQ Section -->
-        
-        <section class="faq-section">
-            <h2 class="section-title">Frequently Asked Questions</h2>
-            <div class="faq-list">
-                
-                <div class="faq-item">
-                    <h3 class="faq-question">Does it preserve string literals and template strings?</h3>
-                    <p class="faq-answer">Yes, single, double, and backtick template strings remain untouched while comments and extra spaces are removed.</p>
-                </div>
-                
-                <div class="faq-item">
-                    <h3 class="faq-question">Are my scripts uploaded anywhere?</h3>
-                    <p class="faq-answer">No, minification executes 100% client-side in browser memory.</p>
-                </div>
-                
-                <div class="faq-item">
-                    <h3 class="faq-question">How much size can I save?</h3>
-                    <p class="faq-answer">The savings badge displays exact percentage and byte reductions immediately.</p>
-                </div>
-                
-            </div>
-        </section>
-        
-
-        <!-- Related Tools -->
-        
-        <section class="related-section">
-            <h2 class="section-title">Explore Related Tools</h2>
-            <div class="related-grid">
-                
-                <a href="/css-minifier.html" class="related-card">
-                    <span>CSS Minifier</span>
-                </a>
-                
-                <a href="/html-minifier.html" class="related-card">
-                    <span>HTML Minifier</span>
-                </a>
-                
-                <a href="/json-minifier.html" class="related-card">
-                    <span>JSON Minifier</span>
-                </a>
-                
-            </div>
-        </section>
-        
-
-        <footer>
-            <div class="footer-brand">ai tool suite</div>
-            <p>Free. Private. Open.</p>
-            <div style="margin-top: 10px; display: flex; justify-content: center; gap: 16px; font-size: 0.85rem;">
-                <a href="/">All Tools</a>
-                <a href="/about.html">About</a>
-                <a href="/contact.html">Contact</a>
-                <a href="/privacy.html">Privacy Policy</a>
-                <a href="/terms.html">Terms of Service</a>
-            </div>
-        </footer>
     </div>
 
-    <!-- GoatCounter Analytics & Admin Ignore Filter -->
+    <!-- Global Ctrl+K Search Palette -->
+    <div id="cmdOverlay" class="cmd-overlay" onclick="if(event.target === this) closeCmdPalette()">
+        <div class="cmd-box">
+            <div class="cmd-input-row">
+                <input id="cmdInput" type="text" placeholder="Jump to any tool..." autocomplete="off" />
+                <button type="button" onclick="closeCmdPalette()" class="kbd" style="cursor:pointer;">Esc</button>
+            </div>
+            <div id="cmdResults" class="cmd-results"></div>
+        </div>
+    </div>
+
+    <!-- Embed Modal -->
+    <div id="embedModal" class="embed-modal-overlay" onclick="if(event.target === this) closeEmbedModal()">
+        <div class="embed-modal-box">
+            <div class="embed-modal-header">
+                <h3>Embed this Tool</h3>
+                <button type="button" class="embed-close-btn" onclick="closeEmbedModal()">&times;</button>
+            </div>
+            <textarea id="embedSnippetText" class="embed-code-textarea" readonly></textarea>
+            <div style="display:flex; justify-content:flex-end; gap:8px;">
+                <button type="button" class="btn-action-pill" onclick="closeEmbedModal()">Close</button>
+                <button type="button" class="btn-action-pill" style="background:var(--brand); color:#fff; border-color:var(--brand);" onclick="copyEmbedSnippet(this)">Copy Code</button>
+            </div>
+        </div>
+    </div>
+
     <script>
         if (window.location.search.includes('admin=true') || window.location.search.includes('ignore=true')) {
             localStorage.setItem('skip_analytics', 'true');
-            alert('✅ Admin Mode Activated: Your browser is now permanently excluded from GoatCounter analytics.');
+            alert('Admin Mode Activated: Excluded from GoatCounter.');
         }
         if (localStorage.getItem('skip_analytics') === 'true' || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
             window.goatcounter = { no_onload: true };
         }
     </script>
     <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script>
-        function trackToolAction(actionName) {
-            if (window.goatcounter && window.goatcounter.count) {
-                window.goatcounter.count({
-                    path: 'use-' + actionName,
-                    title: 'Tool Action: ' + actionName,
-                    event: true
-                });
-            }
-        }
 
-        // Automatically track tool button clicks and copy events
-        document.addEventListener('DOMContentLoaded', () => {
-            const surface = document.querySelector('.tool-surface');
-            if (surface) {
-                surface.addEventListener('click', (e) => {
-                    const btn = e.target.closest('button');
-                    if (btn) {
-                        const btnText = btn.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-');
-                        const toolSlug = window.location.pathname.replace(/^\//, '').replace('.html', '') || 'tool';
-                        trackToolAction(toolSlug + '--' + btnText);
+    <script>
+        const CURRENT_SLUG = "javascript-minifier-online";
+        const CURRENT_CAT_SLUG = "developer-tools";
+        let TOOL_INDEX_DATA = null;
+
+        function toggleSiteTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('aitoolsuite_theme', isDark ? 'dark' : 'light'); } catch(e){}
+            updateThemeBtn();
+            // Reload split iframe to sync dark mode
+            const fr = document.getElementById('splitFrame');
+            if (fr && fr.src) fr.src = fr.src;
+        }
+        function updateThemeBtn() {
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = document.documentElement.classList.contains('dark') ? 'Light' : 'Dark';
+        }
+        updateThemeBtn();
+
+        // Hydrate live Sidebar, Prev/Next, Ctrl+K Palette, and Split-Screen Picker from /tools-index.json
+        fetch('/tools-index.json').then(r => r.ok ? r.json() : null).then(data => {
+            if (!data || !data.categories) return;
+            TOOL_INDEX_DATA = data;
+            const totalBadge = document.getElementById('sbTotalBadge');
+            if (totalBadge) totalBadge.textContent = data.total_tools;
+
+            const sb = document.getElementById('sidebarCats');
+            const splitSel = document.getElementById('splitSelect');
+            sb.innerHTML = '<a href="/" class="sb-tool-link" style="font-weight:600; flex-shrink:0;">&larr; All ' + data.total_tools + ' Tools</a>';
+            sb.scrollTop = 0;
+
+            let flatCatTools = [];
+            data.categories.forEach(c => {
+                const isCurCat = c.slug === CURRENT_CAT_SLUG;
+                const wrap = document.createElement('div');
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'sb-cat-row';
+                btn.innerHTML = `<span>${c.name}</span><span class="mono" style="font-size:0.72rem; color:var(--ink-3);">${c.count}</span>`;
+                const sub = document.createElement('div');
+                sub.className = 'sb-cat-sub' + (isCurCat ? ' open' : '');
+                btn.onclick = () => sub.classList.toggle('open');
+
+                c.tools.forEach(t => {
+                    const a = document.createElement('a');
+                    a.href = '/' + t.slug + '.html';
+                    a.className = 'sb-tool-link' + (t.slug === CURRENT_SLUG ? ' active' : '');
+                    a.textContent = t.name;
+                    sub.appendChild(a);
+
+                    if (splitSel) {
+                        const opt = document.createElement('option');
+                        opt.value = t.slug;
+                        opt.textContent = `${c.name}: ${t.name}`;
+                        splitSel.appendChild(opt);
                     }
                 });
+                wrap.appendChild(btn);
+                wrap.appendChild(sub);
+                sb.appendChild(wrap);
+
+                if (isCurCat) flatCatTools = c.tools;
+            });
+
+            // Configure Prev / Next sequential navigation
+            if (flatCatTools.length > 1) {
+                const i = flatCatTools.findIndex(x => x.slug === CURRENT_SLUG);
+                if (i !== -1) {
+                    const prev = flatCatTools[(i - 1 + flatCatTools.length) % flatCatTools.length];
+                    const next = flatCatTools[(i + 1) % flatCatTools.length];
+                    const pb = document.getElementById('prevToolBtn');
+                    const nb = document.getElementById('nextToolBtn');
+                    pb.href = '/' + prev.slug + '.html'; pb.title = prev.name;
+                    nb.href = '/' + next.slug + '.html'; nb.title = next.name;
+                }
             }
 
-            // Populate viral share buttons dynamically
-            const curUrl = window.location.href;
-            const toolHeading = document.querySelector('h1') ? document.querySelector('h1').innerText : 'Developer Utility';
-            
-            const twBtn = document.querySelector('.share-twitter-btn');
-            if (twBtn) {
-                twBtn.href = `https://twitter.com/intent/tweet?text=${encodeURIComponent('Check out this fast, free developer tool: ' + toolHeading)}&url=${encodeURIComponent(curUrl)}`;
+            // Auto-open Split-Screen if ?split=... param is passed
+            const sp = new URLSearchParams(window.location.search).get('split');
+            if (sp) {
+                document.getElementById('workspaceSplit').classList.add('split-on');
+                document.getElementById('splitToggleBtn').classList.add('active');
+                const targetSlug = (sp === '1' || !splitSel.querySelector(`option[value="${sp}"]`))
+                    ? (CURRENT_SLUG === 'json-formatter' ? 'jwt-decoder-and-debugger' : 'json-formatter')
+                    : sp;
+                splitSel.value = targetSlug;
+                loadSplitTool(targetSlug);
             }
-            const liBtn = document.querySelector('.share-linkedin-btn');
-            if (liBtn) {
-                liBtn.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(curUrl)}`;
-            }
+        }).catch(() => {});
 
-            const embedSnippet = `<iframe src="${curUrl}" width="100%" height="650" frameborder="0" style="border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; max-width: 900px; width: 100%;"></iframe>\n<p style="font-size: 12px; color: #7a7a86;">Tool powered by <a href="${curUrl}" target="_blank" rel="noopener">aitoolsuite</a></p>`;
-            const embedArea = document.getElementById('embedSnippetText');
-            if (embedArea) embedArea.value = embedSnippet;
+        function toggleSplitMode() {
+            const ws = document.getElementById('workspaceSplit');
+            const btn = document.getElementById('splitToggleBtn');
+            const on = ws.classList.toggle('split-on');
+            btn.classList.toggle('active', on);
+            if (on) {
+                const sel = document.getElementById('splitSelect');
+                if (sel && sel.value) loadSplitTool(sel.value);
+            }
+        }
+        function loadSplitTool(slug) {
+            const fr = document.getElementById('splitFrame');
+            if (fr && slug) fr.src = '/' + slug + '.html?embed=1';
+        }
+
+        // Ctrl+K Global Command Palette
+        const cmdOverlay = document.getElementById('cmdOverlay');
+        const cmdInput = document.getElementById('cmdInput');
+        const cmdResults = document.getElementById('cmdResults');
+        function openCmdPalette() {
+            cmdOverlay.classList.add('open');
+            cmdInput.value = '';
+            renderCmdResults('');
+            setTimeout(() => cmdInput.focus(), 20);
+        }
+        function closeCmdPalette() { cmdOverlay.classList.remove('open'); }
+        function renderCmdResults(q) {
+            if (!TOOL_INDEX_DATA) { cmdResults.innerHTML = '<div style="padding:16px;text-align:center;font-size:0.8rem;color:var(--ink-3);">Loading tools...</div>'; return; }
+            const term = q.toLowerCase().trim();
+            const hits = [];
+            TOOL_INDEX_DATA.categories.forEach(c => {
+                c.tools.forEach(t => {
+                    if (!term || (t.name + ' ' + c.name + ' ' + t.tags).toLowerCase().includes(term)) {
+                        hits.push({ ...t, cat: c.name });
+                    }
+                });
+            });
+            cmdResults.innerHTML = '';
+            const items = hits.slice(0, 14);
+            if (!items.length) {
+                cmdResults.innerHTML = '<div style="padding:16px;text-align:center;font-size:0.8rem;color:var(--ink-3);">No matching tools</div>';
+                return;
+            }
+            items.forEach(t => {
+                const a = document.createElement('a');
+                a.className = 'cmd-item';
+                a.setAttribute('href', '/' + t.slug + '.html');
+                const left = document.createElement('span');
+                left.textContent = t.name;
+                const right = document.createElement('span');
+                right.className = 'mono';
+                right.style.cssText = 'font-size:0.72rem;color:var(--ink-3);';
+                right.textContent = t.cat;
+                a.appendChild(left);
+                a.appendChild(right);
+                cmdResults.appendChild(a);
+            });
+        }
+        cmdInput.addEventListener('input', e => renderCmdResults(e.target.value));
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCmdPalette(); }
+            else if (e.key === 'Escape') closeCmdPalette();
         });
 
-        // Global unified copy helper for widgets and tool surfaces
+        // Shareable State URL + Embed Snippet
+        function restoreUrlState() {
+            try {
+                if (window.location.hash.startsWith('#state=')) {
+                    const b64 = decodeURIComponent(window.location.hash.slice(7));
+                    const val = decodeURIComponent(escape(atob(b64)));
+                    const ta = document.querySelector('.tool-surface textarea');
+                    if (ta) { ta.value = val; ta.dispatchEvent(new Event('input', { bubbles: true })); }
+                }
+            } catch(e){}
+        }
+        function copyShareStateUrl(btn) {
+            let url = window.location.origin + window.location.pathname;
+            try {
+                const ta = document.querySelector('.tool-surface textarea');
+                if (ta && ta.value.trim() && ta.value.length < 3000) {
+                    const encoded = btoa(unescape(encodeURIComponent(ta.value)));
+                    url += '#state=' + encodeURIComponent(encoded);
+                }
+            } catch(e){}
+            navigator.clipboard.writeText(url).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = 'Copied State Link';
+                btn.classList.add('copied');
+                setTimeout(() => { btn.textContent = orig; btn.classList.remove('copied'); }, 1800);
+            });
+        }
+
         window.copyToClipboard = function(text, btnElement, successMsg = 'Copied!') {
             navigator.clipboard.writeText(text).then(() => {
                 if (!btnElement) return;
                 const orig = btnElement.innerText;
                 btnElement.innerText = successMsg;
-                btnElement.classList.add('copied');
-                setTimeout(() => {
-                    btnElement.innerText = orig;
-                    btnElement.classList.remove('copied');
-                }, 1800);
+                setTimeout(() => btnElement.innerText = orig, 1600);
             });
         };
-
-        function copyToolShareUrl(btn) {
-            navigator.clipboard.writeText(window.location.href).then(() => {
-                const orig = btn.innerHTML;
-                btn.innerHTML = '<span>✓</span> Copied!';
-                btn.classList.add('copied');
-                setTimeout(() => {
-                    btn.innerHTML = orig;
-                    btn.classList.remove('copied');
-                }, 2000);
-            });
-        }
-
-        function openEmbedModal() {
-            const m = document.getElementById('embedModal');
-            if (m) m.style.display = 'flex';
-        }
-
-        function closeEmbedModal() {
-            const m = document.getElementById('embedModal');
-            if (m) m.style.display = 'none';
-        }
-
+        function openEmbedModal() { document.getElementById('embedModal').style.display = 'flex'; }
+        function closeEmbedModal() { document.getElementById('embedModal').style.display = 'none'; }
         function copyEmbedSnippet(btn) {
-            const snippet = document.getElementById('embedSnippetText').value;
-            navigator.clipboard.writeText(snippet).then(() => {
-                const orig = btn.innerText;
-                btn.innerText = 'Copied to Clipboard!';
-                setTimeout(() => btn.innerText = orig, 2000);
+            navigator.clipboard.writeText(document.getElementById('embedSnippetText').value).then(() => {
+                const orig = btn.innerText; btn.innerText = 'Copied!'; setTimeout(() => btn.innerText = orig, 1800);
             });
         }
-    </script>
 
-    <!-- Embed Modal Dialog -->
-    <div id="embedModal" class="embed-modal-overlay" onclick="if(event.target === this) closeEmbedModal()">
-        <div class="embed-modal-box">
-            <div class="embed-modal-header">
-                <h3>Embed this Tool on Your Site</h3>
-                <button class="embed-close-btn" onclick="closeEmbedModal()">&times;</button>
-            </div>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.5;">
-                Copy and paste this snippet into your blog, documentation, or tech site to embed this interactive utility:
-            </p>
-            <textarea id="embedSnippetText" class="embed-code-textarea" readonly></textarea>
-            <div style="display: flex; justify-content: flex-end; gap: 10px;">
-                <button class="btn-action-pill" onclick="closeEmbedModal()">Close</button>
-                <button class="btn-action-pill" style="background: var(--signal); color: var(--void); border-color: var(--signal); font-weight: 600;" onclick="copyEmbedSnippet(this)">
-                    Copy Embed Code
-                </button>
-            </div>
-        </div>
-    </div>
+        document.addEventListener('DOMContentLoaded', () => {
+            restoreUrlState();
+            const curUrl = window.location.origin + window.location.pathname;
+            const title = document.querySelector('h1')?.innerText || 'Developer Utility';
+            const tw = document.querySelector('.share-twitter-btn');
+            const li = document.querySelector('.share-linkedin-btn');
+            if (tw) tw.href = `https://twitter.com/intent/tweet?text=${encodeURIComponent('Fast browser utility: ' + title)}&url=${encodeURIComponent(curUrl)}`;
+            if (li) li.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(curUrl)}`;
+            const emb = document.getElementById('embedSnippetText');
+            if (emb) emb.value = `<iframe src="${curUrl}?embed=1" width="100%" height="620" frameborder="0" style="border:1px solid #e2e8f0;border-radius:12px;"></iframe>`;
+        });
+    </script>
     <script>
         if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
             navigator.serviceWorker.register('/sw.js').catch(() => {});

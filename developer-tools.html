@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Tools (46 Free Online Tools) | AI Tool Suite</title>
+    <meta name="description" content="Explore 46 free browser-native Developer Tools on AI Tool Suite. Fast, private, zero-upload utilities running directly in memory.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Developer Tools — 46 Browser Utilities | AI Tool Suite">
+    <meta property="og:description" content="Free, zero-upload Developer Tools running strictly inside your browser.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aitoolsuite.lol/developer-tools.html">
+    <link rel="canonical" href="https://aitoolsuite.lol/developer-tools.html">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234361ee'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23ffdd00' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="alternate icon" href="/favicon.svg">
+    <link rel="manifest" href="/manifest.json">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Developer Tools",
+        "description": "46 free browser utilities in Developer Tools.",
+        "url": "https://aitoolsuite.lol/developer-tools.html"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aitoolsuite.lol/"},
+            {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://aitoolsuite.lol/developer-tools.html"}
+        ]
+    }
+    </script>
+
+    <script>
+        (function(){
+            try { if (localStorage.getItem('aitoolsuite_theme') === 'dark') document.documentElement.classList.add('dark'); } catch(e){}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --paper: #f4f6f9; --sidebar: #ebeff5; --surface: #ffffff; --surface-2: #f1f5f9;
+            --ink: #0f172a; --ink-2: #475569; --ink-3: #64748b;
+            --line: rgba(15, 23, 42, 0.10); --line-strong: rgba(15, 23, 42, 0.22);
+            --brand: #2563eb; --brand-soft: rgba(37, 99, 235, 0.09);
+            --local: #15803d; --local-soft: rgba(21, 128, 61, 0.10);
+            --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-lift: 0 14px 32px rgba(15, 23, 42, 0.09);
+        }
+        html.dark {
+            --paper: #0e1116; --sidebar: #141820; --surface: #1a1f28; --surface-2: #222834;
+            --ink: #f1f5f9; --ink-2: #94a3b8; --ink-3: #64748b;
+            --line: rgba(255, 255, 255, 0.09); --line-strong: rgba(255, 255, 255, 0.20);
+            --brand: #60a5fa; --brand-soft: rgba(96, 165, 250, 0.12);
+            --local: #4ade80; --local-soft: rgba(74, 222, 128, 0.12);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'IBM Plex Sans', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.55; min-height: 100vh; }
+        a { color: inherit; text-decoration: none; }
+        .mono { font-family: 'IBM Plex Mono', monospace; }
+        .app-shell { display: flex; min-height: 100vh; }
+        .sidebar { width: 256px; flex-shrink: 0; background: var(--sidebar); border-right: 1px solid var(--line); display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; z-index: 40; }
+        .sidebar-head { height: 56px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+        .brand-lockup { display: inline-flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.96rem; }
+        .brand-bolt { width: 28px; height: 28px; border-radius: 8px; background: #4361ee; padding: 4px; display: inline-flex; align-items: center; justify-content: center; }
+        .count-pill { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); }
+        .sidebar-cats { flex: 1; overflow-y: auto; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px; }
+        .sb-cat-link { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; border-radius: 8px; font-size: 0.82rem; font-weight: 500; color: var(--ink-2); }
+        .sb-cat-link:hover { background: rgba(128,128,128,0.08); color: var(--ink); }
+        .sb-cat-link.active { background: var(--ink); color: var(--surface); font-weight: 600; }
+        .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+        .top-bar { height: 56px; padding: 0 28px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .mobile-menu-btn { display: none; padding: 6px 10px; border-radius: 7px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+        .local-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; background: var(--local-soft); color: var(--local); font-size: 0.75rem; font-weight: 600; }
+        .local-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--local); }
+        .theme-btn { padding: 6px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 0.76rem; font-weight: 600; cursor: pointer; }
+        .page-wrap { max-width: 1120px; width: 100%; margin: 0 auto; padding: 28px 28px 64px; }
+        .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--ink-3); margin-bottom: 12px; }
+        .breadcrumb a:hover { color: var(--ink); text-decoration: underline; }
+        h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 700; letter-spacing: -0.025em; margin-bottom: 8px; }
+        .sub { font-size: 0.95rem; color: var(--ink-2); max-width: 60ch; margin-bottom: 20px; }
+        .filter-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+        .search-inline { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line); width: 320px; max-width: 100%; }
+        .search-inline input { border: none; background: transparent; color: var(--ink); font-size: 0.84rem; width: 100%; outline: none; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow-xs); transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+        .tool-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-lift); }
+        .tool-card h2 { font-size: 0.94rem; font-weight: 700; }
+        .tool-card p { font-size: 0.8rem; color: var(--ink-2); line-height: 1.45; }
+        .faq-block { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .faq-card h3 { font-size: 0.92rem; font-weight: 700; margin-bottom: 4px; }
+        .faq-card p { font-size: 0.82rem; color: var(--ink-2); }
+        @media (max-width: 960px) {
+            .sidebar { position: fixed; left: 0; top: 0; bottom: 0; transform: translateX(-100%); transition: transform 0.2s; }
+            .sidebar.open { transform: translateX(0); }
+            .mobile-menu-btn { display: inline-flex; }
+        }
+        @media (max-width: 640px) { .top-bar { padding: 0 14px; } .page-wrap { padding: 18px 14px 48px; } .local-pill { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="app-shell">
+        <aside id="appSidebar" class="sidebar">
+            <div class="sidebar-head">
+                <a href="/" class="brand-lockup">
+                    <span class="brand-bolt"><svg viewBox="0 0 100 100" width="18" height="18"><path d="M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z" fill="#ffdd00" stroke="#f59e0b" stroke-width="2"/></svg></span>
+                    <span>ai tool suite</span>
+                </a>
+                <span class="count-pill">105</span>
+            </div>
+            <div class="sidebar-cats">
+                <a href="/" class="sb-cat-link"><span>&larr; All 105 Tools</span></a>
+                
+                <a href="/developer-tools.html" class="sb-cat-link active">
+                    <span>Developer Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">46</span>
+                </a>
+                
+                <a href="/design-tools.html" class="sb-cat-link ">
+                    <span>Design Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">29</span>
+                </a>
+                
+                <a href="/text-tools.html" class="sb-cat-link ">
+                    <span>Text Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">11</span>
+                </a>
+                
+                <a href="/pdf-tools.html" class="sb-cat-link ">
+                    <span>PDF Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">8</span>
+                </a>
+                
+                <a href="/ai-utilities.html" class="sb-cat-link ">
+                    <span>AI Utilities</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">8</span>
+                </a>
+                
+                <a href="/seo-tools.html" class="sb-cat-link ">
+                    <span>SEO Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">3</span>
+                </a>
+                
+            </div>
+        </aside>
+
+        <div class="main-col">
+            <div class="top-bar">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <button type="button" class="mobile-menu-btn" onclick="document.getElementById('appSidebar').classList.toggle('open')">Menu</button>
+                    <div class="breadcrumb" style="margin:0;">
+                        <a href="/">Home</a> <span>/</span> <strong style="color:var(--ink);">Developer Tools</strong>
+                    </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span class="local-pill"><span class="local-dot"></span> Local &middot; No uploads</span>
+                    <button type="button" id="themeToggleBtn" class="theme-btn" onclick="toggleSiteTheme()">Dark mode</button>
+                </div>
+            </div>
+
+            <div class="page-wrap">
+                <header>
+                    <h1>Developer Tools <span class="mono" style="font-size:0.55em; color:var(--ink-3); font-weight:600;">(46)</span></h1>
+                    <p class="sub">All 46 browser-native Developer Tools utilities execute directly in memory without logins or file uploads.</p>
+                </header>
+
+                <div class="filter-row">
+                    <div class="search-inline">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--ink-3);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input id="catSearch" type="text" placeholder="Filter 46 Developer Tools..." oninput="filterCatTools()">
+                    </div>
+                    <a href="/" class="mono" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Browse all 105 tools &rarr;</a>
+                </div>
+
+                <div class="tools-grid" id="catToolsGrid">
+                    
+                    <a href="/ascii-binary-converter.html" class="tool-card" data-search="text to ascii and binary byte converter convert plaintext into 8-bit binary bytes, hexadecimal numbers, and ascii decimal character codes with real-time tr... ">
+                        <h2>Text to ASCII and Binary Byte Converter</h2>
+                        <p>Convert plaintext into 8-bit binary bytes, hexadecimal numbers, and ASCII decimal character codes with real-time tr...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/aspect-ratio-calculator.html" class="tool-card" data-search="aspect ratio & resolution calculator calculate screen dimensions, video aspect ratios (16:9, 9:16, 4:3, 1:1), and pixel scaling for responsive web desig... ">
+                        <h2>Aspect Ratio & Resolution Calculator</h2>
+                        <p>Calculate screen dimensions, video aspect ratios (16:9, 9:16, 4:3, 1:1), and pixel scaling for responsive web desig...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/base64-encoder.html" class="tool-card" data-search="base64 encoder & decoder encode text to base64 format or decode base64 strings back to plain readable text. 100% free, private, and runs in ... ">
+                        <h2>Base64 Encoder & Decoder</h2>
+                        <p>Encode text to Base64 format or decode Base64 strings back to plain readable text. 100% free, private, and runs in ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/base64-url-safe-encoder.html" class="tool-card" data-search="base64 url-safe encoder & decoder (rfc 4648) encode and decode url-safe base64 strings replacing plus and slash characters with hyphens and underscores. 100% fr... ">
+                        <h2>Base64 URL-Safe Encoder & Decoder (RFC 4648)</h2>
+                        <p>Encode and decode URL-safe Base64 strings replacing plus and slash characters with hyphens and underscores. 100% fr...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/bulk-uuid-generator.html" class="tool-card" data-search="bulk uuid v4 generator (up to 500 ids) generate batches of up to 500 cryptographically secure uuid v4 identifiers with uppercase, lowercase, and hyphen op... ">
+                        <h2>Bulk UUID v4 Generator (Up to 500 IDs)</h2>
+                        <p>Generate batches of up to 500 cryptographically secure UUID v4 identifiers with uppercase, lowercase, and hyphen op...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/chmod-calculator.html" class="tool-card" data-search="chmod permissions calculator calculate linux/unix file permissions numerically (755, 644) and symbolic notation (rwxr-xr-x) with interactive che... ">
+                        <h2>Chmod Permissions Calculator</h2>
+                        <p>Calculate Linux/Unix file permissions numerically (755, 644) and symbolic notation (rwxr-xr-x) with interactive che...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/cidr-subnet-calculator.html" class="tool-card" data-search="ipv4 cidr subnet & ip range calculator calculate subnet masks, usable host ip ranges, broadcast ips, and wildcard masks for ipv4 cidr blocks (/8 to /32). ... ">
+                        <h2>IPv4 CIDR Subnet & IP Range Calculator</h2>
+                        <p>Calculate subnet masks, usable host IP ranges, broadcast IPs, and wildcard masks for IPv4 CIDR blocks (/8 to /32). ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/cron-expression-generator.html" class="tool-card" data-search="cron expression generator & explainer generate and decode standard cron schedule expressions with human-readable explanations and quick presets. 100% fre... github actions interval job linux schedule timer">
+                        <h2>Cron Expression Generator & Explainer</h2>
+                        <p>Generate and decode standard cron schedule expressions with human-readable explanations and quick presets. 100% fre...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/csv-deduplicator-and-cleaner.html" class="tool-card" data-search="csv deduplicator & whitespace cleaner remove duplicate rows from csv data and clean trailing whitespace while preserving table structure. 100% free, priv... ">
+                        <h2>CSV Deduplicator & Whitespace Cleaner</h2>
+                        <p>Remove duplicate rows from CSV data and clean trailing whitespace while preserving table structure. 100% free, priv...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/csv-to-json-converter.html" class="tool-card" data-search="csv to json converter convert csv data, excel rows, and tab-delimited text into formatted json arrays instantly in your browser. api beautify lint object parse pretty validate">
+                        <h2>CSV to JSON Converter</h2>
+                        <p>Convert CSV data, Excel rows, and tab-delimited text into formatted JSON arrays instantly in your browser.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/curl-to-fetch-converter.html" class="tool-card" data-search="curl to javascript fetch converter convert curl commands into clean modern javascript fetch and axios api requests with async/await syntax. 100% free,... ">
+                        <h2>cURL to JavaScript Fetch Converter</h2>
+                        <p>Convert cURL commands into clean modern JavaScript Fetch and Axios API requests with async/await syntax. 100% free,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/curl-to-python-converter.html" class="tool-card" data-search="curl to python converter convert curl commands into clean python requests code, headers, and payloads instantly in your browser. ">
+                        <h2>cURL to Python Converter</h2>
+                        <p>Convert cURL commands into clean Python requests code, headers, and payloads instantly in your browser.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/env-to-json-converter.html" class="tool-card" data-search=".env to json environment converter convert .env key-value variables into formatted json configuration objects and javascript process.env definitions. ... api beautify lint object parse pretty validate">
+                        <h2>.env to JSON Environment Converter</h2>
+                        <p>Convert .env key-value variables into formatted JSON configuration objects and JavaScript process.env definitions. ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/git-command-helper.html" class="tool-card" data-search="interactive git scenario & command generator find the exact git commands for your scenario: undoing commits, branching, stashing, rebasing, and disaster recover... ">
+                        <h2>Interactive Git Scenario & Command Generator</h2>
+                        <p>Find the exact Git commands for your scenario: undoing commits, branching, stashing, rebasing, and disaster recover...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/hash-generator.html" class="tool-card" data-search="hash generator (md5, sha-256) generate secure cryptographic hash strings using md5, sha-1, sha-256, and sha-512. 100% free, private, and runs in ... checksum digest encrypt md5 sha256">
+                        <h2>Hash Generator (MD5, SHA-256)</h2>
+                        <p>Generate secure cryptographic hash strings using MD5, SHA-1, SHA-256, and SHA-512. 100% free, private, and runs in ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/html-entity-encoder.html" class="tool-card" data-search="html entity encoder & decoder convert special characters, symbols, and quotes into safe html entities (&amp;, &lt;, &gt;) to prevent xss and form... ">
+                        <h2>HTML Entity Encoder & Decoder</h2>
+                        <p>Convert special characters, symbols, and quotes into safe HTML entities (&amp;, &lt;, &gt;) to prevent XSS and form...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/html-minifier.html" class="tool-card" data-search="html minifier & compressor minify html documents and component templates. remove comments, whitespace, and line breaks to optimize dom load sp... ">
+                        <h2>HTML Minifier & Compressor</h2>
+                        <p>Minify HTML documents and component templates. Remove comments, whitespace, and line breaks to optimize DOM load sp...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/html-table-generator.html" class="tool-card" data-search="html table & css styler generator create custom html tables with headers, striped rows, and clean responsive css styling with live visual preview. 10... ">
+                        <h2>HTML Table & CSS Styler Generator</h2>
+                        <p>Create custom HTML tables with headers, striped rows, and clean responsive CSS styling with live visual preview. 10...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/html-to-jsx-converter.html" class="tool-card" data-search="html to react jsx component converter transform html markup into clean react and next.js jsx syntax with automated class to classname, self-closing tags,... ">
+                        <h2>HTML to React JSX Component Converter</h2>
+                        <p>Transform HTML markup into clean React and Next.js JSX syntax with automated class to className, self-closing tags,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/http-status-code-lookup.html" class="tool-card" data-search="http status code reference & debugger instant lookup and debugging guide for all http status codes (1xx-5xx) with rfc specifications and troubleshooting ... ">
+                        <h2>HTTP Status Code Reference & Debugger</h2>
+                        <p>Instant lookup and debugging guide for all HTTP status codes (1xx-5xx) with RFC specifications and troubleshooting ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-diff-comparator.html" class="tool-card" data-search="json difference & key comparator compare two json objects side-by-side to detect added, removed, and modified keys with syntax highlighting. 100% fr... api beautify changes compare difference lint merge object parse pretty validate">
+                        <h2>JSON Difference & Key Comparator</h2>
+                        <p>Compare two JSON objects side-by-side to detect added, removed, and modified keys with syntax highlighting. 100% fr...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-flattener-tool.html" class="tool-card" data-search="json object flattener & unflattener flatten deep nested json objects into dot-notation paths and unflatten dot-notation back into nested json. 100% fre... api beautify lint object parse pretty validate">
+                        <h2>JSON Object Flattener & Unflattener</h2>
+                        <p>Flatten deep nested JSON objects into dot-notation paths and unflatten dot-notation back into nested JSON. 100% fre...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-formatter.html" class="tool-card" data-search="json formatter & validator format, validate, and beautify json data instantly with syntax highlighting and tree view. 100% free, private, and ... api beautify lint object parse pretty validate">
+                        <h2>JSON Formatter & Validator</h2>
+                        <p>Format, validate, and beautify JSON data instantly with syntax highlighting and tree view. 100% free, private, and ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-minifier.html" class="tool-card" data-search="json minifier & compact formatter compress and minify json data by stripping whitespace, newlines, and indentation to reduce payload transfer size. 1... api beautify lint object parse pretty validate">
+                        <h2>JSON Minifier & Compact Formatter</h2>
+                        <p>Compress and minify JSON data by stripping whitespace, newlines, and indentation to reduce payload transfer size. 1...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-csv-converter.html" class="tool-card" data-search="json to csv & excel exporter convert json arrays and api responses into downloadable csv spreadsheets and tables with proper column escaping. 10... api beautify lint object parse pretty validate">
+                        <h2>JSON to CSV & Excel Exporter</h2>
+                        <p>Convert JSON arrays and API responses into downloadable CSV spreadsheets and tables with proper column escaping. 10...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-env-converter.html" class="tool-card" data-search="json to .env configuration converter convert json configuration objects into clean .env environment variable files with proper key escaping. 100% free, ... api beautify lint object parse pretty validate">
+                        <h2>JSON to .env Configuration Converter</h2>
+                        <p>Convert JSON configuration objects into clean .env environment variable files with proper key escaping. 100% free, ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-go-struct.html" class="tool-card" data-search="json to go struct converter instantly transform json objects into idiomatic go structs complete with struct tags for json serialization. api beautify lint object parse pretty validate">
+                        <h2>JSON to Go Struct Converter</h2>
+                        <p>Instantly transform JSON objects into idiomatic Go structs complete with struct tags for JSON serialization.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-rust-struct.html" class="tool-card" data-search="json to rust struct converter (serde) convert json payloads into clean, idiomatic rust struct definitions with serde derive macros and field annotations.... api beautify lint object parse pretty validate">
+                        <h2>JSON to Rust Struct Converter (Serde)</h2>
+                        <p>Convert JSON payloads into clean, idiomatic Rust struct definitions with Serde derive macros and field annotations....</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-typescript-generator.html" class="tool-card" data-search="json to typescript interface generator transform json sample responses into strongly typed typescript interfaces with automatic type inference. 100% free,... api beautify lint object parse pretty validate">
+                        <h2>JSON to TypeScript Interface Generator</h2>
+                        <p>Transform JSON sample responses into strongly typed TypeScript interfaces with automatic type inference. 100% free,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/json-to-yaml-converter.html" class="tool-card" data-search="json to yaml data converter convert json payloads into clean, formatted yaml configuration syntax with custom indentation. 100% free, private, ... api beautify lint object parse pretty validate">
+                        <h2>JSON to YAML Data Converter</h2>
+                        <p>Convert JSON payloads into clean, formatted YAML configuration syntax with custom indentation. 100% free, private, ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/jwt-decoder-and-debugger.html" class="tool-card" data-search="jwt decoder & debugger decode and inspect json web tokens (jwt) headers, payloads, and claims client-side without sending tokens to any se... auth bearer claims decode token verify">
+                        <h2>JWT Decoder & Debugger</h2>
+                        <p>Decode and inspect JSON Web Tokens (JWT) headers, payloads, and claims client-side without sending tokens to any se...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/jwt-secret-verifier.html" class="tool-card" data-search="jwt signature & hmac-sha256 secret verifier verify json web token signatures with your hmac-sha256 secret key locally in your browser using the web crypto api.... auth bearer claims decode token verify">
+                        <h2>JWT Signature & HMAC-SHA256 Secret Verifier</h2>
+                        <p>Verify JSON Web Token signatures with your HMAC-SHA256 secret key locally in your browser using the Web Crypto API....</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/qr-code-generator.html" class="tool-card" data-search="qr code generator generate free high-resolution qr codes for websites, text, contact cards, and wi-fi credentials. download high-qual... ">
+                        <h2>QR Code Generator</h2>
+                        <p>Generate free high-resolution QR codes for websites, text, contact cards, and Wi-Fi credentials. Download high-qual...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/query-string-to-json-converter.html" class="tool-card" data-search="url query string to json converter convert url query parameters into structured json objects and serialize json back into encoded query strings. api beautify lint object parse pretty validate">
+                        <h2>URL Query String to JSON Converter</h2>
+                        <p>Convert URL query parameters into structured JSON objects and serialize JSON back into encoded query strings.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/regex-pattern-library.html" class="tool-card" data-search="regex pattern library & live matcher browse production-ready regular expressions for emails, urls, ip addresses, strong passwords, dates, and test them ... ">
+                        <h2>Regex Pattern Library & Live Matcher</h2>
+                        <p>Browse production-ready Regular Expressions for emails, URLs, IP addresses, strong passwords, dates, and test them ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/regex-tester-and-cheat-sheet.html" class="tool-card" data-search="regex tester & cheat sheet test regular expressions in real-time with instant match highlighting, capture group breakdown, and standard regex ... ">
+                        <h2>Regex Tester & Cheat Sheet</h2>
+                        <p>Test regular expressions in real-time with instant match highlighting, capture group breakdown, and standard regex ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/rot13-cipher-encoder.html" class="tool-card" data-search="rot13 & caesar cipher encoder / decoder encrypt and decrypt text with rot13, caesar shifts, and rot47 algorithms in real-time. 100% free, private, and runs... ">
+                        <h2>ROT13 & Caesar Cipher Encoder / Decoder</h2>
+                        <p>Encrypt and decrypt text with ROT13, Caesar shifts, and ROT47 algorithms in real-time. 100% free, private, and runs...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/sql-formatter-and-beautifier.html" class="tool-card" data-search="sql formatter & beautifier format and beautify messy sql queries with proper keyword indentation, uppercase keywords, and clean line breaks. 1... ">
+                        <h2>SQL Formatter & Beautifier</h2>
+                        <p>Format and beautify messy SQL queries with proper keyword indentation, uppercase keywords, and clean line breaks. 1...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/sql-to-json-converter.html" class="tool-card" data-search="sql to json schema & record converter convert sql create table definitions and insert statements into structured json schemas and key-value records. 100%... api beautify lint object parse pretty validate">
+                        <h2>SQL to JSON Schema & Record Converter</h2>
+                        <p>Convert SQL CREATE TABLE definitions and INSERT statements into structured JSON schemas and key-value records. 100%...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/timestamp-converter.html" class="tool-card" data-search="unix timestamp converter convert unix epoch timestamps (seconds & milliseconds) to human-readable date and time. 100% free, private, and run... ">
+                        <h2>Unix Timestamp Converter</h2>
+                        <p>Convert Unix epoch timestamps (seconds & milliseconds) to human-readable date and time. 100% free, private, and run...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/unix-time-difference-calculator.html" class="tool-card" data-search="unix timestamp difference & duration calculator calculate exact days, hours, minutes, and seconds between two timestamps or dates in real time. 100% free, private,... changes compare difference merge">
+                        <h2>Unix Timestamp Difference & Duration Calculator</h2>
+                        <p>Calculate exact days, hours, minutes, and seconds between two timestamps or dates in real time. 100% free, private,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/url-encoder.html" class="tool-card" data-search="url encoder & decoder encode and decode urls, query parameters, and uri components safely for web applications. 100% free, private, and r... ">
+                        <h2>URL Encoder & Decoder</h2>
+                        <p>Encode and decode URLs, query parameters, and URI components safely for web applications. 100% free, private, and r...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/url-parser-and-query-params.html" class="tool-card" data-search="url parser & query parameter extractor parse complex urls into protocol, hostname, port, pathname, search query parameters, and hash fragments instantly. ... ">
+                        <h2>URL Parser & Query Parameter Extractor</h2>
+                        <p>Parse complex URLs into protocol, hostname, port, pathname, search query parameters, and hash fragments instantly. ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/url-query-parameter-cleaner.html" class="tool-card" data-search="url query parameter cleaner & normalizer strip tracking utm parameters, click ids (fbclid, gclid), and normalize query strings for clean links. 100% free, p... ">
+                        <h2>URL Query Parameter Cleaner & Normalizer</h2>
+                        <p>Strip tracking UTM parameters, click IDs (fbclid, gclid), and normalize query strings for clean links. 100% free, p...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/uuid-generator.html" class="tool-card" data-search="uuid & guid generator generate random version 4 uuids and guids instantly with uppercase and hyphen options. 100% free, private, and runs... ">
+                        <h2>UUID & GUID Generator</h2>
+                        <p>Generate random Version 4 UUIDs and GUIDs instantly with uppercase and hyphen options. 100% free, private, and runs...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/yaml-to-json-converter.html" class="tool-card" data-search="yaml to json converter convert yaml configuration files into formatted json instantly in your browser with real-time error validation. api beautify lint object parse pretty validate">
+                        <h2>YAML to JSON Converter</h2>
+                        <p>Convert YAML configuration files into formatted JSON instantly in your browser with real-time error validation.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                </div>
+
+                <section class="faq-block">
+                    <div class="faq-card">
+                        <h3>Do Developer Tools run privately?</h3>
+                        <p>Yes. Every utility in Developer Tools processes data locally inside your browser sandbox with zero file uploads or server storage.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Are accounts or watermarks required?</h3>
+                        <p>No. All 46 tools are completely free with unlimited local runs and clean outputs.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Can I run tools side-by-side?</h3>
+                        <p>Yes. Open any tool and click Split View in the top utility bar to dock a second tool right next to it.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSiteTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('aitoolsuite_theme', isDark ? 'dark' : 'light'); } catch(e){}
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = isDark ? 'Light mode' : 'Dark mode';
+        }
+        (function(){
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = document.documentElement.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+        })();
+        function filterCatTools() {
+            const q = document.getElementById('catSearch').value.toLowerCase().trim();
+            document.querySelectorAll('#catToolsGrid .tool-card').forEach(card => {
+                card.style.display = (!q || card.dataset.search.includes(q)) ? 'flex' : 'none';
+            });
+        }
+    </script>
+    <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

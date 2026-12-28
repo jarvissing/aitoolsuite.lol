@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Tools (29 Free Online Tools) | AI Tool Suite</title>
+    <meta name="description" content="Explore 29 free browser-native Design Tools on AI Tool Suite. Fast, private, zero-upload utilities running directly in memory.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Design Tools — 29 Browser Utilities | AI Tool Suite">
+    <meta property="og:description" content="Free, zero-upload Design Tools running strictly inside your browser.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aitoolsuite.lol/design-tools.html">
+    <link rel="canonical" href="https://aitoolsuite.lol/design-tools.html">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234361ee'/%3E%3Cpath d='M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z' fill='%23ffdd00' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="alternate icon" href="/favicon.svg">
+    <link rel="manifest" href="/manifest.json">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Design Tools",
+        "description": "29 free browser utilities in Design Tools.",
+        "url": "https://aitoolsuite.lol/design-tools.html"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aitoolsuite.lol/"},
+            {"@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://aitoolsuite.lol/design-tools.html"}
+        ]
+    }
+    </script>
+
+    <script>
+        (function(){
+            try { if (localStorage.getItem('aitoolsuite_theme') === 'dark') document.documentElement.classList.add('dark'); } catch(e){}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --paper: #f4f6f9; --sidebar: #ebeff5; --surface: #ffffff; --surface-2: #f1f5f9;
+            --ink: #0f172a; --ink-2: #475569; --ink-3: #64748b;
+            --line: rgba(15, 23, 42, 0.10); --line-strong: rgba(15, 23, 42, 0.22);
+            --brand: #2563eb; --brand-soft: rgba(37, 99, 235, 0.09);
+            --local: #15803d; --local-soft: rgba(21, 128, 61, 0.10);
+            --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-lift: 0 14px 32px rgba(15, 23, 42, 0.09);
+        }
+        html.dark {
+            --paper: #0e1116; --sidebar: #141820; --surface: #1a1f28; --surface-2: #222834;
+            --ink: #f1f5f9; --ink-2: #94a3b8; --ink-3: #64748b;
+            --line: rgba(255, 255, 255, 0.09); --line-strong: rgba(255, 255, 255, 0.20);
+            --brand: #60a5fa; --brand-soft: rgba(96, 165, 250, 0.12);
+            --local: #4ade80; --local-soft: rgba(74, 222, 128, 0.12);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'IBM Plex Sans', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.55; min-height: 100vh; }
+        a { color: inherit; text-decoration: none; }
+        .mono { font-family: 'IBM Plex Mono', monospace; }
+        .app-shell { display: flex; min-height: 100vh; }
+        .sidebar { width: 256px; flex-shrink: 0; background: var(--sidebar); border-right: 1px solid var(--line); display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; z-index: 40; }
+        .sidebar-head { height: 56px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+        .brand-lockup { display: inline-flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.96rem; }
+        .brand-bolt { width: 28px; height: 28px; border-radius: 8px; background: #4361ee; padding: 4px; display: inline-flex; align-items: center; justify-content: center; }
+        .count-pill { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); }
+        .sidebar-cats { flex: 1; overflow-y: auto; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px; }
+        .sb-cat-link { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; border-radius: 8px; font-size: 0.82rem; font-weight: 500; color: var(--ink-2); }
+        .sb-cat-link:hover { background: rgba(128,128,128,0.08); color: var(--ink); }
+        .sb-cat-link.active { background: var(--ink); color: var(--surface); font-weight: 600; }
+        .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+        .top-bar { height: 56px; padding: 0 28px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .mobile-menu-btn { display: none; padding: 6px 10px; border-radius: 7px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+        .local-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; background: var(--local-soft); color: var(--local); font-size: 0.75rem; font-weight: 600; }
+        .local-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--local); }
+        .theme-btn { padding: 6px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 0.76rem; font-weight: 600; cursor: pointer; }
+        .page-wrap { max-width: 1120px; width: 100%; margin: 0 auto; padding: 28px 28px 64px; }
+        .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--ink-3); margin-bottom: 12px; }
+        .breadcrumb a:hover { color: var(--ink); text-decoration: underline; }
+        h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 700; letter-spacing: -0.025em; margin-bottom: 8px; }
+        .sub { font-size: 0.95rem; color: var(--ink-2); max-width: 60ch; margin-bottom: 20px; }
+        .filter-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+        .search-inline { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line); width: 320px; max-width: 100%; }
+        .search-inline input { border: none; background: transparent; color: var(--ink); font-size: 0.84rem; width: 100%; outline: none; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
+        .tool-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow-xs); transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+        .tool-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-lift); }
+        .tool-card h2 { font-size: 0.94rem; font-weight: 700; }
+        .tool-card p { font-size: 0.8rem; color: var(--ink-2); line-height: 1.45; }
+        .faq-block { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .faq-card h3 { font-size: 0.92rem; font-weight: 700; margin-bottom: 4px; }
+        .faq-card p { font-size: 0.82rem; color: var(--ink-2); }
+        @media (max-width: 960px) {
+            .sidebar { position: fixed; left: 0; top: 0; bottom: 0; transform: translateX(-100%); transition: transform 0.2s; }
+            .sidebar.open { transform: translateX(0); }
+            .mobile-menu-btn { display: inline-flex; }
+        }
+        @media (max-width: 640px) { .top-bar { padding: 0 14px; } .page-wrap { padding: 18px 14px 48px; } .local-pill { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="app-shell">
+        <aside id="appSidebar" class="sidebar">
+            <div class="sidebar-head">
+                <a href="/" class="brand-lockup">
+                    <span class="brand-bolt"><svg viewBox="0 0 100 100" width="18" height="18"><path d="M56 12 L24 54 L48 54 L44 88 L76 46 L52 46 Z" fill="#ffdd00" stroke="#f59e0b" stroke-width="2"/></svg></span>
+                    <span>ai tool suite</span>
+                </a>
+                <span class="count-pill">105</span>
+            </div>
+            <div class="sidebar-cats">
+                <a href="/" class="sb-cat-link"><span>&larr; All 105 Tools</span></a>
+                
+                <a href="/developer-tools.html" class="sb-cat-link ">
+                    <span>Developer Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">46</span>
+                </a>
+                
+                <a href="/design-tools.html" class="sb-cat-link active">
+                    <span>Design Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">29</span>
+                </a>
+                
+                <a href="/text-tools.html" class="sb-cat-link ">
+                    <span>Text Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">11</span>
+                </a>
+                
+                <a href="/pdf-tools.html" class="sb-cat-link ">
+                    <span>PDF Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">8</span>
+                </a>
+                
+                <a href="/ai-utilities.html" class="sb-cat-link ">
+                    <span>AI Utilities</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">8</span>
+                </a>
+                
+                <a href="/seo-tools.html" class="sb-cat-link ">
+                    <span>SEO Tools</span>
+                    <span class="mono" style="font-size:0.74rem; opacity:0.8;">3</span>
+                </a>
+                
+            </div>
+        </aside>
+
+        <div class="main-col">
+            <div class="top-bar">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <button type="button" class="mobile-menu-btn" onclick="document.getElementById('appSidebar').classList.toggle('open')">Menu</button>
+                    <div class="breadcrumb" style="margin:0;">
+                        <a href="/">Home</a> <span>/</span> <strong style="color:var(--ink);">Design Tools</strong>
+                    </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span class="local-pill"><span class="local-dot"></span> Local &middot; No uploads</span>
+                    <button type="button" id="themeToggleBtn" class="theme-btn" onclick="toggleSiteTheme()">Dark mode</button>
+                </div>
+            </div>
+
+            <div class="page-wrap">
+                <header>
+                    <h1>Design Tools <span class="mono" style="font-size:0.55em; color:var(--ink-3); font-weight:600;">(29)</span></h1>
+                    <p class="sub">All 29 browser-native Design Tools utilities execute directly in memory without logins or file uploads.</p>
+                </header>
+
+                <div class="filter-row">
+                    <div class="search-inline">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--ink-3);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input id="catSearch" type="text" placeholder="Filter 29 Design Tools..." oninput="filterCatTools()">
+                    </div>
+                    <a href="/" class="mono" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Browse all 105 tools &rarr;</a>
+                </div>
+
+                <div class="tools-grid" id="catToolsGrid">
+                    
+                    <a href="/base64-image-encoder.html" class="tool-card" data-search="image to base64 data uri converter convert png, jpg, svg, and webp images into base64 data uri strings for inline css and html embedding. 100% free, p... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Image to Base64 Data URI Converter</h2>
+                        <p>Convert PNG, JPG, SVG, and WebP images into Base64 Data URI strings for inline CSS and HTML embedding. 100% free, p...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/binary-to-hex-converter.html" class="tool-card" data-search="binary to hexadecimal & decimal converter convert numbers between binary (base 2), octal (base 8), decimal (base 10), and hexadecimal (base 16) in real time.... ">
+                        <h2>Binary to Hexadecimal & Decimal Converter</h2>
+                        <p>Convert numbers between Binary (Base 2), Octal (Base 8), Decimal (Base 10), and Hexadecimal (Base 16) in real time....</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/color-contrast-checker.html" class="tool-card" data-search="wcag color contrast ratio checker test foreground and background color combinations against wcag 2.1 aa and aaa accessibility standards. 100% free, p... ">
+                        <h2>WCAG Color Contrast Ratio Checker</h2>
+                        <p>Test foreground and background color combinations against WCAG 2.1 AA and AAA accessibility standards. 100% free, p...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/color-picker.html" class="tool-card" data-search="color picker & hex converter pick colors, generate palettes, and convert between hex, rgb, and hsl color values. 100% free, private, and runs in... ">
+                        <h2>Color Picker & HEX Converter</h2>
+                        <p>Pick colors, generate palettes, and convert between HEX, RGB, and HSL color values. 100% free, private, and runs in...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/color-shades-generator.html" class="tool-card" data-search="hex color tint & shade palette generator generate 10 lighter tints and darker shades from any base hex color with exportable tailwind/css tokens. 100% free,... ">
+                        <h2>Hex Color Tint & Shade Palette Generator</h2>
+                        <p>Generate 10 lighter tints and darker shades from any base hex color with exportable Tailwind/CSS tokens. 100% free,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-border-radius-generator.html" class="tool-card" data-search="css border radius & blob shape generator generate smooth 8-point organic blob shapes and rounded corner styles with live visual canvas and 1-click css outpu... ">
+                        <h2>CSS Border Radius & Blob Shape Generator</h2>
+                        <p>Generate smooth 8-point organic blob shapes and rounded corner styles with live visual canvas and 1-click CSS outpu...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-box-shadow-generator.html" class="tool-card" data-search="css box shadow & layer glow generator generate smooth multi-layered css box-shadows, soft blurs, and neon glows with interactive visual controls. 100% fr... ">
+                        <h2>CSS Box Shadow & Layer Glow Generator</h2>
+                        <p>Generate smooth multi-layered CSS box-shadows, soft blurs, and neon glows with interactive visual controls. 100% fr...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-flexbox-playground.html" class="tool-card" data-search="css flexbox layout generator & visualizer interactively build and test responsive css flexbox container and item layouts with real-time css code export. 100%... ">
+                        <h2>CSS Flexbox Layout Generator & Visualizer</h2>
+                        <p>Interactively build and test responsive CSS Flexbox container and item layouts with real-time CSS code export. 100%...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-glassmorphism-generator.html" class="tool-card" data-search="css glassmorphism & frosted glass generator create modern frosted glass ui cards with adjustable blur, background opacity, border styling, and instant css code... ">
+                        <h2>CSS Glassmorphism & Frosted Glass Generator</h2>
+                        <p>Create modern frosted glass UI cards with adjustable blur, background opacity, border styling, and instant CSS code...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-gradient-generator.html" class="tool-card" data-search="css linear & radial gradient generator create custom css linear and radial gradients with interactive color stops, angle slider, and instant css copy. ">
+                        <h2>CSS Linear & Radial Gradient Generator</h2>
+                        <p>Create custom CSS linear and radial gradients with interactive color stops, angle slider, and instant CSS copy.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-grid-generator.html" class="tool-card" data-search="css grid layout & code generator visual interactive css grid generator. set column counts, row counts, and gaps with instant css code preview. 100% ... ">
+                        <h2>CSS Grid Layout & Code Generator</h2>
+                        <p>Visual interactive CSS Grid generator. Set column counts, row counts, and gaps with instant CSS code preview. 100% ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-minifier.html" class="tool-card" data-search="css minifier & compressor compress and minify css code by stripping whitespace, comments, and redundant formatting. boost website speed and i... ">
+                        <h2>CSS Minifier & Compressor</h2>
+                        <p>Compress and minify CSS code by stripping whitespace, comments, and redundant formatting. Boost website speed and i...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/css-text-shadow-generator.html" class="tool-card" data-search="css text shadow generator & presets design subtle, glowing, and multi-layered css text shadows with live visual preview and code copy. 100% free, priva... ">
+                        <h2>CSS Text Shadow Generator & Presets</h2>
+                        <p>Design subtle, glowing, and multi-layered CSS text shadows with live visual preview and code copy. 100% free, priva...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/exif-privacy-stripper.html" class="tool-card" data-search="photo exif viewer & gps privacy stripper scan photos for hidden exif/app1 metadata segments and strip gps coordinates, camera model, and timestamps offline.... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Photo EXIF Viewer & GPS Privacy Stripper</h2>
+                        <p>Scan photos for hidden EXIF/APP1 metadata segments and strip GPS coordinates, camera model, and timestamps offline....</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/favicon-generator.html" class="tool-card" data-search="favicon & app icon generator generate crisp 16x16, 32x32, 180x180 apple touch, and 512x512 png favicons from text, emoji, or uploaded logos plus... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Favicon & App Icon Generator</h2>
+                        <p>Generate crisp 16x16, 32x32, 180x180 Apple Touch, and 512x512 PNG favicons from text, emoji, or uploaded logos plus...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/hex-to-rgb-converter.html" class="tool-card" data-search="hex to rgb and hsl color converter convert hex color codes to rgb, rgba, and hsl formats instantly with live visual color previews and 1-click copying... ">
+                        <h2>Hex to RGB and HSL Color Converter</h2>
+                        <p>Convert Hex color codes to RGB, RGBA, and HSL formats instantly with live visual color previews and 1-click copying...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/image-compressor-online.html" class="tool-card" data-search="image compressor & size reducer compress png, jpg, and webp images privately inside your browser with live before/after file size comparison. compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Image Compressor & Size Reducer</h2>
+                        <p>Compress PNG, JPG, and WebP images privately inside your browser with live before/after file size comparison.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/image-filter-and-blur-editor.html" class="tool-card" data-search="image blur, grayscale, rotate & flip editor apply blur, grayscale, brightness/contrast adjustments, 90-degree rotations, and horizontal/vertical flips privatel... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Image Blur, Grayscale, Rotate & Flip Editor</h2>
+                        <p>Apply blur, grayscale, brightness/contrast adjustments, 90-degree rotations, and horizontal/vertical flips privatel...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/image-format-converter.html" class="tool-card" data-search="png, jpg & webp image format converter batch convert images between png, jpg, and webp formats instantly in browser memory with custom quality and jpg bac... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>PNG, JPG & WebP Image Format Converter</h2>
+                        <p>Batch convert images between PNG, JPG, and WebP formats instantly in browser memory with custom quality and JPG bac...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/image-palette-extractor.html" class="tool-card" data-search="image color palette & hex extractor extract dominant colors from any photo, logo, or ui screenshot with 1-click hex copying and css custom properties. compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Image Color Palette & Hex Extractor</h2>
+                        <p>Extract dominant colors from any photo, logo, or UI screenshot with 1-click HEX copying and CSS custom properties.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/image-resizer-online.html" class="tool-card" data-search="image resizer & social presets tool resize images to exact pixel dimensions with aspect ratio lock and 1-click og image, full hd, square, and app icon ... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Image Resizer & Social Presets Tool</h2>
+                        <p>Resize images to exact pixel dimensions with aspect ratio lock and 1-click OG Image, Full HD, Square, and App Icon ...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/lorem-image-placeholder-generator.html" class="tool-card" data-search="dummy image & svg placeholder generator create custom svg placeholder dummy images with custom dimensions, background colors, and labels for design mockups... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>Dummy Image & SVG Placeholder Generator</h2>
+                        <p>Create custom SVG placeholder dummy images with custom dimensions, background colors, and labels for design mockups...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/lorem-ipsum-generator.html" class="tool-card" data-search="lorem ipsum generator generate custom placeholder dummy text by paragraphs, sentences, or words for design mockups. 100% free, private, a... ">
+                        <h2>Lorem Ipsum Generator</h2>
+                        <p>Generate custom placeholder dummy text by paragraphs, sentences, or words for design mockups. 100% free, private, a...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/px-to-rem-converter.html" class="tool-card" data-search="px to rem converter convert pixel values (px) to css rem and em units instantly with custom root base font size. 100% free, private, an... ">
+                        <h2>PX to REM Converter</h2>
+                        <p>Convert pixel values (px) to CSS rem and em units instantly with custom root base font size. 100% free, private, an...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/rgb-to-hsl-converter.html" class="tool-card" data-search="rgb to hsl & hsv color converter convert rgb color values to hsl and hsv representations with live color preview and 1-click css copying. 100% free,... ">
+                        <h2>RGB to HSL & HSV Color Converter</h2>
+                        <p>Convert RGB color values to HSL and HSV representations with live color preview and 1-click CSS copying. 100% free,...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/screen-recorder-online.html" class="tool-card" data-search="100% offline screen & tab recorder record your screen, application window, or browser tab with optional audio locally in browser ram. zero uploads, ze... audio capture mic microphone no upload offline record video webm">
+                        <h2>100% Offline Screen & Tab Recorder</h2>
+                        <p>Record your screen, application window, or browser tab with optional audio locally in browser RAM. Zero uploads, ze...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/svg-optimizer-and-viewer.html" class="tool-card" data-search="svg optimizer & viewer minify svg vector graphics, strip redundant comments and whitespace, and preview rendered vector graphics live. 100... compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>SVG Optimizer & Viewer</h2>
+                        <p>Minify SVG vector graphics, strip redundant comments and whitespace, and preview rendered vector graphics live. 100...</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/svg-to-png-converter.html" class="tool-card" data-search="svg to png high-resolution converter convert vector svg graphics into high-resolution png images (1x, 2x retina, 4x ultra-hd) entirely in your browser. compress gps icon jpg metadata photo picture png privacy resize shrink webp">
+                        <h2>SVG to PNG High-Resolution Converter</h2>
+                        <p>Convert vector SVG graphics into high-resolution PNG images (1x, 2x Retina, 4x Ultra-HD) entirely in your browser.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                    <a href="/voice-recorder-online.html" class="tool-card" data-search="100% offline voice & audio recorder record microphone voice memos locally with a live web audio waveform visualizer and instant .webm download. audio capture mic microphone no upload offline record video webm">
+                        <h2>100% Offline Voice & Audio Recorder</h2>
+                        <p>Record microphone voice memos locally with a live Web Audio waveform visualizer and instant .webm download.</p>
+                        <span class="mono" style="font-size:0.74rem; color:var(--brand); font-weight:600; margin-top:auto;">Open tool &rarr;</span>
+                    </a>
+                    
+                </div>
+
+                <section class="faq-block">
+                    <div class="faq-card">
+                        <h3>Do Design Tools run privately?</h3>
+                        <p>Yes. Every utility in Design Tools processes data locally inside your browser sandbox with zero file uploads or server storage.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Are accounts or watermarks required?</h3>
+                        <p>No. All 29 tools are completely free with unlimited local runs and clean outputs.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>Can I run tools side-by-side?</h3>
+                        <p>Yes. Open any tool and click Split View in the top utility bar to dock a second tool right next to it.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSiteTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('aitoolsuite_theme', isDark ? 'dark' : 'light'); } catch(e){}
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = isDark ? 'Light mode' : 'Dark mode';
+        }
+        (function(){
+            const b = document.getElementById('themeToggleBtn');
+            if (b) b.textContent = document.documentElement.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+        })();
+        function filterCatTools() {
+            const q = document.getElementById('catSearch').value.toLowerCase().trim();
+            document.querySelectorAll('#catToolsGrid .tool-card').forEach(card => {
+                card.style.display = (!q || card.dataset.search.includes(q)) ? 'flex' : 'none';
+            });
+        }
+    </script>
+    <script data-goatcounter="https://aitoolsuite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
