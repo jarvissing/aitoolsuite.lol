@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook text lines",
-    "tool_name": "Online Webhook Line Formatter",
-    "description": "Fast browser-based online webhook line formatter with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Text Tools",
-    "tool_type": "text-sorter",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-26T00:45:12.883582",
-    "published_at": "2026-12-28T00:26:20.287868"
-  },
-  {
     "keyword": "webhook css grid",
     "tool_name": "CSS Webhook Layout Visualizer",
     "description": "Fast browser-based css webhook layout visualizer with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-26T15:25:14.184688"
+    "discovered_at": "2026-12-26T15:25:14.184688",
+    "published_at": "2026-12-28T19:36:50.573820"
   },
   {
     "keyword": "webhook color hex",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-28T00:26:20.275632"
+  },
+  {
+    "keyword": "webhook binary base",
+    "tool_name": "Multi Base Webhook Radix Calculator",
+    "description": "Fast browser-based multi base webhook radix calculator with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "binary-to-hex",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-28T19:36:50.559631"
+  },
+  {
+    "keyword": "webhook text lines",
+    "tool_name": "Online Webhook Line Formatter",
+    "description": "Fast browser-based online webhook line formatter with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Text Tools",
+    "tool_type": "text-sorter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-26T00:45:12.883582",
+    "published_at": "2026-12-28T00:26:20.287868"
   },
   {
     "keyword": "webhook diff data",
