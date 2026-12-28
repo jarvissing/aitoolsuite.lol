@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook diff data",
-    "tool_name": "Realtime Webhook Diff Inspector",
-    "description": "Fast browser-based realtime webhook diff inspector with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Developer Tools",
-    "tool_type": "diff-checker",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-25T16:07:41.716537",
-    "published_at": "2026-12-27T15:47:49.925947"
-  },
-  {
     "keyword": "webhook text lines",
     "tool_name": "Online Webhook Line Formatter",
     "description": "Fast browser-based online webhook line formatter with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-26T00:45:12.883582"
+    "discovered_at": "2026-12-26T00:45:12.883582",
+    "published_at": "2026-12-28T00:26:20.287868"
   },
   {
     "keyword": "webhook css grid",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-27T15:47:49.917301"
+  },
+  {
+    "keyword": "webhook text strip",
+    "tool_name": "Raw Webhook Plain Text Stripper",
+    "description": "Fast browser-based raw webhook plain text stripper with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Text Tools",
+    "tool_type": "html-to-text",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-28T00:26:20.275632"
+  },
+  {
+    "keyword": "webhook diff data",
+    "tool_name": "Realtime Webhook Diff Inspector",
+    "description": "Fast browser-based realtime webhook diff inspector with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "diff-checker",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-25T16:07:41.716537",
+    "published_at": "2026-12-27T15:47:49.925947"
   },
   {
     "keyword": "webhook base64 encoder",
