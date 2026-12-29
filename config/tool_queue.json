@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook css grid",
-    "tool_name": "CSS Webhook Layout Visualizer",
-    "description": "Fast browser-based css webhook layout visualizer with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Design Tools",
-    "tool_type": "css-flexbox",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-26T15:25:14.184688",
-    "published_at": "2026-12-28T19:36:50.573820"
-  },
-  {
     "keyword": "webhook color hex",
     "tool_name": "Hex Webhook Palette Transformer",
     "description": "Fast browser-based hex webhook palette transformer with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-27T00:14:53.184361"
+    "discovered_at": "2026-12-27T00:14:53.184361",
+    "published_at": "2026-12-29T03:19:24.007122"
   },
   {
     "keyword": "webhook json schema",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-28T19:36:50.559631"
+  },
+  {
+    "keyword": "webhook query json",
+    "tool_name": "Webhook Query String Parser",
+    "description": "Fast browser-based webhook query string parser with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "query-string-json",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-29T03:19:23.998744"
+  },
+  {
+    "keyword": "webhook css grid",
+    "tool_name": "CSS Webhook Layout Visualizer",
+    "description": "Fast browser-based css webhook layout visualizer with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Design Tools",
+    "tool_type": "css-flexbox",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-26T15:25:14.184688",
+    "published_at": "2026-12-28T19:36:50.573820"
   },
   {
     "keyword": "webhook text lines",
