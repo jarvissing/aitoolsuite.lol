@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook json schema",
-    "tool_name": "Strict Webhook Schema Validator",
-    "description": "Fast browser-based strict webhook schema validator with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Developer Tools",
-    "tool_type": "json-formatter",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-27T15:47:49.917301",
-    "published_at": "2026-12-29T16:53:01.573704"
-  },
-  {
     "keyword": "webhook text strip",
     "tool_name": "Raw Webhook Plain Text Stripper",
     "description": "Fast browser-based raw webhook plain text stripper with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-28T00:26:20.275632"
+    "discovered_at": "2026-12-28T00:26:20.275632",
+    "published_at": "2026-12-30T01:43:55.648743"
   },
   {
     "keyword": "webhook binary base",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-29T16:53:01.563424"
+  },
+  {
+    "keyword": "webhook sql formatter",
+    "tool_name": "Webhook SQL Query Beautifier",
+    "description": "Fast browser-based webhook sql query beautifier with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "sql-formatter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-30T01:43:55.634151"
+  },
+  {
+    "keyword": "webhook json schema",
+    "tool_name": "Strict Webhook Schema Validator",
+    "description": "Fast browser-based strict webhook schema validator with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "json-formatter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-27T15:47:49.917301",
+    "published_at": "2026-12-29T16:53:01.573704"
   },
   {
     "keyword": "webhook color hex",
