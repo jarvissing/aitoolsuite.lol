@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook binary base",
-    "tool_name": "Multi Base Webhook Radix Calculator",
-    "description": "Fast browser-based multi base webhook radix calculator with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Developer Tools",
-    "tool_type": "binary-to-hex",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-28T19:36:50.559631",
-    "published_at": "2026-12-30T16:41:54.229550"
-  },
-  {
     "keyword": "webhook query json",
     "tool_name": "Webhook Query String Parser",
     "description": "Fast browser-based webhook query string parser with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-29T03:19:23.998744"
+    "discovered_at": "2026-12-29T03:19:23.998744",
+    "published_at": "2026-12-31T01:26:24.764723"
   },
   {
     "keyword": "webhook yaml json",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-30T16:41:54.214937"
+  },
+  {
+    "keyword": "webhook prompt token",
+    "tool_name": "Webhook Prompt Token Estimator",
+    "description": "Fast browser-based webhook prompt token estimator with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "AI Utilities",
+    "tool_type": "token-counter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2026-12-31T01:26:24.753773"
+  },
+  {
+    "keyword": "webhook binary base",
+    "tool_name": "Multi Base Webhook Radix Calculator",
+    "description": "Fast browser-based multi base webhook radix calculator with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "binary-to-hex",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-28T19:36:50.559631",
+    "published_at": "2026-12-30T16:41:54.229550"
   },
   {
     "keyword": "webhook text strip",
