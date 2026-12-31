@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2026-12-31 01:26:24
+  QA REPORT — 2026-12-31 16:54:03
 ============================================================
 
-Found 135 tool pages to check.
+Found 136 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -135,6 +135,7 @@ Found 135 tool pages to check.
 ✅ webhook-query-json — 12/12 checks passed
 ✅ webhook-text-lines — 12/12 checks passed
 ✅ webhook-text-strip — 12/12 checks passed
+✅ webhook-yaml-json — 12/12 checks passed
 ✅ word-and-character-counter — 12/12 checks passed
 ✅ word-counter — 12/12 checks passed
 ✅ yaml-syntax-validator — 12/12 checks passed
@@ -142,9 +143,9 @@ Found 135 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 135/135 tools listed on homepage
+✅ 136/136 tools listed on homepage
 
 ============================================================
-SUMMARY: 135 passed, 0 failed out of 135 pages
+SUMMARY: 136 passed, 0 failed out of 136 pages
 🎉 ALL PAGES PASS QA!
 ============================================================
