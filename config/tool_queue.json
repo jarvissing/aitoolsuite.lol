@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook yaml json",
-    "tool_name": "Webhook JSON to YAML Converter",
-    "description": "Fast browser-based webhook json to yaml converter with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Developer Tools",
-    "tool_type": "json-to-yaml",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-29T16:53:01.563424",
-    "published_at": "2026-12-31T16:54:03.071708"
-  },
-  {
     "keyword": "webhook sql formatter",
     "tool_name": "Webhook SQL Query Beautifier",
     "description": "Fast browser-based webhook sql query beautifier with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-30T01:43:55.634151"
+    "discovered_at": "2026-12-30T01:43:55.634151",
+    "published_at": "2027-01-01T01:44:48.890575"
   },
   {
     "keyword": "webhook regex validator",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2026-12-31T16:54:03.057344"
+  },
+  {
+    "keyword": "webhook css gradient",
+    "tool_name": "Webhook CSS Gradient Studio",
+    "description": "Fast browser-based webhook css gradient studio with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Design Tools",
+    "tool_type": "css-gradient",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2027-01-01T01:44:48.876146"
+  },
+  {
+    "keyword": "webhook yaml json",
+    "tool_name": "Webhook JSON to YAML Converter",
+    "description": "Fast browser-based webhook json to yaml converter with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "json-to-yaml",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-29T16:53:01.563424",
+    "published_at": "2026-12-31T16:54:03.071708"
   },
   {
     "keyword": "webhook query json",
