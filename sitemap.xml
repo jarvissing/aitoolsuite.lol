@@ -841,6 +841,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/webhook-regex-validator.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/webhook-sql-formatter.html</loc>
         <lastmod>2027-01-01</lastmod>
         <changefreq>weekly</changefreq>

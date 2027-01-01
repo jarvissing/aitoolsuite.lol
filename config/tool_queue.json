@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook sql formatter",
-    "tool_name": "Webhook SQL Query Beautifier",
-    "description": "Fast browser-based webhook sql query beautifier with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "Developer Tools",
-    "tool_type": "sql-formatter",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-30T01:43:55.634151",
-    "published_at": "2027-01-01T01:44:48.890575"
-  },
-  {
     "keyword": "webhook regex validator",
     "tool_name": "Webhook Regex Pattern Validator",
     "description": "Fast browser-based webhook regex pattern validator with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-30T16:41:54.214937"
+    "discovered_at": "2026-12-30T16:41:54.214937",
+    "published_at": "2027-01-01T17:00:00.283758"
   },
   {
     "keyword": "webhook prompt token",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2027-01-01T01:44:48.876146"
+  },
+  {
+    "keyword": "webhook seo meta",
+    "tool_name": "Webhook SEO Meta Tag Builder",
+    "description": "Fast browser-based webhook seo meta tag builder with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "SEO Tools",
+    "tool_type": "meta-tag-generator",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2027-01-01T17:00:00.270643"
+  },
+  {
+    "keyword": "webhook sql formatter",
+    "tool_name": "Webhook SQL Query Beautifier",
+    "description": "Fast browser-based webhook sql query beautifier with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "sql-formatter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-30T01:43:55.634151",
+    "published_at": "2027-01-01T01:44:48.890575"
   },
   {
     "keyword": "webhook yaml json",

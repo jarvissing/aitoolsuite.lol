@@ -185,3 +185,4 @@ timestamp,action_type,tool_name,keyword,url,status,details
 2026-12-31T01:26:24.831650,PUBLISH,Webhook Query String Parser,webhook query json,https://aitoolsuite.lol/webhook-query-json.html,SUCCESS,Published Webhook Query String Parser
 2026-12-31T16:54:03.182581,PUBLISH,Webhook JSON to YAML Converter,webhook yaml json,https://aitoolsuite.lol/webhook-yaml-json.html,SUCCESS,Published Webhook JSON to YAML Converter
 2027-01-01T01:44:49.027045,PUBLISH,Webhook SQL Query Beautifier,webhook sql formatter,https://aitoolsuite.lol/webhook-sql-formatter.html,SUCCESS,Published Webhook SQL Query Beautifier
+2027-01-01T17:00:00.379280,PUBLISH,Webhook Regex Pattern Validator,webhook regex validator,https://aitoolsuite.lol/webhook-regex-validator.html,SUCCESS,Published Webhook Regex Pattern Validator
