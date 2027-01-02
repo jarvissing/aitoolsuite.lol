@@ -835,6 +835,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://aitoolsuite.lol/webhook-llm-context.html</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aitoolsuite.lol/webhook-prompt-token.html</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>

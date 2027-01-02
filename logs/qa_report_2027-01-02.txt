@@ -1,8 +1,8 @@
 ============================================================
-  QA REPORT — 2027-01-02 01:46:20
+  QA REPORT — 2027-01-02 15:55:39
 ============================================================
 
-Found 139 tool pages to check.
+Found 140 tool pages to check.
 
 ✅ ai-prompt-cost-calculator — 12/12 checks passed
 ✅ ai-prompt-token-estimator — 12/12 checks passed
@@ -132,6 +132,7 @@ Found 139 tool pages to check.
 ✅ webhook-css-grid — 12/12 checks passed
 ✅ webhook-diff-data — 12/12 checks passed
 ✅ webhook-json-schema — 12/12 checks passed
+✅ webhook-llm-context — 12/12 checks passed
 ✅ webhook-prompt-token — 12/12 checks passed
 ✅ webhook-query-json — 12/12 checks passed
 ✅ webhook-regex-validator — 12/12 checks passed
@@ -146,9 +147,9 @@ Found 139 tool pages to check.
 
 ————————————————————————————————————————
 HOMEPAGE CHECK:
-✅ 139/139 tools listed on homepage
+✅ 140/140 tools listed on homepage
 
 ============================================================
-SUMMARY: 139 passed, 0 failed out of 139 pages
+SUMMARY: 140 passed, 0 failed out of 140 pages
 🎉 ALL PAGES PASS QA!
 ============================================================

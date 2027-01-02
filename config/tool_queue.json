@@ -1,19 +1,5 @@
 [
   {
-    "keyword": "webhook prompt token",
-    "tool_name": "Webhook Prompt Token Estimator",
-    "description": "Fast browser-based webhook prompt token estimator with 100% client-side privacy, instant execution, and zero ads.",
-    "category": "AI Utilities",
-    "tool_type": "token-counter",
-    "search_demand": 85,
-    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
-    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "published",
-    "priority_score": 85,
-    "discovered_at": "2026-12-31T01:26:24.753773",
-    "published_at": "2027-01-02T01:46:20.670106"
-  },
-  {
     "keyword": "webhook llm context",
     "tool_name": "Webhook LLM Context Calculator",
     "description": "Fast browser-based webhook llm context calculator with 100% client-side privacy, instant execution, and zero ads.",
@@ -22,9 +8,10 @@
     "search_demand": 85,
     "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
     "related_tools": "JSON Formatter,Diff Checker,Word Counter",
-    "status": "pending",
+    "status": "published",
     "priority_score": 85,
-    "discovered_at": "2026-12-31T16:54:03.057344"
+    "discovered_at": "2026-12-31T16:54:03.057344",
+    "published_at": "2027-01-02T15:55:39.171125"
   },
   {
     "keyword": "webhook css gradient",
@@ -64,6 +51,33 @@
     "status": "pending",
     "priority_score": 85,
     "discovered_at": "2027-01-02T01:46:20.660998"
+  },
+  {
+    "keyword": "graphql diff data",
+    "tool_name": "Realtime GraphQL Diff Inspector",
+    "description": "Fast browser-based realtime graphql diff inspector with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "Developer Tools",
+    "tool_type": "diff-checker",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "pending",
+    "priority_score": 85,
+    "discovered_at": "2027-01-02T15:55:39.129844"
+  },
+  {
+    "keyword": "webhook prompt token",
+    "tool_name": "Webhook Prompt Token Estimator",
+    "description": "Fast browser-based webhook prompt token estimator with 100% client-side privacy, instant execution, and zero ads.",
+    "category": "AI Utilities",
+    "tool_type": "token-counter",
+    "search_demand": 85,
+    "faq_items": "Is this tool free?:::Yes, completely free with zero limits.|||Does it require an account?:::No account or login required.|||Is my data secure?:::All calculations happen in your browser memory.",
+    "related_tools": "JSON Formatter,Diff Checker,Word Counter",
+    "status": "published",
+    "priority_score": 85,
+    "discovered_at": "2026-12-31T01:26:24.753773",
+    "published_at": "2027-01-02T01:46:20.670106"
   },
   {
     "keyword": "webhook regex validator",
